@@ -96,7 +96,7 @@ select{font:inherit;font-size:14px;padding:8px 12px;border-radius:var(--pill);bo
 .org{font-size:12.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 .card h3{margin:0;font-family:var(--font-display);font-weight:500;font-size:21px;line-height:1.22;letter-spacing:-.01em;overflow-wrap:anywhere}
 .badges{display:flex;flex-wrap:wrap;gap:6px}
-.b{font-size:12.5px;padding:3px 10px;border-radius:var(--pill);background:var(--bg);color:var(--muted);white-space:nowrap}
+.b{font-size:12.5px;padding:3px 10px;border-radius:var(--pill);background:var(--bg);color:var(--muted);max-width:100%;overflow-wrap:anywhere}
 .b.ct{background:var(--ink-soft);color:var(--ink);font-weight:600}
 .b.new{font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;background:var(--green-soft);color:var(--green);font-weight:700}
 .b.star{background:var(--amber-soft);color:var(--amber);font-weight:700}
@@ -172,6 +172,30 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
 #cform{scroll-margin-top:80px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:var(--pill);font-size:14px;z-index:20}
 @media (prefers-reduced-motion:no-preference){.soon-item,.card{transition:box-shadow .2s, opacity .2s}}
+
+/* fit score, tracker, prep */
+.b.fitb{font-weight:700;cursor:pointer;border:0;font-family:inherit}
+.fit-hi{background:var(--green-soft)!important;color:var(--green)!important}
+.fit-mid{background:var(--ink-soft)!important;color:var(--ink)!important}
+.fit-lo{background:var(--sunk)!important;color:var(--muted)!important}
+.b.stage{background:var(--fg);color:var(--bg);font-weight:600}
+.todo-list{display:grid;gap:10px}
+.todo-item{display:flex;gap:12px;justify-content:space-between;align-items:center;background:var(--surface);border-radius:14px;padding:12px 16px;flex-wrap:wrap}
+.todo-item>div{min-width:0;flex:1 1 220px}
+.todo-item .t{font-size:14.5px;overflow-wrap:anywhere}
+.brk{display:grid;gap:6px;font-size:13.5px}
+.brk .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.brk .bar2{grid-column:1/-1;height:5px;border-radius:9px;background:var(--sunk);overflow:hidden}
+.brk .bar2 i{display:block;height:100%;background:var(--green)}
+.brk .neg{color:var(--copper);font-weight:600}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:14px;cursor:pointer}
+.check input{margin-top:5px;flex:none}
+.hist{font-size:13px;color:var(--muted);margin:0;padding-left:18px}
+.stagehead{font-family:var(--font-display);font-weight:500;font-size:21px;margin:22px 0 10px}
+.sync{font-size:13px;color:var(--muted);margin:0 0 12px}
+.sync b{color:var(--green)}
+.story{background:var(--bg);border-radius:12px;padding:10px 12px;font-size:14px}
+.story b{display:block}
 </style>
 </head>
 <body>
@@ -194,6 +218,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   </section>
 
   <div class="stats" id="stats"></div>
+  <section class="panel" id="todoPanel" hidden><h2>Your next steps</h2><div class="todo-list" id="todo"></div></section>
   <section class="panel" id="soonPanel" hidden><h2>Closing soon</h2><div class="soon-list" id="soon"></div></section>
   <section class="panel digest" id="digest" hidden></section>
 
@@ -204,7 +229,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     <button class="tab" role="tab" data-tab="discover" aria-selected="false">Discover<span class="c" id="c-discover"></span></button>
     <button class="tab" role="tab" data-tab="firms" aria-selected="false">Firms<span class="c" id="c-firms"></span></button>
     <button class="tab" role="tab" data-tab="network" aria-selected="false">Networking<span class="c" id="c-network"></span></button>
-    <button class="tab" role="tab" data-tab="mine" aria-selected="false">My list<span class="c" id="c-mine"></span></button>
+    <button class="tab" role="tab" data-tab="mine" aria-selected="false">Applications<span class="c" id="c-mine"></span></button>
   </nav>
 
   <section id="p-offers">
@@ -214,9 +239,9 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
       <div class="chips" id="f-zone"><span class="lab">Where</span></div>
       <div class="chips" id="f-type"><span class="lab">Employer</span></div>
       <div class="row">
-        <div class="chips" style="gap:14px"><label class="chips" style="gap:8px"><input type="checkbox" id="onlyNew"> <span style="font-size:13px">Only new in the last 48h</span></label><label class="chips" style="gap:8px"><input type="checkbox" id="onlyMine"> <span style="font-size:13px">Only ★ my sectors</span></label></div>
+        <div class="chips" style="gap:14px"><label class="chips" style="gap:8px"><input type="checkbox" id="onlyNew"> <span style="font-size:13px">Only new in the last 48h</span></label><label class="chips" style="gap:8px"><input type="checkbox" id="onlyMine"> <span style="font-size:13px">Only ★ my sectors</span></label><label class="chips" style="gap:8px"><input type="checkbox" id="onlyStrong"> <span style="font-size:13px">Only strong matches (fit 75+)</span></label></div>
         <div style="display:flex;gap:8px;align-items:center"><span class="count" id="count"></span>
-          <select id="sort" aria-label="Sort"><option value="fit">Paris first</option><option value="new">Newest</option><option value="deadline">Deadline</option></select></div>
+          <select id="sort" aria-label="Sort"><option value="score">Best for me</option><option value="fit">Paris first</option><option value="new">Newest</option><option value="deadline">Deadline</option></select></div>
       </div>
     </div>
     <div class="grid" id="offers"></div>
@@ -292,8 +317,20 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   <dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
 
   <section id="p-mine" hidden>
-    <p class="note" style="margin-bottom:12px">Offers you saved or marked as applied. Stored in this browser only.</p>
-    <div class="grid" id="mine"></div>
+    <p class="note" style="margin-bottom:8px">Every application you follow, from saved to offer. Set the stage, the next step and a date: anything due shows up at the top of the site.</p>
+    <p class="sync" id="syncline"></p>
+    <div class="chips" id="pipe" style="margin-bottom:6px"></div>
+    <div id="apps"></div>
+    <form class="form" id="aform" style="margin-top:22px">
+      <h3>Add an application that is not on the site</h3>
+      <div class="two"><label>Company<input name="org" required placeholder="e.g. Schneider Electric"></label>
+        <label>Role<input name="title" required placeholder="e.g. Corporate Strategy Intern"></label></div>
+      <div class="two"><label>Link (optional)<input name="url" type="url" placeholder="https://…"></label>
+        <label>Stage<select name="stage" id="astage"></select></label></div>
+      <div class="actions" style="border:0;padding:0;margin:0"><button class="btn primary" type="submit">Add</button>
+        <button class="btn" type="button" id="aexport">Download a backup</button>
+        <label class="btn" style="cursor:pointer">Restore a backup<input type="file" id="aimport" accept="application/json,.json" hidden></label></div>
+    </form>
   </section>
 
   <footer>
@@ -307,7 +344,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   var ZONES=["Paris / Île-de-France","France (other)","UK / London","Europe","Asia","Rest of world","Remote"];
   var CONTRACTS=["Internship","Graduate programme","CDI","CDD","VIE"];
   var TYPES=["Strategy consulting – MBB","Strategy consulting – Tier 2","Big4 strategy arm","Corporate strategy","Internal consulting"];
-  var state={jobs:[],calendar:[],discover:[],digest:[],meta:{},firms:[],contacts:[],f:{contract:new Set(),zone:new Set(),type:new Set(),ftype:new Set()},q:"",fq:"",onlyNew:false,onlyMine:false,sort:"fit",tab:"offers"};
+  var state={jobs:[],calendar:[],discover:[],digest:[],meta:{},firms:[],contacts:[],f:{contract:new Set(),zone:new Set(),type:new Set(),ftype:new Set()},q:"",fq:"",onlyNew:false,onlyMine:false,onlyStrong:false,sort:"score",tab:"offers",targets:[]};
   var VAULT="TnG1612/recherche-tino-contacts";var REPO="https://github.com/"+VAULT;
   function vtoken(){try{return localStorage.getItem("rt-vault")||""}catch(e){return ""}}
   function loadVault(){var t=vtoken();if(!t)return Promise.resolve(null);
@@ -325,7 +362,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     return [["SKEMA alumni",'https://www.linkedin.com/school/skema-business-school/people/?keywords='+e(o)],
       ["Strategy staff",'https://www.linkedin.com/search/results/people/?keywords='+e(o+' strategy')],
       ["Recruiters",'https://www.linkedin.com/search/results/people/?keywords='+e(o+' recruiter OR "talent acquisition"')]]}
-  function toast(t){var d=document.createElement("div");d.className="toast";d.textContent=t;document.body.appendChild(d);setTimeout(function(){d.remove()},1800)}
+  function toast(t){document.querySelectorAll(".toast").forEach(function(x){x.remove()});var d=document.createElement("div");d.className="toast";d.textContent=t;document.body.appendChild(d);setTimeout(function(){d.remove()},1800)}
   function copy(t){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast("Copied")},function(){var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast("Copied")}catch(e){}a.remove()})}
   var store={};
   function load(){try{store=JSON.parse(localStorage.getItem("rt-status")||"{}")||{}}catch(e){store={}}}
@@ -350,19 +387,66 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
       b.onclick=function(){var s=state.f[key];if(s.has(v))s.delete(v);else s.add(v);b.setAttribute("aria-pressed",s.has(v));render()};el.appendChild(b)});
   }
 
+  /* ---------- fit score ---------- */
+  var scoreCache={};
+  function targetFor(j){for(var i=0;i<state.targets.length;i++){var t=state.targets[i];var f=tFirm(t);
+    if((f&&firmFor(j.org)===f)||norm(j.org).indexOf(norm(shortOrg(t.name)))===0)return t}return null}
+  function fitScore(j){
+    if(scoreCache[j.id])return scoreCache[j.id];
+    var parts=[],txt=[j.title,j.summary,j.sector,j.org].join(" ");
+    var ti=j.title||"",tier,tl;
+    if(/strat|corporate dev|m&a|chief of staff|ceo office|bureau du ceo|cabinet de la direction|visiting associate|business analyst|associate consultant|junior consultant|consultant junior|consultant stagiaire|stagiaire consultant|consulting (analyst|intern)|consultant.{0,12}strat/i.test(ti)){tier=24;tl="core strategy role"}
+    else if(/transformation|consult|conseil|performance|planning|planification|intelligence|veille|projets? (strat|transverse)|missions? (strat|transverse)|business (&|and) strategy|development|développement|analyst|analyste/i.test(ti)){tier=17;tl="strategy-adjacent role"}
+    else{tier=11;tl="partly strategy"}
+    var ob={"Strategy consulting – MBB":6,"Strategy consulting – Tier 2":5,"Corporate strategy":4,"Big4 strategy arm":4,"Internal consulting":3}[j.orgType]||0;
+    parts.push(["Role: "+tl+(j.orgType?" · "+j.orgType:""),tier+ob,30]);
+    var loc={"Paris / Île-de-France":20,"France (other)":14,"UK / London":10,"Europe":10,"Asia":10,"Rest of world":4,"Remote":9}[j.zone]||6;
+    var sg=/singapore|singapour/i.test(j.location||"");if(sg)loc+=3;
+    parts.push(["Location: "+(j.location||j.zone||"not stated")+(sg?" (you already know Singapore)":""),loc,20]);
+    var c={"Internship":10,"Graduate programme":10,"CDI":10,"VIE":8,"CDD":6}[j.contract]||4;
+    var s=String(j.start||""),tm,lab;
+    if(!s){tm=4;lab="start date not stated"}
+    else if(/2026/.test(s)&&!/2027/.test(s)){tm=0;lab="start in 2026"}
+    else if(/asap|as soon as|dès que/i.test(s)){tm=5;lab="starts as soon as possible"}
+    else if(/jan|feb|f[ée]v|mar|apr|avr|may|mai|jun|juin|jul|juil|spring|printemps|\bh1\b|\b1h\b|first half|1st half|\bq[12]\b|\bs1\b/i.test(s)){tm=10;lab="start fits the end of your studies"}
+    else if(/sep|aug|ao[uû]t|oct|autumn|fall|rentr/i.test(s)){tm=j.contract==="Internship"?3:10;lab=j.contract==="Internship"?"starts after your studies end":"starts right after your Master"}
+    else{tm=5;lab="start: "+s}
+    parts.push(["Contract & start: "+(j.contract||"not stated")+", "+lab,c+tm,20]);
+    var it=0,why=[],tg=targetFor(j);
+    if(tg){it+=tg.top?14:9;why.push(tg.top?"one of your top targets":"on your target list")}
+    if(/innovation|\bAI\b|\bIA\b|artificial intelligence|intelligence artificielle|sustainab|durab|\bCSR\b|\bRSE\b|\bESG\b|circular|circulaire|waste|d[ée]chet|impact|shared value/i.test(txt)){it+=6;why.push("touches your interests (innovation, AI, CSR)")}
+    it=Math.min(20,it);
+    parts.push(["Targets & interests"+(why.length?": "+why.join(", "):": nothing specific"),it,20]);
+    var age=j.addedAt?Math.floor((Date.now()-new Date(j.addedAt))/86400000):99;
+    var fr=age<=14?10:age<=30?6:age<=60?3:1;
+    parts.push(["Freshness: on the site for "+(age===99?"a while":age+" day"+(age===1?"":"s"))+(fr<6?" (older offers are more often filled)":""),fr,10]);
+    var n=[j.note,j.summary].join(" "),pen=[];
+    if(/(^|[^\d\-–])[2-9]\s*\+?\s*(?:(?:-|–|to|à)\s*\d+\s*)?(?:years?|ans)\b/i.test(n))pen.push(["Asks for prior experience",-8]);
+    if(/german|allemand|dutch|néerlandais|arabic|chinese|mandarin|japanese|italian|swedish|norwegian|danish|scandinav|portuguese|korean/i.test(j.note||""))pen.push(["Needs a language you don't speak",-10]);
+    if(/fluent spanish|spanish.{0,20}required|espagnol courant/i.test(j.note||""))pen.push(["Needs fluent Spanish (yours is intermediate)",-4]);
+    if(/right to work|visa|sponsor|work pass|work permit/i.test(j.note||""))pen.push(["Work permit question",-5]);
+    pen.forEach(function(p){parts.push([p[0],p[1],0])});
+    var total=parts.reduce(function(a,p){return a+p[1]},0);
+    return (scoreCache[j.id]={score:Math.max(0,Math.min(100,total)),parts:parts});
+  }
+  function fitClass(sc){return sc>=80?"fit-hi":sc>=65?"fit-mid":"fit-lo"}
+  function fitBadge(j){var f=fitScore(j);return '<button class="b fitb '+fitClass(f.score)+'" data-prep="'+esc(j.id)+'" title="Fit score: tap for the breakdown">Fit '+f.score+'</button>'}
+
   function card(j){
-    var st=store[j.id]||{};var d=daysTo(j.deadline);
+    var a=appOf(j.id);var d=daysTo(j.deadline);
     var dl=j.deadline?'<span class="b dl'+(d!==null&&d<=7?" urgent":"")+'">'+(d===0?"Closes today":d===1?"Closes tomorrow":"Closes "+fmtDate(j.deadline))+'</span>':(j.deadlineNote?'<span class="b">'+esc(j.deadlineNote)+'</span>':"");
-    return '<article class="card'+(st.applied?" applied":(mySector(j)?" mine":""))+'" data-id="'+esc(j.id)+'">'+
-      '<div class="top"><div class="org">'+esc(j.org)+'</div><div class="badges">'+(mySector(j)?'<span class="b star">★ '+mySector(j)+'</span>':"")+(isNew(j)?'<span class="b new">New</span>':"")+'</div></div>'+
+    var adv=a&&a.stage!=="Saved";
+    return '<article class="card'+(a&&APPLIED.indexOf(a.stage)>=0?" applied":(mySector(j)?" mine":""))+'" data-id="'+esc(j.id)+'">'+
+      '<div class="top"><div class="org">'+esc(j.org)+'</div><div class="badges">'+fitBadge(j)+(adv?'<span class="b stage">'+esc(a.stage)+'</span>':"")+(mySector(j)?'<span class="b star">★ '+mySector(j)+'</span>':"")+(isNew(j)?'<span class="b new">New</span>':"")+'</div></div>'+
       '<h3>'+esc(j.title)+'</h3>'+
       '<div class="badges"><span class="b ct">'+esc(j.contract)+'</span><span class="b">'+esc(j.location)+'</span>'+(j.sector?'<span class="b">'+esc(j.sector)+'</span>':"")+(j.start?'<span class="b">Start: '+esc(j.start)+'</span>':"")+dl+'</div>'+
       (j.summary?'<p class="sum">'+esc(j.summary)+'</p>':"")+
       (j.fit?'<p class="fit"><b>Why you:</b> '+esc(j.fit)+'</p>':"")+
       (j.note?'<p class="note">⚠︎ '+esc(j.note)+'</p>':"")+
       '<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener">Open offer ↗</a>'+
-      '<button class="btn star" data-act="saved" aria-pressed="'+!!st.saved+'">'+(st.saved?"★ Saved":"☆ Save")+'</button>'+
-      '<button class="btn" data-act="applied" aria-pressed="'+!!st.applied+'">'+(st.applied?"✓ Applied":"Mark applied")+'</button>'+
+      (adv?'':'<button class="btn star" data-save="'+esc(j.id)+'" aria-pressed="'+!!a+'">'+(a?"★ Saved":"☆ Save")+'</button>')+
+      '<button class="btn" data-track="'+esc(j.id)+'"'+(adv?' aria-pressed="true"':'')+'>'+(adv?"✓ "+esc(a.stage)+" · update":"Track")+'</button>'+
+      '<button class="btn" data-prep="'+esc(j.id)+'">Prep sheet</button>'+
       (firmFor(j.org)?'<button class="btn" data-firm="'+esc(firmFor(j.org).id)+'">About the firm</button>':"")+
       '<button class="btn" data-people="'+esc(j.org)+'">Find people</button>'+
       '<button class="btn" data-addc="'+esc(j.id)+'">+ Contact</button>'+
@@ -379,12 +463,14 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
       if(state.f.type.size&&!state.f.type.has(j.orgType))return false;
       if(state.onlyNew&&!isNew(j))return false;
       if(state.onlyMine&&!mySector(j))return false;
+      if(state.onlyStrong&&fitScore(j).score<75)return false;
       if(q){var hay=[j.title,j.org,j.location,j.summary,j.sector,j.orgType,j.contract].join(" ").toLowerCase();if(hay.indexOf(q)<0)return false}
       return true});
     var zi=function(z){var i=ZONES.indexOf(z);return i<0?99:i};
     list.sort(function(a,b){
       if(state.sort==="new")return (b.addedAt||"").localeCompare(a.addedAt||"");
       if(state.sort==="deadline"){var da=a.deadline||"9999",db=b.deadline||"9999";return da.localeCompare(db)}
+      if(state.sort==="score")return fitScore(b).score-fitScore(a).score||zi(a.zone)-zi(b.zone)||(b.addedAt||"").localeCompare(a.addedAt||"");
       return zi(a.zone)-zi(b.zone)||(mySector(b)?1:0)-(mySector(a)?1:0)||(b.addedAt||"").localeCompare(a.addedAt||"")});
     return list;
   }
@@ -395,17 +481,14 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     document.getElementById("count").textContent=list.length+" offer"+(list.length===1?"":"s");
     var openJobs=state.jobs.filter(open);
     document.getElementById("c-offers").textContent=openJobs.length;
-    var mine=state.jobs.filter(function(j){var s=store[j.id]||{};return s.saved||s.applied});
-    document.getElementById("c-mine").textContent=mine.length||"";
-    document.getElementById("mine").innerHTML=mine.length?mine.map(card).join(""):'<div class="empty">Save an offer with ☆ and it will show up here.</div>';
-    stats(openJobs);
+    stats(openJobs);renderApps();renderTodo();
   }
 
   function stats(openJobs){
     var newN=openJobs.filter(isNew).length;
-    var soonN=openJobs.filter(function(j){var d=daysTo(j.deadline);return d!==null&&d<=14}).length;
-    var applied=Object.keys(store).filter(function(k){return store[k].applied}).length;
-    document.getElementById("stats").innerHTML=[[openJobs.length,"open offers"],[newN,"new in 48h"],[soonN,"closing in 14 days"],[applied,"marked applied"]]
+    var strong=openJobs.filter(function(j){return fitScore(j).score>=75}).length;
+    var active=liveApps().filter(function(a){return APPLIED.indexOf(a.stage)>=0&&a.stage!=="Offer"}).length;
+    document.getElementById("stats").innerHTML=[[openJobs.length,"open offers"],[newN,"new in 48h"],[strong,"strong matches (fit 75+)"],[active,"applications in progress"]]
       .map(function(s){return '<div class="stat"><div class="n">'+s[0]+'</div><div class="l">'+s[1]+'</div></div>'}).join("");
   }
 
@@ -440,6 +523,192 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     document.getElementById("disc").innerHTML=list.map(function(d){return '<article class="card"><div class="top"><span class="cat">'+esc(d.category)+'</span>'+(isNew(d)?'<span class="b new">New</span>':"")+'</div><h3>'+esc(d.title)+'</h3><p class="sum">'+esc(d.why)+'</p>'+(d.examples?'<p class="note"><b>Examples:</b> '+esc(d.examples)+'</p>':"")+(d.url?'<div class="actions"><a class="btn" href="'+esc(d.url)+'" target="_blank" rel="noopener">Explore ↗</a></div>':"")+'</article>'}).join("")||'<div class="empty">Ideas arrive every Monday.</div>';
   }
 
+  /* ---------- application tracker ---------- */
+  var STAGES=["Saved","Preparing","Applied","Online test","Interview","Final round","Offer","Rejected","Withdrawn"];
+  var APPLIED=["Applied","Online test","Interview","Final round","Offer"];
+  var apps={},appStage="",appSha=null,sync="local",pushTimer=null;
+  function loadApps(){try{apps=JSON.parse(localStorage.getItem("rt-apps")||"{}")||{}}catch(e){apps={}}}
+  function saveAppsLocal(){try{localStorage.setItem("rt-apps",JSON.stringify(apps))}catch(e){}}
+  function liveApps(){return Object.keys(apps).map(function(k){return apps[k]}).filter(function(a){return a&&!a.deleted})}
+  function appOf(k){var a=apps[k];return a&&!a.deleted?a:null}
+  function jobOf(a){return a&&a.jobId?state.jobs.filter(function(j){return j.id===a.jobId})[0]:null}
+  function lastChange(a){var h=a.history||[];return h.length?h[h.length-1].at:a.updatedAt}
+  function newApp(jobId,stage){var j=state.jobs.filter(function(x){return x.id===jobId})[0]||{};var now=new Date().toISOString();
+    return {key:jobId,jobId:jobId,org:j.org||"",title:j.title||"",url:j.url||"",stage:stage,history:[{stage:stage,at:now}],updatedAt:now}}
+  function putApp(a){a.updatedAt=new Date().toISOString();apps[a.key]=a;persist()}
+  function dropApp(k){apps[k]={key:k,deleted:true,updatedAt:new Date().toISOString()};persist()}
+  function persist(){saveAppsLocal();schedulePush();refreshAll()}
+  function refreshAll(){render();if(document.getElementById("dlg").open&&curPrep)renderPrep(curPrep)}
+  function migrate(){var done=false;try{done=localStorage.getItem("rt-apps-migrated")==="1"}catch(e){}
+    if(done)return;var changed=false;
+    Object.keys(store).forEach(function(id){var s=store[id]||{};if(appOf(id)||!(s.saved||s.applied))return;
+      if(!state.jobs.some(function(j){return j.id===id}))return;apps[id]=newApp(id,s.applied?"Applied":"Saved");changed=true});
+    try{localStorage.setItem("rt-apps-migrated","1")}catch(e){}
+    if(changed){saveAppsLocal();schedulePush()}}
+
+  /* sync through the private vault repo */
+  var APPS_API="https://api.github.com/repos/"+VAULT+"/contents/applications.json";
+  function b64e(s){return btoa(unescape(encodeURIComponent(s)))}
+  function b64d(s){return decodeURIComponent(escape(atob(String(s).replace(/\n/g,""))))}
+  function mergeIn(remote){var localNewer=false;remote=remote||{};
+    Object.keys(remote).forEach(function(k){var r=remote[k],l=apps[k];if(!r)return;if(!l||(r.updatedAt||"")>(l.updatedAt||""))apps[k]=r});
+    Object.keys(apps).forEach(function(k){var r=remote[k];if(!r||(apps[k].updatedAt||"")>(r.updatedAt||""))localNewer=true});
+    saveAppsLocal();return localNewer}
+  function pullApps(){var t=vtoken();if(!t){sync="local";syncUI();return Promise.resolve()}
+    sync="syncing";syncUI();
+    return fetch(APPS_API+"?ref=main&t="+Date.now(),{headers:{"Authorization":"Bearer "+t,"Accept":"application/vnd.github+json"}})
+      .then(function(r){if(r.status===404)return {sha:null,data:{}};if(!r.ok)throw new Error(r.status);
+        return r.json().then(function(d){return {sha:d.sha,data:JSON.parse(b64d(d.content)||"{}")}})})
+      .then(function(res){appSha=res.sha;var ln=mergeIn(res.data);sync="ok";syncUI();render();if(ln)pushApps()},
+        function(e){sync="error";syncUI()})}
+  function schedulePush(){if(!vtoken())return;clearTimeout(pushTimer);pushTimer=setTimeout(pushApps,1200)}
+  function pushApps(retry){var t=vtoken();if(!t)return;sync="syncing";syncUI();
+    var body={message:"Update applications",content:b64e(JSON.stringify(apps,null,1))};if(appSha)body.sha=appSha;
+    fetch(APPS_API,{method:"PUT",headers:{"Authorization":"Bearer "+t,"Accept":"application/vnd.github+json","Content-Type":"application/json"},body:JSON.stringify(body)})
+      .then(function(r){
+        if(r.ok)return r.json().then(function(d){appSha=d.content&&d.content.sha;sync="ok";syncUI()});
+        if((r.status===409||r.status===422)&&!retry)return pullApps().then(function(){pushApps(true)});
+        sync=(r.status===403||r.status===401||r.status===404)?"readonly":"error";syncUI()})
+      .catch(function(){sync="error";syncUI()})}
+  function syncUI(){var el=document.getElementById("syncline");if(!el)return;
+    el.innerHTML={local:"Saved in this browser only. Connect your private vault (Networking tab) to sync across your phone and laptop.",
+      syncing:"Syncing with your private vault…",ok:"<b>✓ Synced</b> with your private vault (recherche-tino-contacts), so it follows you on every device.",
+      readonly:"Saved in this browser. Your vault key can read but not write: create a key with <b>Contents: Read and write</b> on recherche-tino-contacts to sync.",
+      error:"Saved in this browser. Sync with the vault failed this time, it will retry on your next change."}[sync]||""}
+
+  function renderTodo(){
+    var out=[];
+    liveApps().forEach(function(a){var j=jobOf(a);
+      if(a.next&&a.next.date){var d=daysTo(a.next.date);if(d!==null&&d<=3)out.push({a:a,d:d,txt:a.next.what||"Next step"})}
+      else if(a.stage==="Applied"){var since=Math.floor((Date.now()-new Date(lastChange(a)))/86400000);if(since>=14)out.push({a:a,d:0,txt:"No news for "+since+" days: time for a polite follow-up?"})}
+      if(j&&(a.stage==="Saved"||a.stage==="Preparing")){var dd=daysTo(j.deadline);if(dd!==null&&dd>=0&&dd<=10)out.push({a:a,d:dd,txt:"Deadline "+(dd===0?"today":dd===1?"tomorrow":"in "+dd+" days")+" and you haven't applied yet"})}});
+    out.sort(function(x,y){return x.d-y.d});
+    document.getElementById("todoPanel").hidden=!out.length;
+    document.getElementById("todo").innerHTML=out.slice(0,8).map(function(o){
+      var lab=o.d<0?"Overdue · "+(-o.d)+" day"+(o.d===-1?"":"s"):o.d===0?"Today":o.d===1?"Tomorrow":"In "+o.d+" days";
+      return '<div class="todo-item"><div><span class="when'+(o.d>1?" later":"")+'">'+lab+'</span><div class="t"><b>'+esc(o.a.org)+'</b> · '+esc(o.a.title)+'</div><div class="note">'+esc(o.txt)+'</div></div>'+
+        '<div class="linkrow"><button class="btn" data-prep="'+esc(o.a.key)+'">Prep</button><button class="btn primary" data-track="'+esc(o.a.key)+'">Update</button></div></div>'}).join("");
+  }
+
+  function renderApps(){
+    var list=liveApps();
+    var counts={};list.forEach(function(a){counts[a.stage]=(counts[a.stage]||0)+1});
+    document.getElementById("c-mine").textContent=list.length||"";
+    document.getElementById("pipe").innerHTML='<button class="chip" data-astage="" aria-pressed="'+(appStage==="")+'">All · '+list.length+'</button>'+
+      STAGES.filter(function(s){return counts[s]}).map(function(s){return '<button class="chip" data-astage="'+s+'" aria-pressed="'+(appStage===s)+'">'+s+' · '+counts[s]+'</button>'}).join("");
+    var html="";
+    STAGES.forEach(function(s){if(appStage&&appStage!==s)return;var g=list.filter(function(a){return a.stage===s});if(!g.length)return;
+      g.sort(function(x,y){return (lastChange(y)||"").localeCompare(lastChange(x)||"")});
+      html+='<h3 class="stagehead">'+s+'</h3><div class="grid">'+g.map(appCard).join("")+'</div>'});
+    document.getElementById("apps").innerHTML=html||'<div class="empty" style="margin-top:12px">Nothing tracked yet. On any offer, tap ☆ Save or Track.</div>';
+    syncUI();
+  }
+  function appCard(a){var j=jobOf(a);var d=j?daysTo(j.deadline):null;var nd=a.next&&a.next.date?daysTo(a.next.date):null;
+    return '<article class="card'+(APPLIED.indexOf(a.stage)>=0?" applied":"")+'"><div class="top"><span class="org">'+esc(a.org)+'</span><div class="badges">'+(j?fitBadge(j):'')+'<span class="b stage">'+esc(a.stage)+'</span></div></div>'+
+      '<h3>'+esc(a.title)+'</h3><div class="badges">'+(j?'<span class="b">'+esc(j.location)+'</span>':'')+(d!==null?'<span class="b dl'+(d<=7?" urgent":"")+'">'+(d<0?"Closed "+fmtDate(j.deadline):"Closes "+fmtDate(j.deadline))+'</span>':'')+
+      '<span class="b">Since '+new Date(lastChange(a)).toLocaleDateString("en-GB",{day:"numeric",month:"short"})+'</span></div>'+
+      (a.next&&(a.next.what||a.next.date)?'<p class="fit"><b>Next:</b> '+esc(a.next.what||"Next step")+(a.next.date?' · '+fmtDate(a.next.date)+(nd!==null&&nd<0?' <span style="color:var(--copper);font-weight:700">(overdue)</span>':''):'')+'</p>':'')+
+      (a.notes?'<p class="note">'+esc(a.notes.length>160?a.notes.slice(0,160)+"…":a.notes)+'</p>':'')+
+      '<div class="actions">'+(a.url?'<a class="btn" href="'+esc(a.url)+'" target="_blank" rel="noopener">Offer ↗</a>':'')+'<button class="btn" data-prep="'+esc(a.key)+'">Prep sheet</button><button class="btn primary" data-track="'+esc(a.key)+'">Update</button></div></article>'}
+
+  function openTrack(k){
+    var a=appOf(k)||(state.jobs.some(function(j){return j.id===k})?newApp(k,"Saved"):null);if(!a)return;curPrep=null;
+    var dlg=document.getElementById("dlg");
+    document.getElementById("dlgBody").innerHTML='<button class="btn close" data-close>Close ✕</button>'+
+      '<div><div class="org">'+esc(a.org)+'</div><h2>'+esc(a.title)+'</h2></div>'+
+      '<form class="form" id="trform" style="margin:0;padding:0;border:0;background:none" data-key="'+esc(a.key)+'">'+
+      '<div class="two"><label>Stage<select name="stage">'+STAGES.map(function(s){return '<option'+(s===a.stage?' selected':'')+'>'+s+'</option>'}).join("")+'</select></label>'+
+      '<label>Date of the next step<input name="ndate" type="date" value="'+esc(a.next&&a.next.date||"")+'"></label></div>'+
+      '<label>Next step<input name="nwhat" value="'+esc(a.next&&a.next.what||"")+'" placeholder="e.g. Case interview with a manager · Send follow-up email"></label>'+
+      '<label>Notes<textarea name="notes" placeholder="Who you spoke to, questions asked, feedback…">'+esc(a.notes||"")+'</textarea></label>'+
+      '<div class="actions" style="border:0;padding:0;margin:0"><button class="btn primary" type="submit">Save</button><button class="btn" type="button" data-prep="'+esc(a.key)+'">Prep sheet</button>'+
+      (appOf(a.key)?'<button class="btn" type="button" data-arem="'+esc(a.key)+'">Stop tracking</button>':'')+'</div></form>'+
+      ((a.history||[]).length&&appOf(a.key)?'<div><h4>History</h4><ul class="hist">'+a.history.slice().reverse().map(function(h){return '<li>'+esc(h.stage)+' · '+fmtStamp(h.at)+'</li>'}).join("")+'</ul></div>':'');
+    if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
+    document.getElementById("trform").addEventListener("submit",function(e){e.preventDefault();var f=this.elements;
+      var cur=appOf(a.key)||a;var st=f.stage.value;
+      if(st!==cur.stage||!appOf(a.key)){cur.history=(appOf(a.key)?cur.history||[]:[]).concat([{stage:st,at:new Date().toISOString()}])}
+      cur.stage=st;cur.next={what:f.nwhat.value.trim(),date:f.ndate.value};cur.notes=f.notes.value.trim();
+      putApp(cur);closeDlg();toast("Saved")});
+  }
+
+  /* ---------- prep sheet ---------- */
+  var curPrep=null;
+  var STORIES=[
+    {k:"afoco",t:"Project lead at AFOCO: industrial ash valorisation (CSR)",re:/sustainab|durab|csr|rse|esg|energ|transition|circular|industr|innovation|impact|environment|waste|transformation|project|projet/i,
+      a:"Your strongest leadership story: you ran a project end to end and turned industrial waste into value. Use it for 'a project you led', 'a problem you solved' and anything about innovation or shared value. Have the numbers ready (volumes, savings, partners)."},
+    {k:"sg",t:"6-month internship in Singapore",re:/asia|singapore|international|global|apac|region|europe|cross|expansion|market entry|country/i,
+      a:"Working in a new culture and getting up to speed fast. Use it for 'international experience', 'adaptability' and 'working in a diverse team'."},
+    {k:"madrid",t:"Commercial sales internship in Madrid",re:/sales|commercial|client|customer|growth|marketing|pricing|go-to-market|business dev|revenue|retail|brand/i,
+      a:"Client-facing results and commercial sense. Quantify what you sold or improved; it shows you understand how revenue is made."},
+    {k:"logi",t:"Import/export logistics internship",re:/operat|supply|logisti|transport|industr|procurement|performance|excellence|cost|freight|shipping|rail|aviation/i,
+      a:"You know how the business actually runs on the ground. Use it for operations, cost or supply-chain questions and to show you are practical."},
+    {k:"aus",t:"6 months of hospitality work in Australia",re:/hospitality|hotel|tourism|tourisme|leisure|loisir|consumer|retail|service|customer|travel/i,
+      a:"Resilience, customer focus and autonomy far from home. Good for 'tell me about a challenge' or 'a time you worked under pressure'."}];
+  var CASES=[
+    [/bank|banq|insur|assur|financ|payment|paiement|asset|private equity|fintech|exchange|invest/i,["A retail bank or insurer sees margins fall: find the causes and the fixes","Build, buy or partner for a new digital offer?","Market sizing: SME loans or a type of insurance policy in France"]],
+    [/energ|utilit|power|nuclear|renewab/i,["Should the group invest in renewables or in its existing assets?","Entering a new energy service (EV charging, heat pumps, flexibility)","Pricing and risk in a volatile commodity market"]],
+    [/automot|vehicle|mobility|mobilit/i,["Managing the EV transition for a supplier or carmaker","Cutting costs under price pressure from Asian competitors","Is a new mobility service (leasing, subscription) worth launching?"]],
+    [/luxur|fashion|beauty|jewel|joaill|watch|maison|cosmetic/i,["Brand extension into a new category: yes or no?","Pricing and store-network strategy in a slowing market","Where will the next wave of demand come from (China, US, travel retail)?"]],
+    [/health|pharma|bio|medic|sant|radio/i,["Launch strategy and market access for a new product","Prioritising a pipeline or portfolio with limited budget","Should we acquire a biotech? Synergies and risks"]],
+    [/tech|software|digital|it services|saas|telecom|media|data cent/i,["Growing a SaaS or digital business: pricing, churn, new segments","Building an AI offer: where to play and how to win","Investing in network or data-centre capacity"]],
+    [/transport|logist|rail|aviation|airline|freight|shipping|port|mobility/i,["Network and capacity planning on a key route","Decarbonising a fleet: options and costs","Turning around a loss-making business line"]],
+    [/consumer|food|retail|beverage|spirit|fmcg|dairy|wine/i,["Growing a category: brands, channels, e-commerce","Rationalising a brand portfolio","Entering a new country or channel"]],
+    [/industr|construct|aerospace|defen|engineering|materials|space/i,["Ramping up production to meet demand (defence, aerospace)","Operational excellence: cutting costs in a plant network","Growing services revenue around equipment"]],
+    [/hospitality|hotel|tourism|leisure|loisir|ski|park/i,["Raising revenue per visitor or per room","Opening a new site or destination: is it worth it?","Loyalty and pricing in a seasonal business"]],
+    [/public|institution|govern|ministry|city|métropole/i,["Prioritising public investment with a fixed budget","Measuring the impact of a public policy","Designing a transformation plan for a public body"]]];
+  var PROCESS={
+    "Strategy consulting – MBB":["An online test first (for example McKinsey Solve or BCG Casey)","Two or three rounds of case interviews, plus personal-experience / fit questions","A final round with partners; offers often come within days"],
+    "Strategy consulting – Tier 2":["CV and cover letter screen","Often a written case, Excel or numerical test","Two to four rounds of case + fit interviews, the last with a partner"],
+    "Big4 strategy arm":["Online application, sometimes with aptitude tests","A case interview and a competency interview","A final interview with a director or partner"],
+    "Corporate strategy":["A screening call with HR","An interview with the hiring manager: motivation, company knowledge, often a mini-case or market question","Sometimes a take-home case or Excel/PowerPoint exercise, then a final with the head of strategy"],
+    "Internal consulting":["A screening call with HR","Case + fit interviews, close to a consulting process","A final with the head of the internal consulting team"]};
+  var ASK={consult:["What kind of projects would I join in the first months?","Are juniors staffed as generalists or in a practice?","What do interns who get a full-time offer do differently?","How is feedback given during a project?"],
+    corp:["What are the two or three priorities the team is working on this year?","How does strategy work with the business units and the ExCom?","What would a great six months look like in this role?","Where do people from this team usually go next?"]};
+  function pseudoJob(k){var j=state.jobs.filter(function(x){return x.id===k})[0];if(j)return j;var a=appOf(k);if(!a)return null;
+    return {id:k,org:a.org,title:a.title,url:a.url,orgType:"",sector:"",summary:"",location:""}}
+  function prepFor(j){var txt=[j.title,j.summary,j.sector,j.org,j.orgType].join(" ");var f=firmFor(j.org);if(f)txt+=" "+(f.sectors||"")+" "+(f.description||"");
+    var stories=STORIES.map(function(s,i){return {s:s,n:(s.re.test(txt)?2:0)+(s.k==="afoco"?1:0)-i*0.01}}).sort(function(a,b){return b.n-a.n}).slice(0,3).map(function(x){return x.s});
+    var cases=[];CASES.forEach(function(c){if(!cases.length&&c[0].test([j.sector,j.org,j.title,f?f.sectors:""].join(" ")))cases=c[1].slice()});
+    if(!cases.length)cases=["Profits are falling: find why and what to do","Should the client enter a new market?","Quick market sizing (French market for a product or service)"];
+    if(/m&a|corporate dev|acquisition|private equity|investment/i.test(j.title+" "+(j.summary||"")))cases.push("A quick acquisition case: rationale, synergies, rough valuation with multiples");
+    if(/chief of staff|ceo office|bureau du ceo|cabinet/i.test(j.title))cases.push("Prioritise ten initiatives for an executive committee with limited resources");
+    var consult=/consult|conseil/i.test(j.orgType||"")||/Big4/.test(j.orgType||"");
+    return {f:f,stories:stories,cases:cases,process:PROCESS[j.orgType]||PROCESS["Corporate strategy"],ask:consult?ASK.consult:ASK.corp,consult:consult}}
+  function checklist(j){var l=[["news","Read 3 recent news items about "+shortOrg(j.org)+" and pick one to mention"],["why","Write your 'why them, why this role' answer (3 sentences)"],
+    ["cv","Tailor your CV to the offer's keywords"],["cases","Practise 2 cases on the themes below"],["stories","Rehearse your 3 stories out loud, with numbers"],
+    ["alum","Contact one SKEMA alum or employee there"],["questions","Choose 2 questions to ask them"]];
+    if(/cover letter|lettre de motivation/i.test((j.note||"")+" "+(j.summary||"")))l.splice(3,0,["letter","Write the cover letter (it is required)"]);return l}
+  function renderPrep(k){
+    var j=pseudoJob(k);if(!j)return;curPrep=k;var a=appOf(k);var p=prepFor(j);var fs=j.orgType?fitScore(j):null;var chk=(a&&a.prep)||{};
+    var sec=function(t,body){return body?'<div><h4>'+t+'</h4>'+body+'</div>':""};
+    var cl=checklist(j);var done=cl.filter(function(c){return chk[c[0]]}).length;
+    var prompt="Help me prepare for this application: "+j.title+" at "+j.org+(j.location?" ("+j.location+", "+(j.contract||"")+")":"")+". Offer: "+(j.url||"—")+
+      (j.summary?"\nSummary: "+j.summary:"")+"\nPlease give me: 1) a 'why this company / why this role' answer, 2) the 6 questions I'm most likely to get, with answers built on my experiences, 3) two practice cases on: "+p.cases.slice(0,2).join("; ")+", 4) three recent news items about "+shortOrg(j.org)+" with sources, 5) the questions I should ask.";
+    document.getElementById("dlgBody").innerHTML='<button class="btn close" data-close>Close ✕</button>'+
+      '<div><div class="org">'+esc(j.org)+(j.orgType?" · "+esc(j.orgType):"")+'</div><h2>'+esc(j.title)+'</h2><div class="badges" style="margin-top:8px">'+(fs?'<span class="b fitb '+fitClass(fs.score)+'">Fit '+fs.score+'/100</span>':'')+(a?'<span class="b stage">'+esc(a.stage)+'</span>':'')+'<span class="b">Prep '+done+'/'+cl.length+'</span></div></div>'+
+      (fs?sec("Why this score",'<div class="brk">'+fs.parts.map(function(x){return x[2]?'<div class="r"><span>'+esc(x[0])+'</span><b>'+x[1]+'/'+x[2]+'</b><div class="bar2"><i style="width:'+Math.round(100*x[1]/x[2])+'%"></i></div></div>':'<div class="r"><span>'+esc(x[0])+'</span><span class="neg">'+x[1]+'</span></div>'}).join("")+'</div>'):"")+
+      sec("The role",(j.summary?'<p>'+esc(j.summary)+'</p>':'')+(j.fit?'<p class="fit" style="margin-top:8px"><b>Why you:</b> '+esc(j.fit)+'</p>':'')+(j.note?'<p class="note" style="margin-top:8px">⚠︎ '+esc(j.note)+'</p>':''))+
+      sec("Know the employer",(p.f?('<p>'+esc(p.f.description||"")+'</p>'+(p.f.recruiting?'<p class="note" style="margin-top:6px"><b>How they recruit:</b> '+esc(p.f.recruiting)+'</p>':'')+(p.f.tinoAngle?'<p class="fit" style="margin-top:8px"><b>Your angle:</b> '+esc(p.f.tinoAngle)+'</p>':'')+
+          ((p.f.news||[]).length?'<ul style="margin-top:8px">'+p.f.news.slice(0,3).map(function(n){return '<li><small>'+esc(n.date)+'</small> · '+(n.url?'<a href="'+esc(n.url)+'" target="_blank" rel="noopener">'+esc(n.title)+'</a>':esc(n.title))+'</li>'}).join("")+'</ul>':'')+'<p style="margin-top:8px"><button class="btn" data-firm="'+esc(p.f.id)+'">Full profile</button></p>')
+        :'<p class="note">No profile on the site yet. Start with their latest news and annual report.</p>')+
+        '<div class="linkrow" style="margin-top:8px"><a class="btn" href="https://news.google.com/search?q='+encodeURIComponent(shortOrg(j.org)+" stratégie")+'&hl=fr" target="_blank" rel="noopener">Latest news ↗</a><a class="btn" href="https://www.google.com/search?q='+encodeURIComponent(shortOrg(j.org)+" "+(p.consult?"interview case":"strategy intern interview")+" glassdoor")+'" target="_blank" rel="noopener">Interview reports ↗</a></div>')+
+      sec("How the process usually goes",'<ul>'+p.process.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul><p class="note" style="margin-top:6px">Typical pattern for this type of employer; the offer page or recruiter has the exact steps.</p>')+
+      sec("Case themes to practise",'<ul>'+p.cases.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>')+
+      sec("Your 3 stories for this role",'<div style="display:grid;gap:8px">'+p.stories.map(function(s){return '<div class="story"><b>'+esc(s.t)+'</b>'+esc(s.a)+'</div>'}).join("")+'</div>')+
+      sec("Questions to ask them",'<ul>'+p.ask.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>')+
+      sec("Checklist",'<div style="display:grid;gap:8px">'+cl.map(function(c){return '<label class="check"><input type="checkbox" data-chk="'+c[0]+'"'+(chk[c[0]]?' checked':'')+'> <span>'+esc(c[1])+'</span></label>'}).join("")+'</div>')+
+      sec("My prep notes",'<div class="form" style="margin:0;padding:0;border:0;background:none"><textarea data-pnotes placeholder="Your why-us answer, numbers for your stories, names of people you talked to…">'+esc(a&&a.prepNotes||"")+'</textarea></div>')+
+      '<div class="linkrow">'+(j.url?'<a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener">Open offer ↗</a>':'')+'<button class="btn" data-track="'+esc(k)+'">'+(a?"Update stage":"Track this application")+'</button><button class="btn" data-people="'+esc(j.org)+'">Find people</button><button class="btn" data-copy="'+esc(prompt)+'">Copy a deep-prep request for Claude</button></div>';
+  }
+  function openPrep(k){var dlg=document.getElementById("dlg");renderPrep(k);if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}document.getElementById("dlgBody").scrollTop=0;dlg.scrollTop=0}
+  function prepApp(){var a=appOf(curPrep);if(!a){if(!state.jobs.some(function(j){return j.id===curPrep}))return null;a=newApp(curPrep,"Preparing")}return a}
+  var notesTimer=null;
+  document.getElementById("dlg").addEventListener("change",function(e){var c=e.target.closest("[data-chk]");if(!c||!curPrep)return;var a=prepApp();if(!a)return;
+    a.prep=a.prep||{};a.prep[c.getAttribute("data-chk")]=c.checked;putApp(a)});
+  document.getElementById("dlg").addEventListener("input",function(e){var t=e.target.closest("[data-pnotes]");if(!t||!curPrep)return;var k=curPrep,v=t.value;clearTimeout(notesTimer);
+    notesTimer=setTimeout(function(){var a=appOf(k)||(k===curPrep?prepApp():null);if(!a)return;a.prepNotes=v;a.updatedAt=new Date().toISOString();apps[a.key]=a;saveAppsLocal();schedulePush();render()},700)});
+
   /* ---------- firms ---------- */
   function openJobsOf(f){return state.jobs.filter(function(j){return open(j)&&firmFor(j.org)===f})}
   function renderFirms(){
@@ -456,7 +725,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
         '<p class="sum">'+esc(f.description||"")+'</p></button>'}).join("")||'<div class="empty">No firm matches.</div>';
   }
   function openFirm(id){
-    var f=state.firms.filter(function(x){return x.id===id})[0];if(!f)return;
+    var f=state.firms.filter(function(x){return x.id===id})[0];if(!f)return;curPrep=null;
     var jobs=openJobsOf(f);var dlg=document.getElementById("dlg");
     var sec=function(t,body){return body?'<div><h4>'+t+'</h4>'+body+'</div>':""};
     document.getElementById("dlgBody").innerHTML='<button class="btn close" data-close>Close ✕</button>'+
@@ -474,7 +743,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
       '<p class="note">Profile updated '+fmtStamp(f.updatedAt)+'. Figures come from public sources'+((f.sources||[]).length?': '+f.sources.slice(0,4).map(function(s,i){return '<a href="'+esc(s)+'" target="_blank" rel="noopener">['+(i+1)+']</a>'}).join(" "):"")+'. Check before quoting them in an interview.</p>';
     if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");
   }
-  function closeDlg(){var d=document.getElementById("dlg");if(d.close)d.close();else d.removeAttribute("open")}
+  function closeDlg(){curPrep=null;var d=document.getElementById("dlg");if(d.close)d.close();else d.removeAttribute("open")}
 
   /* ---------- targets ---------- */
   var TSTAT=["Not applied yet","Preparing","Applied","Interviewing","Offer","Rejected","On hold"];
@@ -551,8 +820,8 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     if(v&&!v.error){el.innerHTML='<span class="b ct">🔒 Private vault connected</span> <button class="btn" type="button" id="vdis">Disconnect this device</button>';}
     else el.innerHTML='<div class="form" style="margin:0"><h3>Connect your private vault</h3><p class="note">Your contacts and messages are stored in your private repo <b>recherche-tino-contacts</b>, not on this public site. Paste your GitHub access key once on each device you use (it stays in this browser only).'+(v&&v.error?' <b style="color:var(--copper)">The saved key did not work ('+esc(v.error)+'): paste a new one.</b>':'')+'</p><div class="two"><label>GitHub access key<input id="vkey" type="password" placeholder="github_pat_…" autocomplete="off"></label><div style="align-self:end"><button class="btn primary" type="button" id="vsave">Connect</button></div></div></div>';
     var s=document.getElementById("vsave");if(s)s.onclick=function(){var k=document.getElementById("vkey").value.trim();if(!k)return;try{localStorage.setItem("rt-vault",k)}catch(e){}
-      loadVault().then(function(d){state.vault=d;state.contacts=Array.isArray(d)?d:[];vaultUI();renderContacts();toast(Array.isArray(d)?"Vault connected":"Key refused")})};
-    var dsc=document.getElementById("vdis");if(dsc)dsc.onclick=function(){try{localStorage.removeItem("rt-vault")}catch(e){}state.vault=null;state.contacts=[];vaultUI();renderContacts()};
+      loadVault().then(function(d){state.vault=d;state.contacts=Array.isArray(d)?d:[];vaultUI();renderContacts();toast(Array.isArray(d)?"Vault connected":"Key refused");if(Array.isArray(d))pullApps()})};
+    var dsc=document.getElementById("vdis");if(dsc)dsc.onclick=function(){try{localStorage.removeItem("rt-vault")}catch(e){}state.vault=null;state.contacts=[];appSha=null;sync="local";vaultUI();renderContacts();syncUI()};
   }
   function gotoTab(name){var t=document.querySelector('.tab[data-tab="'+name+'"]');if(t)t.click()}
 
@@ -567,10 +836,20 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
       document.getElementById("cform").scrollIntoView({behavior:"smooth",block:"start"});document.querySelector('#cform [name=name]').focus({preventScroll:true});return}
     if((b=e.target.closest("[data-copy]"))){copy(b.getAttribute("data-copy"));return}
     if((b=e.target.closest("[data-unpend]"))){var u=b.getAttribute("data-unpend");pend=pend.filter(function(p){return p.url!==u});saveC();renderContacts();return}
-    b=e.target.closest("[data-act]");if(!b)return;
-    var id=b.closest(".card").getAttribute("data-id");var act=b.getAttribute("data-act");
-    store[id]=store[id]||{};store[id][act]=!store[id][act];save();render();
+    if((b=e.target.closest("[data-prep]"))){e.preventDefault();openPrep(b.getAttribute("data-prep"));return}
+    if((b=e.target.closest("[data-track]"))){openTrack(b.getAttribute("data-track"));return}
+    if((b=e.target.closest("[data-arem]"))){var rk=b.getAttribute("data-arem");if(confirm("Stop tracking this application? Its stage, notes and prep will be removed.")){dropApp(rk);closeDlg();toast("Removed")}return}
+    if((b=e.target.closest("[data-astage]"))){appStage=b.getAttribute("data-astage");renderApps();return}
+    if((b=e.target.closest("[data-save]"))){var sk=b.getAttribute("data-save");var ex=appOf(sk);
+      if(!ex){putApp(newApp(sk,"Saved"));toast("Saved to Applications")}else if(ex.stage==="Saved"){dropApp(sk)}else openTrack(sk);return}
   });
+  document.getElementById("astage").innerHTML=STAGES.map(function(s){return '<option'+(s==="Applied"?" selected":"")+'>'+s+'</option>'}).join("");
+  document.getElementById("aform").addEventListener("submit",function(e){e.preventDefault();var f=this.elements;var now=new Date().toISOString();var k="custom-"+Date.now();
+    putApp({key:k,org:f.org.value.trim(),title:f.title.value.trim(),url:f.url.value.trim(),stage:f.stage.value,history:[{stage:f.stage.value,at:now}],updatedAt:now});this.reset();f.stage.value="Applied";toast("Added")});
+  document.getElementById("aexport").addEventListener("click",function(){var blob=new Blob([JSON.stringify(apps,null,1)],{type:"application/json"});var u=URL.createObjectURL(blob);
+    var l=document.createElement("a");l.href=u;l.download="recherche-tino-applications-"+new Date().toISOString().slice(0,10)+".json";document.body.appendChild(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(u)},1000)});
+  document.getElementById("aimport").addEventListener("change",function(e){var file=e.target.files[0];if(!file)return;var r=new FileReader();
+    r.onload=function(){try{var d=JSON.parse(r.result);if(!d||typeof d!=="object"||Array.isArray(d))throw 0;mergeIn(d);schedulePush();render();toast("Backup restored")}catch(x){toast("This file is not a backup")}e.target.value=""};r.readAsText(file)});
   document.getElementById("dlg").addEventListener("click",function(e){if(e.target===this)closeDlg()});
   document.addEventListener("change",function(e){var s=e.target.closest("[data-cstat]");if(!s)return;var id=s.getAttribute("data-cstat");
     cstore[id]={s:s.value,at:new Date().toISOString()};saveC();renderContacts()});
@@ -591,6 +870,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   document.getElementById("q").addEventListener("input",function(e){state.q=e.target.value;render()});
   document.getElementById("onlyNew").addEventListener("change",function(e){state.onlyNew=e.target.checked;render()});
   document.getElementById("onlyMine").addEventListener("change",function(e){state.onlyMine=e.target.checked;render()});
+  document.getElementById("onlyStrong").addEventListener("change",function(e){state.onlyStrong=e.target.checked;render()});
   document.getElementById("sort").addEventListener("change",function(e){state.sort=e.target.value;render()});
   var themes=["auto","light","dark"],ti=0;
   try{var saved=localStorage.getItem("rt-theme");if(saved)ti=Math.max(0,themes.indexOf(saved))}catch(e){}
@@ -601,13 +881,14 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   chips("f-contract",CONTRACTS,"contract");chips("f-zone",ZONES,"zone");chips("f-type",TYPES,"type");
   (function(){var el=document.getElementById("f-ftype");TYPES.forEach(function(v){var b=document.createElement("button");b.className="chip";b.textContent=v;b.setAttribute("aria-pressed","false");
     b.onclick=function(){var s=state.f.ftype;if(s.has(v))s.delete(v);else s.add(v);b.setAttribute("aria-pressed",s.has(v));renderFirms()};el.appendChild(b)})})();
-  load();loadC();
+  load();loadC();loadApps();
   Promise.all(["jobs","calendar","discover","digest","meta","firms","targets"].map(get).concat([loadVault()])).then(function(r){
     state.jobs=Array.isArray(r[0])?r[0]:[];state.calendar=Array.isArray(r[1])?r[1]:[];state.discover=Array.isArray(r[2])?r[2]:[];state.digest=Array.isArray(r[3])?r[3]:[];state.meta=r[4]||{};
     state.firms=Array.isArray(r[5])?r[5]:[];state.targets=Array.isArray(r[6])?r[6]:[];state.vault=r[7];state.contacts=Array.isArray(r[7])?r[7]:[];vaultUI();renderTargets();
     renderFirms();fillOffers();renderContacts();
     var m=state.meta;document.getElementById("upd").innerHTML="Daily: "+fmtStamp(m.daily&&m.daily.at)+(m.daily?" · +"+m.daily.added:"")+"<br>Weekly: "+fmtStamp(m.weekly&&m.weekly.at);
-    renderSoon();renderDigest();renderCal();renderDisc();render();
+    migrate();renderSoon();renderDigest();renderCal();renderDisc();render();
+    if(Array.isArray(state.vault))pullApps();
   });
 })();
 </script>
