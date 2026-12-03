@@ -212,7 +212,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     <div class="prefs">
       <span class="pref"><b>Where</b> Paris → Europe → world</span>
       <span class="pref"><b>Contracts</b> Internship · Graduate · CDI/CDD · VIE</span>
-      <span class="pref"><b>Employers</b> MBB · Tier 2 · Big4 strategy · Corporate strategy</span>
+      <span class="pref"><b>Employers</b> MBB · Tier 2 · Big4 strategy · Accenture, Capgemini Invent, Wavestone… · Corporate strategy</span>
       <span class="pref"><b>Highlighted</b> ★ Energy · Automotive · Luxury (all sectors welcome)</span>
     </div>
   </section>
@@ -343,7 +343,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   "use strict";
   var ZONES=["Paris / Île-de-France","France (other)","UK / London","Europe","Asia","Rest of world","Remote"];
   var CONTRACTS=["Internship","Graduate programme","CDI","CDD","VIE"];
-  var TYPES=["Strategy consulting – MBB","Strategy consulting – Tier 2","Big4 strategy arm","Corporate strategy","Internal consulting"];
+  var TYPES=["Strategy consulting – MBB","Strategy consulting – Tier 2","Big4 strategy arm","Consulting firm – strategy practice","Corporate strategy","Internal consulting"];
   var state={jobs:[],calendar:[],discover:[],digest:[],meta:{},firms:[],contacts:[],f:{contract:new Set(),zone:new Set(),type:new Set(),ftype:new Set()},q:"",fq:"",onlyNew:false,onlyMine:false,onlyStrong:false,sort:"score",tab:"offers",targets:[]};
   var VAULT="TnG1612/recherche-tino-contacts";var REPO="https://github.com/"+VAULT;
   function vtoken(){try{return localStorage.getItem("rt-vault")||""}catch(e){return ""}}
@@ -398,7 +398,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     if(/strat|corporate dev|m&a|chief of staff|ceo office|bureau du ceo|cabinet de la direction|visiting associate|business analyst|associate consultant|junior consultant|consultant junior|consultant stagiaire|stagiaire consultant|consulting (analyst|intern)|consultant.{0,12}strat/i.test(ti)){tier=24;tl="core strategy role"}
     else if(/transformation|consult|conseil|performance|planning|planification|intelligence|veille|projets? (strat|transverse)|missions? (strat|transverse)|business (&|and) strategy|development|développement|analyst|analyste/i.test(ti)){tier=17;tl="strategy-adjacent role"}
     else{tier=11;tl="partly strategy"}
-    var ob={"Strategy consulting – MBB":6,"Strategy consulting – Tier 2":5,"Corporate strategy":4,"Big4 strategy arm":4,"Internal consulting":3}[j.orgType]||0;
+    var ob={"Strategy consulting – MBB":6,"Strategy consulting – Tier 2":5,"Corporate strategy":4,"Big4 strategy arm":4,"Consulting firm – strategy practice":4,"Internal consulting":3}[j.orgType]||0;
     parts.push(["Role: "+tl+(j.orgType?" · "+j.orgType:""),tier+ob,30]);
     var loc={"Paris / Île-de-France":20,"France (other)":14,"UK / London":10,"Europe":10,"Asia":10,"Rest of world":4,"Remote":9}[j.zone]||6;
     var sg=/singapore|singapour/i.test(j.location||"");if(sg)loc+=3;
@@ -661,6 +661,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     "Strategy consulting – MBB":["An online test first (for example McKinsey Solve or BCG Casey)","Two or three rounds of case interviews, plus personal-experience / fit questions","A final round with partners; offers often come within days"],
     "Strategy consulting – Tier 2":["CV and cover letter screen","Often a written case, Excel or numerical test","Two to four rounds of case + fit interviews, the last with a partner"],
     "Big4 strategy arm":["Online application, sometimes with aptitude tests","A case interview and a competency interview","A final interview with a director or partner"],
+    "Consulting firm – strategy practice":["Online application, often with a video or aptitude test","A case or business-situation interview plus a motivation/fit interview","A final interview with a manager or partner of the practice"],
     "Corporate strategy":["A screening call with HR","An interview with the hiring manager: motivation, company knowledge, often a mini-case or market question","Sometimes a take-home case or Excel/PowerPoint exercise, then a final with the head of strategy"],
     "Internal consulting":["A screening call with HR","Case + fit interviews, close to a consulting process","A final with the head of the internal consulting team"]};
   var ASK={consult:["What kind of projects would I join in the first months?","Are juniors staffed as generalists or in a practice?","What do interns who get a full-time offer do differently?","How is feedback given during a project?"],
