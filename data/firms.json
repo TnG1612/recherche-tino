@@ -453,7 +453,7 @@
    "Booz & Company",
    "PwC Strategy& France"
   ],
-  "type": "Big4 strategy arm",
+  "type": "Big4 consulting",
   "hq": "London, United Kingdom (PwC network); Paris team in Neuilly-sur-Seine",
   "paris": "Around 200 consultants in Paris (Consultor) based at PwC's Neuilly-sur-Seine campus, with 22 partners in France after the 2023 promotions; led since July 2026 by Laurent Guérin.",
   "founded": "1914 (Booz heritage); Strategy& brand since 2014",
@@ -515,7 +515,7 @@
    "EY Strategy and Transactions",
    "Ernst & Young"
   ],
-  "type": "Big4 strategy arm",
+  "type": "Big4 consulting",
   "hq": "London, United Kingdom (EY global); Parthenon originally Boston, USA",
   "paris": "In France about 650 consultants and 80 partners (2025), of which 200+ in Strategy & Transformation; Paris strategy teams sit at rue Saint-Lazare (9th) and move to One Monceau (8th) in 2026, with new regional offices in Bordeaux and Toulouse.",
   "founded": "1991 (Parthenon); EY-Parthenon since 2014",
@@ -573,7 +573,7 @@
    "Accenture Business Strategy",
    "Accenture Technology Strategy"
   ],
-  "type": "Consulting firm – strategy practice",
+  "type": "Large consulting firm",
   "hq": "Dublin, Ireland",
   "paris": "Accenture's Strategy & Consulting teams in France count about 1,500 people out of ~10,000 Accenture staff in the country (Jan 2025), including a ~100-person Technology Strategy team; strategy work covers M&A, strategic plans and large transformations.",
   "founded": "1989 (as Andersen Consulting; renamed Accenture 2001)",
@@ -627,7 +627,7 @@
    "Publicis Groupe",
    "Digital & AI Strategy"
   ],
-  "type": "Consulting firm – strategy practice",
+  "type": "Large consulting firm",
   "hq": "Boston, USA (Publicis Groupe HQ: Paris, France)",
   "paris": "Publicis Sapient France runs a strategy practice (data, tech and business strategy) inside its 'SPEED' model; the original Paris strategy unit (~30 consultants) was wound down in 2023, but new managing directors joined in 2024-25 and it is again hiring Digital & AI Strategy juniors and interns in 2026.",
   "founded": "1990 (Sapient); part of Publicis Groupe since 2015",
@@ -1211,7 +1211,7 @@
    "TotalEnergies SE",
    "Total"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Courbevoie (Paris La Défense), France",
   "paris": "Group HQ and corporate functions (strategy, M&A, branch strategy teams such as Marketing & Services' Strategy, Growth and New Business department) sit in the La Défense towers; Saft is also headquartered in the Paris region.",
   "founded": "1924",
@@ -1268,7 +1268,7 @@
    "Nutricia",
    "Evian (Danone)"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France",
   "paris": "Global HQ in Paris (new headquarters announced in Sept 2025 at rue La Fayette, Paris 9e), where global strategy, category and insights teams are based.",
   "founded": "1919",
@@ -1327,7 +1327,7 @@
    "Ampere",
    "Renault Group (incl. Alpine)"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Boulogne-Billancourt, France",
   "paris": "HQ in Boulogne-Billancourt (west Paris) hosts corporate strategy, partnerships and finance; the Technocentre in Guyancourt (Yvelines) hosts engineering.",
   "founded": "1899",
@@ -1384,7 +1384,7 @@
    "Euronext Securities",
    "Euronext Athens"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Amsterdam, Netherlands (main operational centre in Paris)",
   "paris": "Paris (La Défense) is the group's largest site, home to CEO Stéphane Boujnah's office and most group functions including strategy and corporate development.",
   "founded": "2000",
@@ -1439,7 +1439,7 @@
    "Van Cleef & Arpels",
    "Richemont France"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Geneva (Bellevue), Switzerland",
   "paris": "Cartier and Van Cleef & Arpels, its two largest Maisons, are headquartered in Paris, where Maison-level strategy, finance and business development teams sit; group strategy is run from Geneva.",
   "founded": "1988",
@@ -1487,7 +1487,7 @@
    "Martell Mumm Perrier-Jouët",
    "Pernod Ricard Global Travel Retail"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France",
   "paris": "Global HQ at 5 cours Paul Ricard (Paris 8e) houses group strategy, M&A and finance; Pernod Ricard France and other affiliates are also in Île-de-France.",
   "founded": "1975",
@@ -1538,7 +1538,7 @@
    "SOLIDWORKS",
    "Dassault Systèmes SE"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Vélizy-Villacoublay, France",
   "paris": "Global HQ campus in Vélizy-Villacoublay (Yvelines, south-west of Paris), where corporate strategy, business development and most European functions are located.",
   "founded": "1981",
@@ -1593,7 +1593,7 @@
    "La Redoute",
    "Galeries Lafayette Group"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France",
   "paris": "Head office and flagship store on boulevard Haussmann (Paris 9e), which generates about two-thirds of department-store activity and where group strategy and corporate teams sit.",
   "founded": "1893",
@@ -1647,7 +1647,7 @@
    "Eurazeo Investment Manager",
    "Idinvest Partners"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France",
   "paris": "Head office in Paris houses the investment teams (buyout, growth, private debt, real estate, infrastructure) and corporate strategy/finance functions.",
   "founded": "2001 (roots in Gaz et Eaux, 1881)",
@@ -1703,7 +1703,7 @@
    "Deloitte Digital",
    "Deloitte Belgium (Strategy / Monitor Deloitte)"
   ],
-  "type": "Big4 strategy arm",
+  "type": "Big4 consulting",
   "hq": "Deloitte France: Paris La Défense (Deloitte global: London)",
   "paris": "Monitor Deloitte's Paris team sits inside Deloitte France's consulting arm at La Défense. Its strategy offer is now branded 'Stratégie et croissance' (corporate strategy, new businesses, pricing, business-model transformation).",
   "founded": "1983 (Monitor Group, Cambridge MA); acquired by Deloitte in 2013",
@@ -1882,7 +1882,7 @@
    "Sia",
    "Sia Partners SAS"
   ],
-  "type": "Consulting firm – strategy practice",
+  "type": "Large consulting firm",
   "hq": "Paris, France",
   "paris": "Paris is the founding and largest office; France generates about 40% of revenue, and two new Paris partners were named in July 2026.",
   "founded": "1999",
@@ -1936,7 +1936,7 @@
    "frog (Capgemini Invent)",
    "Capgemini"
   ],
-  "type": "Consulting firm – strategy practice",
+  "type": "Large consulting firm",
   "hq": "Paris, France (Capgemini group); French base in Issy-les-Moulineaux",
   "paris": "The French teams are based at 145-151 quai du Président Roosevelt, Issy-les-Moulineaux, on the edge of Paris, where most strategy and transformation offers are posted.",
   "founded": "2018 (successor to Capgemini Consulting)",
@@ -1978,7 +1978,7 @@
    "Solucom",
    "Wavestone SA"
   ],
-  "type": "Consulting firm – strategy practice",
+  "type": "Large consulting firm",
   "hq": "Paris La Défense, France",
   "paris": "The Paris region is Wavestone's main hub. Most of its French consultants work on transformation projects for CAC 40 and SBF 120 companies; there are also French offices in Nantes, Lyon and Marseille.",
   "founded": "1990 (as Solucom; renamed Wavestone in 2016)",
@@ -2069,7 +2069,7 @@
    "Eurogroup Consulting France",
    "EGC"
   ],
-  "type": "Consulting firm – strategy practice",
+  "type": "Large consulting firm",
   "hq": "Courbevoie (Paris La Défense), France",
   "paris": "Head office at 25 quai du Président Paul Doumer, Courbevoie (Workstation – La Défense), home to about 400 staff who handle 700+ missions a year.",
   "founded": "1982",
@@ -2115,7 +2115,7 @@
   "aliases": [
    "Veolia Environnement"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Aubervilliers (Paris area), France",
   "paris": "Group headquarters and corporate functions (strategy, finance, business development) sit in Aubervilliers, just north of Paris, alongside large Île-de-France operating businesses.",
   "founded": "1853 (as Compagnie Générale des Eaux)",
@@ -2161,7 +2161,7 @@
    "ENGIE",
    "GDF Suez"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "La Garenne-Colombes (Paris area), France",
   "paris": "Group headquarters and corporate teams (strategy, M&A, finance) are on the Engie campus in La Garenne-Colombes, west of Paris near La Défense.",
   "founded": "2008 (GDF Suez merger; renamed Engie in 2015)",
@@ -2207,7 +2207,7 @@
    "Électricité de France",
    "EDF Group"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France",
   "paris": "Group headquarters and corporate directorates (strategy, international, finance) are in central Paris (8th arrondissement), with many subsidiaries and engineering centres across Île-de-France.",
   "founded": "1946",
@@ -2259,7 +2259,7 @@
    "Schneider",
    "SE"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Rueil-Malmaison (Paris area), France",
   "paris": "Global headquarters and corporate strategy teams are in Rueil-Malmaison, west of Paris, where many head-office internships (e.g. strategic and competitive intelligence) are based.",
   "founded": "1836",
@@ -2305,7 +2305,7 @@
   "aliases": [
    "L'Air Liquide"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France",
   "paris": "Group head office (siège social) and corporate functions, including strategy and group operations control, are in central Paris (7th arrondissement), with R&D at Paris-Saclay.",
   "founded": "1902",
@@ -2350,7 +2350,7 @@
   "aliases": [
    "Compagnie de Saint-Gobain"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Courbevoie (La Défense, Paris area), France",
   "paris": "Group headquarters and corporate strategy teams are in the Saint-Gobain tower at La Défense (Courbevoie), with France being the group's largest country of operations.",
   "founded": "1665",
@@ -2402,7 +2402,7 @@
    "Siemens AG",
    "Siemens France"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Munich, Germany",
   "paris": "Siemens France is headquartered in the La Défense business district (Paris area), with just over 6,000 employees and about €2.4bn revenue in France (FY2024); many Paris-region roles are also posted in Saint-Denis.",
   "founded": "1847",
@@ -2450,7 +2450,7 @@
    "LafargeHolcim",
    "Lafarge"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Zug, Switzerland",
   "paris": "In France the group operates as Holcim France (formerly Lafarge France) with Paris-region offices (current postings include Nanterre) and many plants nationwide; group strategy sits in Switzerland.",
   "founded": "1912",
@@ -2496,7 +2496,7 @@
    "Ferrari N.V.",
    "Ferrari S.p.A."
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Maranello (Modena), Italy",
   "paris": "No corporate or strategy team in Paris: strategy, finance and brand functions sit at the Maranello headquarters, and France is covered through the dealer network.",
   "founded": "1939 (Auto Avio Costruzioni); first Ferrari road car 1947",
@@ -2550,7 +2550,7 @@
    "FCA",
    "Fiat Chrysler Automobiles"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Amsterdam (Hoofddorp), Netherlands; main operational hubs in Poissy (France), Turin and Auburn Hills (US)",
   "paris": "Large Île-de-France footprint, with the Poissy headquarters campus and Vélizy/Carrières-sous-Poissy sites, where many global corporate functions, including strategy and transformation teams, are based.",
   "founded": "2021 (merger of PSA and FCA)",
@@ -2607,7 +2607,7 @@
    "Groupe Michelin",
    "Michelin Group"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Clermont-Ferrand, France",
   "paris": "Most corporate functions, including strategy, are at the Clermont-Ferrand headquarters and global R&D centre; the Paris region has a smaller presence, so expect strategy roles to be in Auvergne.",
   "founded": "1889",
@@ -2658,7 +2658,7 @@
   "aliases": [
    "Valeo SE"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France",
   "paris": "Group headquarters, including corporate strategy, are in Paris, and the group has major R&D and business-group sites across Île-de-France.",
   "founded": "1923 (as Société Anonyme Française du Ferodo)",
@@ -2713,7 +2713,7 @@
    "Forvia Hella",
    "Hella"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Nanterre (Hauts-de-Seine), France",
   "paris": "Group headquarters, including corporate strategy, M&A and the IGNITE transformation teams, are in Nanterre, just west of Paris.",
   "founded": "1997 as Faurecia; became Forvia in 2022 after acquiring Hella",
@@ -2768,7 +2768,7 @@
    "Airbus Helicopters",
    "Airbus Defence and Space"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Leiden, Netherlands (registered); operational headquarters in Blagnac/Toulouse, France",
   "paris": "Corporate Strategy sits in Blagnac (Toulouse); the Paris region hosts Airbus offices and the Élancourt (Defence and Space) and Paris Le Bourget sites.",
   "founded": "1970 (Airbus Industrie)",
@@ -2819,7 +2819,7 @@
    "Safran SA",
    "Groupe Safran"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France",
   "paris": "Group headquarters functions, including Strategy and M&A (for example a 'Manager M&A / analyse stratégique' role in Malakoff), are in Paris and the inner suburbs, and many subsidiaries have sites across Île-de-France.",
   "founded": "2005 (merger of Snecma and Sagem)",
@@ -2873,7 +2873,7 @@
    "Banque publique d'investissement",
    "Bpifrance Le Hub"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Maisons-Alfort (Val-de-Marne), France",
   "paris": "Headquarters and national teams (investment, innovation, strategy) are in Maisons-Alfort and Paris, where Le Hub (the start-up / large-corporate open-innovation unit) is also based; there are 50 regional offices in total.",
   "founded": "2012–2013 (merger of OSEO, CDC Entreprises and FSI)",
@@ -2928,7 +2928,7 @@
    "Christian Dior",
    "LVMH (incl. Sephora)"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France (avenue Montaigne, 8th arr.)",
   "paris": "Group holding, including corporate strategy, finance and M&A teams, sits in Paris 8th, with many Maisons (Louis Vuitton, Dior, Sephora) also headquartered in Paris.",
   "founded": "1987",
@@ -2982,7 +2982,7 @@
    "Balenciaga",
    "Kering Eyewear"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France (rue de Sèvres, 7th arr.)",
   "paris": "Corporate headquarters, including group strategy, finance and sustainability teams, is in Paris 7th; Saint Laurent and Balenciaga are also Paris-based.",
   "founded": "1963",
@@ -3033,7 +3033,7 @@
    "Hermès International",
    "Hermes"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France (rue du Faubourg Saint-Honoré, 8th arr.)",
   "paris": "Head office is on rue du Faubourg Saint-Honoré, with large corporate and métier teams in Pantin (Greater Paris), where many internships are based.",
   "founded": "1837",
@@ -3079,7 +3079,7 @@
    "Chanel Limited",
    "Chanel SAS"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "London, UK (global HQ); main French operations in Neuilly-sur-Seine and Paris",
   "paris": "Fashion, Watches & Fine Jewellery and Fragrance & Beauty teams sit in Paris and Neuilly-sur-Seine, where Chanel Europe corporate internships (finance, legal, strategy-adjacent) are based.",
   "founded": "1910",
@@ -3126,7 +3126,7 @@
    "LOreal",
    "L'Oreal"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Clichy (Greater Paris), France",
   "paris": "Global headquarters in Clichy, just outside Paris, hosts group strategy, finance and Beauty Tech teams, with R&I in Saint-Ouen and Aulnay.",
   "founded": "1909",
@@ -3180,7 +3180,7 @@
    "Novotel",
    "Sofitel"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Issy-les-Moulineaux (Greater Paris), France",
   "paris": "Global headquarters is in Issy-les-Moulineaux, where central strategy, development, brand and finance teams (including the Luxury & Lifestyle development office) sit.",
   "founded": "1967",
@@ -3227,7 +3227,7 @@
    "Decathlon Group",
    "Decathlon SE"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Villeneuve-d'Ascq (near Lille), France",
   "paris": "Corporate and strategy teams sit mainly in Villeneuve-d'Ascq and Lille; Paris hosts flagship stores and some regional teams rather than group strategy.",
   "founded": "1976",
@@ -3273,7 +3273,7 @@
    "Laboratoires Arkopharma",
    "Arkopharma Group"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Carros (near Nice), France",
   "paris": "No significant Paris strategy team: management, marketing and production are based in Carros near Nice, with group strategy influenced by parent Dermapharm in Germany.",
   "founded": "1980 (legal entity registered 1976)",
@@ -3322,7 +3322,7 @@
    "Papernest Energie",
    "Souscritoo"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France (170 boulevard de la Villette, Paris 19e)",
   "paris": "Head office in Paris 19e alongside a large customer-service site in Reims and its biggest hub in Barcelona (22@ district); Paris hosts the strategy, operations and corporate-strategy teams recruiting the Strategy & Operations and Corporate Strategy analyst interns.",
   "founded": "2015 (as Souscritoo; renamed Papernest in 2017)",
@@ -3579,7 +3579,7 @@
    "Ardian Investment",
    "AXA Private Equity"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France (20 place Vendôme)",
   "paris": "Global headquarters at 20 place Vendôme (Paris 1er), home to most investment teams and to central functions such as Corporate Development (strategy & M&A of the firm itself), risk, legal and investor relations; Ardian France is led by Mathias Burghardt (2025).",
   "founded": "1996 (as AXA Private Equity; independent as Ardian since 2013)",
@@ -3636,7 +3636,7 @@
    "Edenred Group",
    "Ticket Restaurant"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Issy-les-Moulineaux (Paris area), France – 14-16 boulevard Garibaldi",
   "paris": "Group head office in Issy-les-Moulineaux, just outside Paris, hosting group functions (Strategy, M&A, Finance, Digital) as well as Edenred France.",
   "founded": "2010 (spun off from Accor; Ticket Restaurant brand dates back to the 1960s)",
@@ -3694,7 +3694,7 @@
    "A W Edwards",
    "Vannoy Construction"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Guyancourt (Saint-Quentin-en-Yvelines), France – 'Challenger' campus, 1 avenue Eugène Freyssinet",
   "paris": "Headquartered at the Challenger campus in Guyancourt (Yvelines, ~30 min from Paris), where group functions including corporate strategy sit; parent Bouygues SA is in Paris.",
   "founded": "1952 (Bouygues group founded by Francis Bouygues)",
@@ -3750,7 +3750,7 @@
    "SNCF Voyageurs",
    "Groupe SNCF"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Campus Étoiles, 2 place aux Étoiles, 93200 Saint-Denis, France",
   "paris": "Head office in Saint-Denis, just north of Paris, where the TGV Europe market strategy internship is based. Group headcount in France was 218,700 at H1 2026; the size of the strategy teams is not disclosed. Relevant teams: SNCF Voyageurs strategy, the group's strategy and finance function and the CEO's Cabinet.",
   "founded": "1938 (1 January); reorganised as a state-owned holding on 1 January 2020",
@@ -3810,7 +3810,7 @@
    "Talan Consulting",
    "Nova Consulting (Talan)"
   ],
-  "type": "Consulting firm – strategy practice",
+  "type": "Large consulting firm",
   "hq": "Paris, France",
   "paris": "Paris is the group base, with offices mainly in the 16th arrondissement and the Marais (Hellowork listing, July 2026). Talan's consulting arm counts over 800 people worldwide (February 2026), targeting 1,500 by 2030; the Paris split is not disclosed. Relevant teams: strategy consulting built around Nova Consulting (acquired April 2025), and the in-house M&A Strategy team.",
   "founded": "2002 (predecessor Telease Consulting, 1989)",
@@ -3874,7 +3874,7 @@
    "Societe Generale",
    "SG"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris – La Défense, France",
   "paris": "The General Inspection is based at La Défense, with about 100 inspectors plus regulatory affairs and support teams (2027 programme posting). The bank has about 40,000 employees in France (January 2026). Relevant team: General Inspection, which reviews strategy, risk and process efficiency across the group.",
   "founded": "Not disclosed",
@@ -3933,7 +3933,7 @@
    "KPMG France",
    "KPMG Strategy Group"
   ],
-  "type": "Big4 strategy arm",
+  "type": "Big4 consulting",
   "hq": "La Défense, France (KPMG France headquarters)",
   "paris": "KPMG Strategy has about 150 experts (March 2026). KPMG France is headquartered at La Défense; the former GSG strategy practice moved to the 8th arrondissement in January 2020, and its current location was not confirmed. Relevant teams: growth strategy, due diligence, integration and carve-outs, operating model transformation, and private equity.",
   "founded": "KPMG Strategy launched March 2026, replacing GSG (France, 2019), whose team dates from 2015",
@@ -3986,7 +3986,7 @@
   "id": "sanofi",
   "name": "Sanofi",
   "aliases": [],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "46 avenue de la Grande Armée, 75017 Paris, France",
   "paris": "Registered head office in the 17th arrondissement, with Gentilly and Vitry-sur-Seine among the main early-career locations nearby (13 and 20 openings in November 2026). France holds 108 of 218 early-career openings. Relevant teams: Digital Data & Technology and Transformation & Project Management; the size of the digital/AI unit is not disclosed.",
   "founded": "1973 (per justETF company profile)",
@@ -4037,7 +4037,7 @@
   "aliases": [
    "Orano Group"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "125 avenue de Paris, Châtillon (Hauts-de-Seine), France",
   "paris": "Head office in Châtillon, just south of Paris, where the Chargé de mission Stratégie role sits. Orano has about 18,500 employees (2026); head office size is not disclosed. Relevant teams: the Stratégie department within the Clients, Strategy, Marketing and Communication direction, working with the M&A direction.",
   "founded": "2018 under the Orano name, after the restructuring of Areva (formed 2001)",
@@ -4093,7 +4093,7 @@
    "HOP!",
    "Air France KLM"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Roissypôle complex, Charles de Gaulle Airport (Tremblay-en-France), Paris area, France",
   "paris": "Head office at Roissy-Charles de Gaulle, with most Air France work-study roles at Roissy and Orly (2026). Paris-area headcount is not disclosed. Relevant teams: internal consulting and project management at HOP!, plus group strategy.",
   "founded": "2004 (5 May, merger of Air France and KLM)",
@@ -4152,7 +4152,7 @@
   "id": "amundi",
   "name": "Amundi",
   "aliases": [],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "91-93 boulevard Pasteur, 75015 Paris, France",
   "paris": "Head office in the 15th arrondissement; Paris headcount is not disclosed. Relevant teams: the Strategy, Finance and Control division led by Deputy CEO Nicolas Calcoen, and the small business strategy team behind the Business Strategy Analyst internship.",
   "founded": "2010, by merging the asset-management arms of Crédit Agricole and Société Générale",
@@ -4216,7 +4216,7 @@
    "Alvarez & Marsal France",
    "Alvarez & Marsal Holdings"
   ],
-  "type": "Consulting firm – strategy practice",
+  "type": "Large consulting firm",
   "hq": "New York, United States (founded there in 1983)",
   "paris": "Paris office at rue de Laborde (Paris 8e), ~250 employees per its recruiting page (2026); A&M passed 400 partners and staff in France in early 2026 (Consultor). Teams include restructuring (~20% of Paris activity in 2025), transaction advisory/due diligence, cost transformation, Private Equity Performance Improvement, Digital & Technology Services, a growing strategy consulting team built from ex-Oliver Wyman/Kearney/McKinsey/Bain partners, and a Financial Services Industry group advising French and European financial institutions and PE sponsors.",
   "founded": "1983",
@@ -4278,7 +4278,7 @@
    "Agence Mantu",
    "ex-Groupe Amaris"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Geneva, Switzerland",
   "paris": "Strong French footprint through its brands (Amaris Consulting, Agence Mantu, Arneo, WEMEAN, LittleBig Connection, Portalia); its communications and influence arm has 130+ staff in Paris, Lille and Marseille after the .Becoming acquisition (Nov 2025). The Group Strategy & Transformation team (offer based in Barcelona) reports to the Head of Strategy & Transformation and supports the Accelerate 2030 plan, ExCom and Board.",
   "founded": "2007 (as Amaris)",
@@ -4339,7 +4339,7 @@
    "Doctolib SAS",
    "Doctolib France"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Levallois-Perret (Paris area), France",
   "paris": "Headquarters in Levallois-Perret, where the Corporate Development team sits; it reports directly to the CFO, works with the Comex and has two poles: Corporate Strategy and External Growth (M&A, fundraising, investor relations).",
   "founded": "2013",
@@ -4393,7 +4393,7 @@
    "Temasek Holdings (Private) Limited",
    "Temasek Singapore"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Singapore",
   "paris": "No Paris office: 13 offices in 9 countries (Mar 2026), growing to 15 offices in 11 countries in 2027 with Abu Dhabi and Riyadh. The relevant team is the Portfolio Strategy & Risk Group (PSRG) in Singapore, incl. its Portfolio Construction and Partnerships desks.",
   "founded": "1974 (incorporated 25 June 1974)",
@@ -4461,7 +4461,7 @@
    "Carrefour Management",
    "Atacadão"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Massy (Essonne), France – 93 avenue de Paris",
   "paris": "Group head office in Massy (Paris region), home of Carrefour Management, the group-level entity that runs the V.I.E Talent Carrefour programme and posts strategy, pricing, commercial-strategy, supply-transformation and e-commerce/quick-commerce V.I.E roles abroad (Oct 2026); Carrefour France also recruits 'chef de projet stratégique' interns in the Paris region.",
   "founded": "1959",
@@ -4524,7 +4524,7 @@
    "Groupe SCOR",
    "SCOR Global Reinsurance France"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France",
   "paris": "Group headquarters in Paris (incl. the Kléber office), where group functions sit: the Group M&A and Strategy team (prepares and executes M&A and strategic operations), P&C Strategy & Development, Capital Management and Prudential Regulation Strategy all recruit interns (2026 postings). Since Jan 2026 the former Irish subsidiary, now SCOR Global Reinsurance France, is also based at the Paris HQ.",
   "founded": "1970",
@@ -4586,7 +4586,7 @@
    "Curium Biopharma",
    "Curium US Holdings"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France – 12 rue Lord Byron, 75008 (per Curium job posting, 2026)",
   "paris": "Paris HQ (8e) hosts the Corporate, Biopharma and International Strategy teams and Business Development & Licensing (Curium Biopharma), which recruits strategy/corporate-development interns; in France Curium employs 750+ people across 13 production sites, incl. Saclay (2026).",
   "founded": "2017 (merger of IBA Molecular and Mallinckrodt Nuclear Medicine LLC, backed by CapVest)",
@@ -4651,7 +4651,7 @@
    "GrabCar",
    "Grab Financial Group"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Singapore – 3 Media Close",
   "paris": "No Paris presence; operations limited to Southeast Asia (Singapore, Malaysia, Indonesia, Thailand, Philippines, Vietnam, Cambodia, Myanmar). Relevant team: Strategy & Insights within Singapore Operations, which owns the Singapore Country Strategy.",
   "founded": "2012",
@@ -4710,7 +4710,7 @@
    "Thales Alenia Space Italia",
    "Thales Alenia"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Cannes, France (corporate headquarters, Cannes site, per company press release, Jun 2026)",
   "paris": "No Paris HQ: corporate HQ and a major satellite integration plant (~15,000 m² of clean rooms) are in Cannes, and the Strategy Directorate's internships (Strategy & Sustainability, Space Business Catalyst) are posted in Toulouse (2026). Part of the Paris-listed Thales group.",
   "founded": "2007 (successor to Alcatel Alenia Space)",
@@ -4777,7 +4777,7 @@
    "AXA XL",
    "AXA Climate"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France (AXA SA, listed on Euronext Paris, ticker CS)",
   "paris": "Group head office in Paris; AXA Group Operations' GO Strategy team recruits strategy interns in Paris and AXA France runs strategic-project internships in Nanterre (Nov 2026).",
   "founded": "1985 (AXA name launched; roots in Ancienne Mutuelle de Rouen, early 19th century)",
@@ -4839,7 +4839,7 @@
    "Fatton Lyseo Ovrsea",
    "Fatton Lyseo"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Paris, France (OVRSEA; the merged Fatton Lyseo Ovrsea group communicates from Paris and Lyon, 2026)",
   "paris": "OVRSEA's teams are based in Paris (10e), where its Business & Strategy Analyst internships are located (2026); other OVRSEA offices are in Marseille, Barcelona, Milan and Miami.",
   "founded": "2017 (by five co-founders incl. CEO Arthur Barillas)",
@@ -4961,7 +4961,7 @@
    "Ipsen Group",
    "Ipsen Biopharmaceuticals"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Boulogne-Billancourt (Paris area), France – 65 quai Georges Gorse, 92100",
   "paris": "Global HQ in Boulogne-Billancourt next to Paris, one of Ipsen's three global hubs (US, France, UK); the Paris-based Strategy & Transformation team currently recruits interns (Nov 2026).",
   "founded": "1929",
@@ -5023,7 +5023,7 @@
    "BearingPoint B.V.",
    "BearingPoint Consulting"
   ],
-  "type": "Consulting firm – strategy practice",
+  "type": "Large consulting firm",
   "hq": "Amsterdam, Netherlands",
   "paris": "Office in Paris La Défense hosting a Strategy & Performance community that recruits 6-month interns (2026); three Paris-based consultants were among the 14 new global partners admitted in July 2026.",
   "founded": "2009 as an independent partnership (management buyout of the European business, ~€70m); roots in KPMG Consulting, renamed BearingPoint in 2001",
@@ -5088,7 +5088,7 @@
    "Allianz Partners",
    "Allianz Direct"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Munich, Germany",
   "paris": "Allianz France is based at 1 cours Michelet, Paris La Défense (2026); France-specific headcount and revenue Not disclosed in sources consulted.",
   "founded": "Not disclosed (in sources consulted)",
@@ -5151,7 +5151,7 @@
    "Egis Conseil",
    "Lochner (Egis)"
   ],
-  "type": "Corporate strategy",
+  "type": "Company (in-house)",
   "hq": "Guyancourt (Saint-Quentin-en-Yvelines, Paris region), France – per Egis website contact page",
   "paris": "Group head office in the Paris region (Guyancourt); the group strategy team recruits an end-of-studies 'Stagiaire Analyste Stratégique' in Paris/Île-de-France (Oct 2026). Egis ranked 1st in France in ENR's 2026 Top 150 Global Design Firms.",
   "founded": "Not disclosed (in sources consulted)",

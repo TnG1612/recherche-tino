@@ -212,7 +212,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     <div class="prefs">
       <span class="pref"><b>Where</b> Paris → Europe → world</span>
       <span class="pref"><b>Contracts</b> Internship · Graduate · CDI/CDD · VIE</span>
-      <span class="pref"><b>Employers</b> MBB · Tier 2 · Big4 strategy · Accenture, Capgemini Invent, Wavestone… · Corporate strategy</span>
+      <span class="pref"><b>Employers</b> Strategy firms · Big4 &amp; large consulting firms · the biggest companies</span>
       <span class="pref"><b>Highlighted</b> ★ Energy · Automotive · Luxury (all sectors welcome)</span>
     </div>
   </section>
@@ -237,6 +237,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
       <input class="search" id="q" type="search" placeholder="Search a firm, a sector, a city…" aria-label="Search offers">
       <div class="chips" id="f-contract"><span class="lab">Contract</span></div>
       <div class="chips" id="f-zone"><span class="lab">Where</span></div>
+      <div class="chips" id="f-focus"><span class="lab">Focus</span></div>
       <div class="chips" id="f-type"><span class="lab">Employer</span></div>
       <div class="row">
         <div class="chips" style="gap:14px"><label class="chips" style="gap:8px"><input type="checkbox" id="onlyNew"> <span style="font-size:13px">Only new in the last 48h</span></label><label class="chips" style="gap:8px"><input type="checkbox" id="onlyMine"> <span style="font-size:13px">Only ★ my sectors</span></label><label class="chips" style="gap:8px"><input type="checkbox" id="onlyStrong"> <span style="font-size:13px">Only strong matches (fit 75+)</span></label></div>
@@ -343,8 +344,10 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   "use strict";
   var ZONES=["Paris / Île-de-France","France (other)","UK / London","Europe","Asia","Rest of world","Remote"];
   var CONTRACTS=["Internship","Graduate programme","CDI","CDD","VIE"];
-  var TYPES=["Strategy consulting – MBB","Strategy consulting – Tier 2","Big4 strategy arm","Consulting firm – strategy practice","Corporate strategy","Internal consulting"];
-  var state={jobs:[],calendar:[],discover:[],digest:[],meta:{},firms:[],contacts:[],f:{contract:new Set(),zone:new Set(),type:new Set(),ftype:new Set()},q:"",fq:"",onlyNew:false,onlyMine:false,onlyStrong:false,sort:"score",tab:"offers",targets:[]};
+  var TYPES=["Strategy consulting – MBB","Strategy consulting – Tier 2","Big4 consulting","Large consulting firm","Company (in-house)","Internal consulting"];
+  var FOCUS=["Strategy","Management consulting & transformation","Business & management roles"];
+  function focusOf(j){return j.focus||"Strategy"}
+  var state={jobs:[],calendar:[],discover:[],digest:[],meta:{},firms:[],contacts:[],f:{contract:new Set(),zone:new Set(),type:new Set(),focus:new Set(),ftype:new Set()},q:"",fq:"",onlyNew:false,onlyMine:false,onlyStrong:false,sort:"score",tab:"offers",targets:[]};
   var VAULT="TnG1612/recherche-tino-contacts";var REPO="https://github.com/"+VAULT;
   function vtoken(){try{return localStorage.getItem("rt-vault")||""}catch(e){return ""}}
   function loadVault(){var t=vtoken();if(!t)return Promise.resolve(null);
@@ -398,7 +401,8 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     if(/strat|corporate dev|m&a|chief of staff|ceo office|bureau du ceo|cabinet de la direction|visiting associate|business analyst|associate consultant|junior consultant|consultant junior|consultant stagiaire|stagiaire consultant|consulting (analyst|intern)|consultant.{0,12}strat/i.test(ti)){tier=24;tl="core strategy role"}
     else if(/transformation|consult|conseil|performance|planning|planification|intelligence|veille|projets? (strat|transverse)|missions? (strat|transverse)|business (&|and) strategy|development|développement|analyst|analyste/i.test(ti)){tier=17;tl="strategy-adjacent role"}
     else{tier=11;tl="partly strategy"}
-    var ob={"Strategy consulting – MBB":6,"Strategy consulting – Tier 2":5,"Corporate strategy":4,"Big4 strategy arm":4,"Consulting firm – strategy practice":4,"Internal consulting":3}[j.orgType]||0;
+    var ob={"Strategy consulting – MBB":6,"Strategy consulting – Tier 2":5,"Company (in-house)":4,"Big4 consulting":4,"Large consulting firm":4,"Internal consulting":3}[j.orgType]||0;
+    var fc=focusOf(j);if(fc!=="Strategy"){tier=fc==="Management consulting & transformation"?17:13;tl=fc.toLowerCase()}
     parts.push(["Role: "+tl+(j.orgType?" · "+j.orgType:""),tier+ob,30]);
     var loc={"Paris / Île-de-France":20,"France (other)":14,"UK / London":10,"Europe":10,"Asia":10,"Rest of world":4,"Remote":9}[j.zone]||6;
     var sg=/singapore|singapour/i.test(j.location||"");if(sg)loc+=3;
@@ -439,7 +443,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     return '<article class="card'+(a&&APPLIED.indexOf(a.stage)>=0?" applied":(mySector(j)?" mine":""))+'" data-id="'+esc(j.id)+'">'+
       '<div class="top"><div class="org">'+esc(j.org)+'</div><div class="badges">'+fitBadge(j)+(adv?'<span class="b stage">'+esc(a.stage)+'</span>':"")+(mySector(j)?'<span class="b star">★ '+mySector(j)+'</span>':"")+(isNew(j)?'<span class="b new">New</span>':"")+'</div></div>'+
       '<h3>'+esc(j.title)+'</h3>'+
-      '<div class="badges"><span class="b ct">'+esc(j.contract)+'</span><span class="b">'+esc(j.location)+'</span>'+(j.sector?'<span class="b">'+esc(j.sector)+'</span>':"")+(j.start?'<span class="b">Start: '+esc(j.start)+'</span>':"")+dl+'</div>'+
+      '<div class="badges"><span class="b'+(focusOf(j)==="Strategy"?" ct":"")+'">'+esc(focusOf(j))+'</span><span class="b ct">'+esc(j.contract)+'</span><span class="b">'+esc(j.location)+'</span>'+(j.sector?'<span class="b">'+esc(j.sector)+'</span>':"")+(j.start?'<span class="b">Start: '+esc(j.start)+'</span>':"")+dl+'</div>'+
       (j.summary?'<p class="sum">'+esc(j.summary)+'</p>':"")+
       (j.fit?'<p class="fit"><b>Why you:</b> '+esc(j.fit)+'</p>':"")+
       (j.note?'<p class="note">⚠︎ '+esc(j.note)+'</p>':"")+
@@ -461,10 +465,11 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
       if(state.f.contract.size&&!state.f.contract.has(j.contract))return false;
       if(state.f.zone.size&&!state.f.zone.has(j.zone))return false;
       if(state.f.type.size&&!state.f.type.has(j.orgType))return false;
+      if(state.f.focus.size&&!state.f.focus.has(focusOf(j)))return false;
       if(state.onlyNew&&!isNew(j))return false;
       if(state.onlyMine&&!mySector(j))return false;
       if(state.onlyStrong&&fitScore(j).score<75)return false;
-      if(q){var hay=[j.title,j.org,j.location,j.summary,j.sector,j.orgType,j.contract].join(" ").toLowerCase();if(hay.indexOf(q)<0)return false}
+      if(q){var hay=[j.title,j.org,j.location,j.summary,j.sector,j.orgType,j.contract,focusOf(j)].join(" ").toLowerCase();if(hay.indexOf(q)<0)return false}
       return true});
     var zi=function(z){var i=ZONES.indexOf(z);return i<0?99:i};
     list.sort(function(a,b){
@@ -660,9 +665,9 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   var PROCESS={
     "Strategy consulting – MBB":["An online test first (for example McKinsey Solve or BCG Casey)","Two or three rounds of case interviews, plus personal-experience / fit questions","A final round with partners; offers often come within days"],
     "Strategy consulting – Tier 2":["CV and cover letter screen","Often a written case, Excel or numerical test","Two to four rounds of case + fit interviews, the last with a partner"],
-    "Big4 strategy arm":["Online application, sometimes with aptitude tests","A case interview and a competency interview","A final interview with a director or partner"],
-    "Consulting firm – strategy practice":["Online application, often with a video or aptitude test","A case or business-situation interview plus a motivation/fit interview","A final interview with a manager or partner of the practice"],
-    "Corporate strategy":["A screening call with HR","An interview with the hiring manager: motivation, company knowledge, often a mini-case or market question","Sometimes a take-home case or Excel/PowerPoint exercise, then a final with the head of strategy"],
+    "Big4 consulting":["Online application, sometimes with aptitude tests","A case interview and a competency interview","A final interview with a director or partner"],
+    "Large consulting firm":["Online application, often with a video or aptitude test","A case or business-situation interview plus a motivation/fit interview","A final interview with a manager or partner of the practice"],
+    "Company (in-house)":["A screening call with HR","An interview with the hiring manager: motivation, company knowledge, often a mini-case or market question","Sometimes a take-home case or Excel/PowerPoint exercise, then a final with the head of strategy"],
     "Internal consulting":["A screening call with HR","Case + fit interviews, close to a consulting process","A final with the head of the internal consulting team"]};
   var ASK={consult:["What kind of projects would I join in the first months?","Are juniors staffed as generalists or in a practice?","What do interns who get a full-time offer do differently?","How is feedback given during a project?"],
     corp:["What are the two or three priorities the team is working on this year?","How does strategy work with the business units and the ExCom?","What would a great six months look like in this role?","Where do people from this team usually go next?"]};
@@ -675,7 +680,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     if(/m&a|corporate dev|acquisition|private equity|investment/i.test(j.title+" "+(j.summary||"")))cases.push("A quick acquisition case: rationale, synergies, rough valuation with multiples");
     if(/chief of staff|ceo office|bureau du ceo|cabinet/i.test(j.title))cases.push("Prioritise ten initiatives for an executive committee with limited resources");
     var consult=/consult|conseil/i.test(j.orgType||"")||/Big4/.test(j.orgType||"");
-    return {f:f,stories:stories,cases:cases,process:PROCESS[j.orgType]||PROCESS["Corporate strategy"],ask:consult?ASK.consult:ASK.corp,consult:consult}}
+    return {f:f,stories:stories,cases:cases,process:PROCESS[j.orgType]||PROCESS["Company (in-house)"],ask:consult?ASK.consult:ASK.corp,consult:consult}}
   function checklist(j){var l=[["news","Read 3 recent news items about "+shortOrg(j.org)+" and pick one to mention"],["why","Write your 'why them, why this role' answer (3 sentences)"],
     ["cv","Tailor your CV to the offer's keywords"],["cases","Practise 2 cases on the themes below"],["stories","Rehearse your 3 stories out loud, with numbers"],
     ["alum","Contact one SKEMA alum or employee there"],["questions","Choose 2 questions to ask them"]];
@@ -879,7 +884,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   document.getElementById("theme").onclick=function(){ti=(ti+1)%3;try{localStorage.setItem("rt-theme",themes[ti])}catch(e){}applyTheme()};
   applyTheme();
 
-  chips("f-contract",CONTRACTS,"contract");chips("f-zone",ZONES,"zone");chips("f-type",TYPES,"type");
+  chips("f-contract",CONTRACTS,"contract");chips("f-zone",ZONES,"zone");chips("f-type",TYPES,"type");chips("f-focus",FOCUS,"focus");
   (function(){var el=document.getElementById("f-ftype");TYPES.forEach(function(v){var b=document.createElement("button");b.className="chip";b.textContent=v;b.setAttribute("aria-pressed","false");
     b.onclick=function(){var s=state.f.ftype;if(s.has(v))s.delete(v);else s.add(v);b.setAttribute("aria-pressed",s.has(v));renderFirms()};el.appendChild(b)})})();
   load();loadC();loadApps();
