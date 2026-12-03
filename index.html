@@ -169,7 +169,19 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
 .msg pre{margin:0;white-space:pre-wrap;font:inherit;font-size:14px;overflow-wrap:anywhere}
 .cstatus{font:inherit;font-size:13px}
 .pending{border-style:dashed}
-#cform{scroll-margin-top:80px}
+.tpl2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:760px){.tpl2{grid-template-columns:minmax(0,1fr)}}
+.nettable-wrap{overflow-x:auto;border-radius:12px;border:1px solid var(--line);background:var(--bg)}
+.nettable{width:100%;border-collapse:collapse;font-size:14px;min-width:1000px}
+.nettable th{text-align:left;font-size:12px;font-weight:700;color:var(--muted);padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.nettable td{padding:4px;border-bottom:1px solid var(--line);vertical-align:top}
+.nettable tr:last-child td{border-bottom:0}
+.nettable input,.nettable select,.nettable textarea{font:inherit;font-size:14px;width:100%;padding:7px 8px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--fg)}
+.nettable input:hover,.nettable select:hover,.nettable textarea:hover{border-color:var(--line)}
+.nettable input:focus,.nettable select:focus,.nettable textarea:focus{border-color:var(--muted);background:var(--surface);outline:none}
+.nettable textarea{min-height:36px;resize:vertical}
+.nettable .del{appearance:none;border:0;background:none;cursor:pointer;color:var(--muted);font-size:16px;padding:7px}
+.nettable .empty-row td{padding:18px;color:var(--muted);text-align:center}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:var(--pill);font-size:14px;z-index:20}
 @media (prefers-reduced-motion:no-preference){.soon-item,.card{transition:box-shadow .2s, opacity .2s}}
 
@@ -282,43 +294,18 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   </section>
 
   <section id="p-network" hidden>
-    <section class="panel tips">
-      <h2 style="margin:0">How to use it</h2>
-      <ol>
-        <li>On an offer or a firm, tap <b>Find people</b>: LinkedIn opens on SKEMA alumni and strategy staff at that employer.</li>
-        <li>Open a profile, select all the text (or copy the About, Experience and Education parts) and paste it below with the profile link.</li>
-        <li>Tap <b>Send to Claude</b>. Your messages appear here within a few hours (or ask Claude in the chat for them right away).</li>
-        <li>Copy a message, open the profile, send it, then set the status so you know when to follow up.</li>
-      </ol>
+    <section class="panel">
+      <h2>Messages to copy</h2>
+      <p class="note" style="margin:0 0 14px">Replace what's in [brackets] before sending.</p>
+      <div id="tplList" style="display:grid;gap:18px"></div>
     </section>
-    <section class="panel" id="tplPanel">
-      <h2>LinkedIn message templates</h2>
-      <p class="note" style="margin:0 0 12px">Replace everything in [brackets], and always add one detail from their profile: personalised notes get far more replies. A connection note is capped at 200 characters. Follow up once, never more.</p>
-      <div class="chips" id="tplLang" style="margin-bottom:12px"><span class="lab">Language</span><button class="chip" data-tl="fr" aria-pressed="true">Français</button><button class="chip" data-tl="en" aria-pressed="false">English</button></div>
-      <div id="tplList" style="display:grid;gap:16px"></div>
+    <section class="panel">
+      <div class="row" style="margin-bottom:12px;gap:8px;flex-wrap:wrap"><h2 style="margin:0">My contacts</h2>
+        <div style="display:flex;gap:8px"><button class="btn primary" type="button" id="netAdd">+ Add a person</button><button class="btn" type="button" id="netCsv">Download (CSV)</button></div></div>
+      <div class="nettable-wrap"><table class="nettable"><colgroup><col style="width:15%"><col style="width:13%"><col style="width:13%"><col style="width:15%"><col style="width:12%"><col style="width:12%"><col><col style="width:36px"></colgroup><thead><tr><th>Name</th><th>Company</th><th>Their role</th><th>LinkedIn link</th><th>Contacted on</th><th>Where it stands</th><th>Notes / next step</th><th></th></tr></thead><tbody id="netBody"></tbody></table></div>
+      <p class="note" style="margin:10px 0 0">Saved automatically in this browser. Use "Download (CSV)" to keep a copy or open it in Excel.</p>
     </section>
-    <div id="vault" style="margin-bottom:18px"></div>
-    <form class="form" id="cform">
-      <h3>Add a contact</h3>
-      <div class="two">
-        <label>Name<input name="name" required placeholder="First and last name"></label>
-        <label>LinkedIn profile URL<input name="url" type="url" required placeholder="https://www.linkedin.com/in/…"></label>
-      </div>
-      <div class="two">
-        <label>Linked offer or firm<select name="offer" id="coffer"><option value="">None</option></select></label>
-        <label>What you want from them<select name="goal"><option>Advice / 15-min call</option><option>Referral for the offer</option><option>Insight before an interview</option><option>Reconnect (I know them)</option></select></label>
-      </div>
-      <label>Their profile (paste the text from LinkedIn)<textarea name="profile" required placeholder="Headline, About, Experience, Education…"></textarea></label>
-      <label>Anything Claude should know (optional)<input name="extra" placeholder="e.g. met at SKEMA career fair, same Singapore programme…"></label>
-      <div class="actions" style="border:0;padding:0;margin:0">
-        <button class="btn primary" type="submit">Send to Claude ↗</button>
-        <button class="btn" type="button" id="ccopy">Copy for chat</button>
-        <span class="note">Opens a pre-filled note in your private repo: just tap “Create”.</span>
-      </div>
-    </form>
-    <div class="row" style="margin-bottom:12px"><span class="count" id="ncount"></span>
-      <select id="nfilter" aria-label="Filter contacts"><option value="">All statuses</option></select></div>
-    <div class="grid" id="contacts"></div>
+    <details class="panel" style="padding:16px 22px"><summary class="note" style="cursor:pointer">Sync my applications across devices (optional)</summary><div id="vault" style="margin-top:12px"></div></details>
   </section>
 
   <dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
@@ -798,47 +785,33 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   /* ---------- networking ---------- */
   function offerLabel(v){if(!v)return"";if(v.indexOf("firm:")===0){var f=state.firms.filter(function(x){return "firm:"+x.id===v})[0];return f?f.name:""}
     var j=state.jobs.filter(function(x){return x.id===v})[0];return j?j.org+" — "+j.title:""}
-  function fillOffers(){var s=document.getElementById("coffer");var cur=s.value;
-    s.innerHTML='<option value="">None</option><optgroup label="Offers">'+state.jobs.filter(open).map(function(j){return '<option value="'+esc(j.id)+'">'+esc(j.org+" — "+j.title)+'</option>'}).join("")+'</optgroup><optgroup label="Firms">'+state.firms.map(function(f){return '<option value="firm:'+esc(f.id)+'">'+esc(f.name)+'</option>'}).join("")+'</optgroup>';s.value=cur}
   function formData(){var f=document.getElementById("cform");var d={};["name","url","offer","goal","profile","extra"].forEach(function(k){d[k]=(f.elements[k].value||"").trim()});return d}
   function issueBody(d,max){var p=d.profile;if(max&&p.length>max)p=p.slice(0,max)+"\n[…truncated]";
     return "Name: "+d.name+"\nLinkedIn: "+d.url+"\nLinked to: "+(offerLabel(d.offer)||"—")+(d.offer?" ("+d.offer+")":"")+"\nGoal: "+d.goal+"\nNotes: "+(d.extra||"—")+"\n\n--- Profile ---\n"+p}
   function msgBox(label,text,limit){if(!text)return"";var n=text.length;
     return '<div class="msg"><div class="h"><span>'+label+(limit?' · '+n+'/'+limit+' chars':'')+'</span><button class="btn" data-copy="'+esc(text)+'">Copy</button></div><pre>'+esc(text)+'</pre></div>'}
-  /* ---------- LinkedIn templates ---------- */
-  var TPL=[{"lang": "fr", "group": "1. Demande de connexion", "label": "Ancien de SKEMA", "limit": 200, "text": "Bonjour [Prénom], je suis en dernière année du Master Strategy Consulting à SKEMA et votre parcours chez [Entreprise] m'intéresse beaucoup. Ravi de me connecter avec un ancien !"}, {"lang": "fr", "group": "1. Demande de connexion", "label": "Consultant / équipe stratégie (aucun lien commun)", "limit": 200, "text": "Bonjour [Prénom], étudiant en Master conseil en stratégie (SKEMA), je m'intéresse à [Entreprise] et votre parcours en [équipe / practice] m'a marqué. Au plaisir d'échanger !"}, {"lang": "fr", "group": "1. Demande de connexion", "label": "Recruteur / chargé(e) de recrutement", "limit": 200, "text": "Bonjour [Prénom], je viens de postuler au poste de [intitulé] chez [Entreprise]. Étudiant en Master Strategy Consulting à SKEMA, je serais ravi d'être en contact avec vous."}, {"lang": "fr", "group": "1. Demande de connexion", "label": "Pour en savoir plus sur l'entreprise et son poste", "limit": 200, "text": "Bonjour [Prénom], je suis étudiant à SKEMA et je m'intéresse de près à [Entreprise]. Votre poste de [poste] m'intrigue : auriez-vous un moment pour m'en parler ?"}, {"lang": "fr", "group": "2. Premier message (après acceptation)", "label": "Demander 15 minutes d'échange", "limit": 0, "text": "Bonjour [Prénom],\n\nMerci d'avoir accepté ma demande !\n\nJe suis en dernière année du Master Strategy Consulting & Management à SKEMA et je cherche un stage de fin d'études à partir de janvier 2027 en [conseil en stratégie / stratégie d'entreprise]. Votre parcours chez [Entreprise], notamment [un détail précis de son profil], m'a particulièrement interpellé.\n\nAuriez-vous 15 minutes dans les prochaines semaines pour me parler de votre quotidien et de ce qui fait la différence pour un stagiaire chez [Entreprise] ? Je m'adapte à vos disponibilités, téléphone ou visio.\n\nMerci d'avance et belle journée,\nTino"}, {"lang": "fr", "group": "2. Premier message (après acceptation)", "label": "Avant un entretien", "limit": 0, "text": "Bonjour [Prénom],\n\nJ'ai un entretien chez [Entreprise] pour le poste de [intitulé] le [date]. Comme vous travaillez dans [équipe], votre regard sur l'équipe et sur ce qu'elle attend d'un stagiaire me serait très précieux.\n\nAuriez-vous 10 minutes cette semaine ? Je m'adapte à votre agenda.\n\nMerci beaucoup,\nTino"}, {"lang": "fr", "group": "2. Premier message (après acceptation)", "label": "S'informer sur l'entreprise, le poste et son rôle", "limit": 0, "text": "Bonjour [Prénom],\n\nMerci d'avoir accepté !\n\nJe termine mon Master en conseil en stratégie à SKEMA, et [Entreprise] fait partie des entreprises qui m'attirent le plus, surtout [l'équipe / le métier de …]. Mais vu de l'extérieur, difficile de savoir à quoi ça ressemble vraiment.\n\nJ'aimerais beaucoup avoir votre regard : ce que vous faites concrètement au quotidien, comment ça se passe dans l'équipe, et ce que vous auriez aimé savoir avant d'arriver.\n\nSi vous avez 15 minutes un de ces jours pour un appel, je m'adapte à vous. Et si c'est compliqué en ce moment, aucun souci.\n\nBonne journée,\nTino"}, {"lang": "fr", "group": "3. Demander une recommandation", "label": "Après un premier échange", "limit": 0, "text": "Bonjour [Prénom],\n\nMerci encore pour notre échange [de la semaine dernière]. J'ai vu que [Entreprise] recrute un(e) [intitulé du poste] ([lien de l'offre]), qui correspond exactement à ce que je recherche.\n\nMon profil en bref : Master Strategy Consulting à SKEMA, 6 mois de stage à Singapour, et un projet de valorisation de déchets industriels (AFOCO) que j'ai piloté. [Ajoute une réalisation concrète en lien avec le poste.]\n\nSeriez-vous d'accord pour transmettre ma candidature ou me recommander en interne ? Je peux vous envoyer mon CV si c'est plus simple.\n\nMerci beaucoup,\nTino"}, {"lang": "fr", "group": "4. Relance et remerciement", "label": "Relance (7 à 10 jours sans réponse, une seule fois)", "limit": 0, "text": "Bonjour [Prénom],\n\nJe me permets de revenir vers vous au sujet de mon message précédent. Je sais que vos semaines sont chargées : même 10 minutes par téléphone, ou un conseil par écrit, m'aideraient beaucoup.\n\nBonne fin de semaine,\nTino"}, {"lang": "fr", "group": "4. Relance et remerciement", "label": "Remerciement après l'échange (le jour même)", "limit": 0, "text": "Bonjour [Prénom],\n\nMerci beaucoup pour votre temps aujourd'hui. Votre conseil sur [point précis] m'a été très utile : je vais [action concrète].\n\nJe vous tiens au courant de la suite de ma candidature chez [Entreprise].\n\nBelle journée,\nTino"}, {"lang": "en", "group": "1. Connection request", "label": "SKEMA alum", "limit": 200, "text": "Hi [First name], I'm a final-year student in SKEMA's Strategy Consulting Master and your path at [Company] really caught my eye. Glad to connect with a fellow alum!"}, {"lang": "en", "group": "1. Connection request", "label": "Consultant / strategy team (no shared link)", "limit": 200, "text": "Hi [First name], I'm studying strategy consulting at SKEMA and exploring [Company]; your work in [team / practice] stood out to me. I'd be glad to connect!"}, {"lang": "en", "group": "1. Connection request", "label": "Recruiter", "limit": 200, "text": "Hi [First name], I've just applied for the [job title] role at [Company]. I'm a final-year Strategy Consulting student at SKEMA and would be glad to connect."}, {"lang": "en", "group": "1. Connection request", "label": "To learn about the company and their role", "limit": 200, "text": "Hi [First name], I'm a SKEMA student and I've been looking closely at [Company]. Your role as [job title] caught my eye. Would you be up for a quick chat about it?"}, {"lang": "en", "group": "2. First message (after they accept)", "label": "Ask for a 15-minute chat", "limit": 0, "text": "Hi [First name],\n\nThanks for connecting!\n\nI'm in the final year of SKEMA's Master in Strategy Consulting & Management and I'm looking for an end-of-studies internship from January 2027 in [strategy consulting / corporate strategy]. Your path at [Company], especially [a specific detail from their profile], really caught my attention.\n\nWould you have 15 minutes in the coming weeks to tell me about your day-to-day and what makes an intern stand out at [Company]? Happy to fit your schedule, by phone or video.\n\nThanks in advance,\nTino"}, {"lang": "en", "group": "2. First message (after they accept)", "label": "Before an interview", "limit": 0, "text": "Hi [First name],\n\nI have an interview at [Company] for the [job title] role on [date]. Since you work in [team], your view of the team and what they expect from an intern would be really valuable.\n\nWould you have 10 minutes this week? I'll fit your schedule.\n\nMany thanks,\nTino"}, {"lang": "en", "group": "2. First message (after they accept)", "label": "Learn about the company, the job and their role", "limit": 0, "text": "Hi [First name],\n\nThanks for accepting!\n\nI'm finishing my Master in strategy consulting at SKEMA, and [Company] is one of the places I'd most like to work, especially [the team / the … role]. From the outside, though, it's hard to tell what the job is really like.\n\nI'd love to hear how you see it: what your days actually look like, how the team works, and what you wish you'd known before joining.\n\nIf you have 15 minutes for a call at some point, I'll fit around your schedule. And if now's a busy time, no problem at all.\n\nBest,\nTino"}, {"lang": "en", "group": "3. Ask for a referral", "label": "After a first chat", "limit": 0, "text": "Hi [First name],\n\nThanks again for our chat [last week]. I saw that [Company] is hiring a [job title] ([offer link]), which matches exactly what I'm looking for.\n\nMy profile in short: Master in Strategy Consulting at SKEMA, a 6-month internship in Singapore, and an industrial-waste valorisation project (AFOCO) that I led. [Add one concrete result linked to the role.]\n\nWould you be comfortable passing on my application or referring me internally? I can send my CV if that's easier.\n\nThank you,\nTino"}, {"lang": "en", "group": "4. Follow-up and thank-you", "label": "Follow-up (7-10 days without a reply, once only)", "limit": 0, "text": "Hi [First name],\n\nJust following up on my previous message. I know your weeks are busy: even 10 minutes by phone, or a quick written tip, would help me a lot.\n\nHave a good end of the week,\nTino"}, {"lang": "en", "group": "4. Follow-up and thank-you", "label": "Thank-you after the chat (same day)", "limit": 0, "text": "Hi [First name],\n\nThank you so much for your time today. Your advice on [specific point] was really useful: I'm going to [concrete action].\n\nI'll keep you posted on my application at [Company].\n\nBest,\nTino"}];
-  var tplLang="fr";try{tplLang=localStorage.getItem("rt-tpl-lang")||"fr"}catch(e){}
-  function renderTpl(){var groups=[];TPL.filter(function(t){return t.lang===tplLang}).forEach(function(t){var g=groups.filter(function(x){return x.n===t.group})[0];if(!g){g={n:t.group,items:[]};groups.push(g)}g.items.push(t)});
-    document.getElementById("tplList").innerHTML=groups.map(function(g){return '<div style="display:grid;gap:8px"><h3 style="margin:0;font-size:15px">'+esc(g.n)+'</h3>'+g.items.map(function(t){return msgBox(esc(t.label),t.text,t.limit)}).join("")+'</div>'}).join("");
-    document.querySelectorAll("#tplLang [data-tl]").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-tl")===tplLang)})}
-  document.getElementById("tplLang").addEventListener("click",function(e){var b=e.target.closest("[data-tl]");if(!b)return;tplLang=b.getAttribute("data-tl");try{localStorage.setItem("rt-tpl-lang",tplLang)}catch(x){}renderTpl()});
-  renderTpl();
-  function renderContacts(){
-    var sel=document.getElementById("nfilter").value;
-    var done={};state.contacts.forEach(function(c){done[norm(c.linkedin)]=1});
-    pend=pend.filter(function(p){return !done[norm(p.url)]});saveC();
-    var list=state.contacts.slice().sort(function(a,b){return (b.addedAt||"").localeCompare(a.addedAt||"")});
-    if(sel)list=list.filter(function(c){return ((cstore[c.id]||{}).s||"To contact")===sel});
-    document.getElementById("c-network").textContent=state.contacts.length||"";
-    document.getElementById("ncount").textContent=state.contacts.length+" contact"+(state.contacts.length===1?"":"s")+(pend.length?" · "+pend.length+" waiting for Claude":"");
-    var html=pend.map(function(p){return '<article class="card pending"><div class="top"><span class="org">'+esc(offerLabel(p.offer)||"Contact")+'</span><span class="b dl">Waiting for Claude</span></div><h3>'+esc(p.name)+'</h3><p class="note">Sent '+fmtStamp(p.at)+'. Messages will appear here after the next run, or ask Claude in the chat.</p><div class="actions"><a class="btn" href="'+esc(p.url)+'" target="_blank" rel="noopener">Open profile ↗</a><button class="btn" data-unpend="'+esc(p.url)+'">Remove</button></div></article>'}).join("");
-    html+=list.map(function(c){var st=cstore[c.id]||{};var s=st.s||"To contact";var m=c.messages||{};
-      var due=st.at&&(s==="Invite sent"||s==="Message sent")?Math.floor((Date.now()-new Date(st.at))/86400000):null;
-      return '<article class="card" data-cid="'+esc(c.id)+'"><div class="top"><span class="org">'+esc(c.org||"")+'</span>'+(isNew(c)?'<span class="b new">New</span>':"")+'</div>'+
-        '<h3>'+esc(c.name)+'</h3>'+(c.role?'<p class="note" style="color:var(--fg)">'+esc(c.role)+'</p>':"")+
-        (c.offerId?'<p class="note">For: '+esc(offerLabel(c.offerId))+'</p>':"")+
-        (c.angle?'<p class="fit"><b>Angle:</b> '+esc(c.angle)+'</p>':"")+
-        msgBox("Connection note",m.invite,200)+msgBox("First message (after they accept)",m.first)+
-        (m.followUp?'<details><summary class="note" style="cursor:pointer">Follow-up'+(m.email?" and email":"")+'</summary>'+msgBox("Follow-up (after 5–7 days)",m.followUp)+msgBox("Email version",m.email)+'</details>':"")+
-        (due!==null&&due>=6?'<p class="note" style="color:var(--copper)">⏰ '+due+' days since you wrote: time to follow up.</p>':"")+
-        '<div class="actions"><a class="btn primary" href="'+esc(c.linkedin)+'" target="_blank" rel="noopener">Open profile ↗</a>'+
-        '<select class="cstatus" data-cstat="'+esc(c.id)+'">'+CSTAT.map(function(x){return '<option'+(x===s?" selected":"")+'>'+x+'</option>'}).join("")+'</select>'+
-        (st.at?'<span class="src">since '+new Date(st.at).toLocaleDateString("en-GB",{day:"numeric",month:"short"})+'</span>':"")+'</div></article>'}).join("");
-    document.getElementById("contacts").innerHTML=html||'<div class="empty">No contacts yet. Find someone on LinkedIn from an offer, then add them above.</div>';
-  }
+  /* ---------- networking: 3 messages + contacts table ---------- */
+  var TPL=[{"t": "1. Connection request", "fr": "Bonjour [Prénom], je suis étudiant en Master conseil en stratégie à SKEMA. Votre parcours chez [Entreprise] m'intéresse beaucoup, ce serait un plaisir d'échanger avec vous !", "en": "Hi [First name], I'm a Master's student in strategy consulting at SKEMA. Your path at [Company] really interests me, and I'd be glad to connect!", "limit": 200}, {"t": "2. Once they accept", "fr": "Bonjour [Prénom],\n\nMerci d'avoir accepté mon invitation, ravi d'être en contact !\n\nJe termine mon Master en conseil en stratégie à SKEMA et je m'intéresse de près à [Entreprise]. Je me permettrai peut-être de vous poser une ou deux questions sur votre métier un de ces jours.\n\nBelle journée,\nTino", "en": "Hi [First name],\n\nThanks for accepting my invitation, glad to be connected!\n\nI'm finishing my Master in strategy consulting at SKEMA and I'm very interested in [Company]. I might reach out with a question or two about your work one of these days.\n\nHave a great day,\nTino", "limit": 0}, {"t": "3. Ask about the job and the company", "fr": "Bonjour [Prénom],\n\nJe termine mon Master en conseil en stratégie à SKEMA, et [Entreprise] fait partie des entreprises qui m'attirent le plus, surtout [l'équipe / le métier de …]. Mais vu de l'extérieur, difficile de savoir à quoi ça ressemble vraiment.\n\nJ'aimerais beaucoup avoir votre regard : ce que vous faites concrètement au quotidien, comment ça se passe dans l'équipe, et ce que vous auriez aimé savoir avant d'arriver.\n\nSi vous avez 15 minutes un de ces jours pour un appel, je m'adapte à vous. Et si c'est compliqué en ce moment, aucun souci.\n\nBonne journée,\nTino", "en": "Hi [First name],\n\nI'm finishing my Master in strategy consulting at SKEMA, and [Company] is one of the places I'd most like to work, especially [the team / the … role]. From the outside, though, it's hard to tell what the job is really like.\n\nI'd love to hear how you see it: what your days actually look like, how the team works, and what you wish you'd known before joining.\n\nIf you have 15 minutes for a call at some point, I'll fit around your schedule. And if now's a busy time, no problem at all.\n\nBest,\nTino", "limit": 0}];
+  function renderTpl(){document.getElementById("tplList").innerHTML=TPL.map(function(t){return '<div style="display:grid;gap:8px"><h3 style="margin:0;font-size:15px">'+esc(t.t)+'</h3><div class="tpl2">'+msgBox("Français",t.fr,t.limit)+msgBox("English",t.en,t.limit)+'</div></div>'}).join("")}
+  var NSTAT=["To contact","Invite sent","Connected","Message sent","Replied","Call booked","Call done","No reply"];
+  var net=[];
+  function loadNet(){try{net=JSON.parse(localStorage.getItem("rt-net")||"[]")||[]}catch(e){net=[]}if(!Array.isArray(net))net=[]}
+  function saveNet(){try{localStorage.setItem("rt-net",JSON.stringify(net))}catch(e){}document.getElementById("c-network").textContent=net.length||""}
+  function addNet(org){net.unshift({id:"n"+Date.now(),name:"",org:org||"",role:"",url:"",date:new Date().toISOString().slice(0,10),status:"To contact",notes:""});saveNet();renderContacts();
+    var f=document.querySelector('#netBody tr:first-child input[data-k="name"]');if(f)f.focus()}
+  function renderContacts(){var b=document.getElementById("netBody");if(!b)return;
+    b.innerHTML=net.length?net.map(function(r){var i=function(k,type,ph){return '<input data-k="'+k+'"'+(type?' type="'+type+'"':'')+' value="'+esc(r[k]||"")+'" placeholder="'+(ph||"")+'">'};
+      return '<tr data-nid="'+esc(r.id)+'"><td>'+i("name","","Name")+'</td><td>'+i("org","","Company")+'</td><td>'+i("role","","e.g. Consultant")+'</td>'+
+        '<td style="display:flex;gap:4px;align-items:center">'+i("url","url","linkedin.com/in/…")+(r.url?'<a class="btn" style="padding:4px 8px" href="'+esc(/^https?:/.test(r.url)?r.url:"https://"+r.url)+'" target="_blank" rel="noopener" title="Open profile">↗</a>':'')+'</td>'+
+        '<td>'+i("date","date")+'</td><td><select data-k="status">'+NSTAT.map(function(s){return '<option'+(s===r.status?' selected':'')+'>'+s+'</option>'}).join("")+'</select></td>'+
+        '<td><textarea data-k="notes" rows="1" placeholder="e.g. call on 12 Dec">'+esc(r.notes||"")+'</textarea></td>'+
+        '<td><button class="del" type="button" data-ndel="'+esc(r.id)+'" title="Delete" aria-label="Delete this row">✕</button></td></tr>'}).join("")
+      :'<tr class="empty-row"><td colspan="8">No one yet. Tap "+ Add a person" after you send an invite.</td></tr>';
+    document.getElementById("c-network").textContent=net.length||""}
+  function fillOffers(){}
   function vaultUI(){var el=document.getElementById("vault");var v=state.vault;
     if(v&&!v.error){el.innerHTML='<span class="b ct">🔒 Private vault connected</span> <button class="btn" type="button" id="vdis">Disconnect this device</button>';}
-    else el.innerHTML='<div class="form" style="margin:0"><h3>Connect your private vault</h3><p class="note">Your contacts and messages are stored in your private repo <b>recherche-tino-contacts</b>, not on this public site. Paste your GitHub access key once on each device you use (it stays in this browser only).'+(v&&v.error?' <b style="color:var(--copper)">The saved key did not work ('+esc(v.error)+'): paste a new one.</b>':'')+'</p><div class="two"><label>GitHub access key<input id="vkey" type="password" placeholder="github_pat_…" autocomplete="off"></label><div style="align-self:end"><button class="btn primary" type="button" id="vsave">Connect</button></div></div></div>';
+    else el.innerHTML='<div class="form" style="margin:0"><h3>Connect your private vault</h3><p class="note">Your applications are synced through your private repo <b>recherche-tino-contacts</b>, not on this public site. Paste your GitHub access key once on each device you use (it stays in this browser only).'+(v&&v.error?' <b style="color:var(--copper)">The saved key did not work ('+esc(v.error)+'): paste a new one.</b>':'')+'</p><div class="two"><label>GitHub access key<input id="vkey" type="password" placeholder="github_pat_…" autocomplete="off"></label><div style="align-self:end"><button class="btn primary" type="button" id="vsave">Connect</button></div></div></div>';
     var s=document.getElementById("vsave");if(s)s.onclick=function(){var k=document.getElementById("vkey").value.trim();if(!k)return;try{localStorage.setItem("rt-vault",k)}catch(e){}
       loadVault().then(function(d){state.vault=d;state.contacts=Array.isArray(d)?d:[];vaultUI();renderContacts();toast(Array.isArray(d)?"Vault connected":"Key refused");if(Array.isArray(d))pullApps()})};
     var dsc=document.getElementById("vdis");if(dsc)dsc.onclick=function(){try{localStorage.removeItem("rt-vault")}catch(e){}state.vault=null;state.contacts=[];appSha=null;sync="local";vaultUI();renderContacts();syncUI()};
@@ -852,8 +825,8 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
     if((b=e.target.closest("[data-people]"))){var org=b.getAttribute("data-people");var f=firmFor(org);
       if(f){openFirm(f.id);setTimeout(function(){var el=document.querySelector("#dlgBody .linkrow");if(el)el.scrollIntoView({block:"center"})},50)}
       else window.open(people(org)[0][1],"_blank","noopener");return}
-    if((b=e.target.closest("[data-addc]"))){closeDlg();gotoTab("network");fillOffers();document.getElementById("coffer").value=b.getAttribute("data-addc");
-      document.getElementById("cform").scrollIntoView({behavior:"smooth",block:"start"});document.querySelector('#cform [name=name]').focus({preventScroll:true});return}
+    if((b=e.target.closest("[data-addc]"))){closeDlg();gotoTab("network");var jj=state.jobs.filter(function(x){return x.id===b.getAttribute("data-addc")})[0];addNet(jj?shortOrg(jj.org):"");
+      document.getElementById("netBody").scrollIntoView({behavior:"smooth",block:"center"});return}
     if((b=e.target.closest("[data-copy]"))){copy(b.getAttribute("data-copy"));return}
     if((b=e.target.closest("[data-unpend]"))){var u=b.getAttribute("data-unpend");pend=pend.filter(function(p){return p.url!==u});saveC();renderContacts();return}
     if((b=e.target.closest("[data-prep]"))){e.preventDefault();openPrep(b.getAttribute("data-prep"));return}
@@ -871,16 +844,16 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   document.getElementById("aimport").addEventListener("change",function(e){var file=e.target.files[0];if(!file)return;var r=new FileReader();
     r.onload=function(){try{var d=JSON.parse(r.result);if(!d||typeof d!=="object"||Array.isArray(d))throw 0;mergeIn(d);schedulePush();render();toast("Backup restored")}catch(x){toast("This file is not a backup")}e.target.value=""};r.readAsText(file)});
   document.getElementById("dlg").addEventListener("click",function(e){if(e.target===this)closeDlg()});
-  document.addEventListener("change",function(e){var s=e.target.closest("[data-cstat]");if(!s)return;var id=s.getAttribute("data-cstat");
-    cstore[id]={s:s.value,at:new Date().toISOString()};saveC();renderContacts()});
-  document.getElementById("nfilter").innerHTML='<option value="">All statuses</option>'+CSTAT.map(function(x){return "<option>"+x+"</option>"}).join("");
-  document.getElementById("nfilter").addEventListener("change",renderContacts);
-  document.getElementById("cform").addEventListener("submit",function(e){e.preventDefault();var d=formData();
-    var url=REPO+"/issues/new?title="+encodeURIComponent("[Contact] "+d.name+(d.offer?" — "+shortOrg(offerLabel(d.offer).split(" — ")[0]):""))+"&body="+encodeURIComponent(issueBody(d,5500));
-    window.open(url,"_blank","noopener");
-    pend.push({name:d.name,url:d.url,offer:d.offer,at:new Date().toISOString()});saveC();this.reset();renderContacts();toast("Tap “Create” on GitHub to send")});
-  document.getElementById("ccopy").addEventListener("click",function(){var d=formData();if(!d.name||!d.profile){toast("Add a name and the profile first");return}
-    copy("Please prepare LinkedIn messages for this contact on my site.\n\n"+issueBody(d))});
+  document.getElementById("netBody").addEventListener("input",function(e){var f=e.target.closest("[data-k]");if(!f)return;var id=f.closest("tr").getAttribute("data-nid");
+    var r=net.filter(function(x){return x.id===id})[0];if(!r)return;r[f.getAttribute("data-k")]=f.value;saveNet();if(f.tagName==="SELECT")renderContacts()});
+  document.getElementById("netBody").addEventListener("change",function(e){var f=e.target.closest('[data-k="url"]');if(f)renderContacts()});
+  document.getElementById("netBody").addEventListener("click",function(e){var b=e.target.closest("[data-ndel]");if(!b)return;var id=b.getAttribute("data-ndel");
+    var r=net.filter(function(x){return x.id===id})[0];if(r&&(r.name||r.org)&&!confirm("Delete "+(r.name||r.org)+"?"))return;net=net.filter(function(x){return x.id!==id});saveNet();renderContacts()});
+  document.getElementById("netAdd").addEventListener("click",function(){addNet("")});
+  document.getElementById("netCsv").addEventListener("click",function(){var q=function(v){return '"'+String(v||"").replace(/"/g,'""')+'"'};
+    var rows=[["Name","Company","Role","LinkedIn","Contacted on","Status","Notes"]].concat(net.map(function(r){return [r.name,r.org,r.role,r.url,r.date,r.status,r.notes]}));
+    var blob=new Blob(["\ufeff"+rows.map(function(r){return r.map(q).join(";")}).join("\r\n")],{type:"text/csv;charset=utf-8"});var u=URL.createObjectURL(blob);
+    var l=document.createElement("a");l.href=u;l.download="linkedin-contacts-"+new Date().toISOString().slice(0,10)+".csv";document.body.appendChild(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(u)},1000)});
   document.getElementById("fq").addEventListener("input",function(e){state.fq=e.target.value;renderFirms()});
   document.getElementById("tabs").addEventListener("click",function(e){
     var t=e.target.closest(".tab");if(!t)return;state.tab=t.dataset.tab;
@@ -901,7 +874,7 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
   chips("f-contract",CONTRACTS,"contract");chips("f-zone",ZONES,"zone");chips("f-type",TYPES,"type");chips("f-focus",FOCUS,"focus");
   (function(){var el=document.getElementById("f-ftype");TYPES.forEach(function(v){var b=document.createElement("button");b.className="chip";b.textContent=v;b.setAttribute("aria-pressed","false");
     b.onclick=function(){var s=state.f.ftype;if(s.has(v))s.delete(v);else s.add(v);b.setAttribute("aria-pressed",s.has(v));renderFirms()};el.appendChild(b)})})();
-  load();loadC();loadApps();
+  load();loadC();loadNet();loadApps();renderTpl();
   Promise.all(["jobs","calendar","discover","digest","meta","firms","targets"].map(get).concat([loadVault()])).then(function(r){
     state.jobs=Array.isArray(r[0])?r[0]:[];state.calendar=Array.isArray(r[1])?r[1]:[];state.discover=Array.isArray(r[2])?r[2]:[];state.digest=Array.isArray(r[3])?r[3]:[];state.meta=r[4]||{};
     state.firms=Array.isArray(r[5])?r[5]:[];state.targets=Array.isArray(r[6])?r[6]:[];state.vault=r[7];state.contacts=Array.isArray(r[7])?r[7]:[];vaultUI();renderTargets();
