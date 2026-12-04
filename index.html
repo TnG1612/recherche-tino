@@ -295,15 +295,15 @@ dialog::backdrop{background:rgba(43,40,36,.45)}
 
   <section id="p-network" hidden>
     <section class="panel">
-      <h2>Messages to copy</h2>
-      <p class="note" style="margin:0 0 14px">Replace what's in [brackets] before sending.</p>
-      <div id="tplList" style="display:grid;gap:18px"></div>
-    </section>
-    <section class="panel">
       <div class="row" style="margin-bottom:12px;gap:8px;flex-wrap:wrap"><h2 style="margin:0">My contacts</h2>
         <div style="display:flex;gap:8px"><button class="btn primary" type="button" id="netAdd">+ Add a person</button><button class="btn" type="button" id="netCsv">Download (CSV)</button></div></div>
       <div class="nettable-wrap"><table class="nettable"><colgroup><col style="width:15%"><col style="width:13%"><col style="width:13%"><col style="width:15%"><col style="width:12%"><col style="width:12%"><col><col style="width:36px"></colgroup><thead><tr><th>Name</th><th>Company</th><th>Their role</th><th>LinkedIn link</th><th>Contacted on</th><th>Where it stands</th><th>Notes / next step</th><th></th></tr></thead><tbody id="netBody"></tbody></table></div>
       <p class="note" style="margin:10px 0 0">Saved automatically in this browser. Use "Download (CSV)" to keep a copy or open it in Excel.</p>
+    </section>
+    <section class="panel">
+      <h2>Messages to copy</h2>
+      <p class="note" style="margin:0 0 14px">Replace what's in [brackets] before sending.</p>
+      <div id="tplList" style="display:grid;gap:18px"></div>
     </section>
     <details class="panel" style="padding:16px 22px"><summary class="note" style="cursor:pointer">Sync my applications across devices (optional)</summary><div id="vault" style="margin-top:12px"></div></details>
   </section>
