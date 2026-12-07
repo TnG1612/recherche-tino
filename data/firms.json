@@ -1158,7 +1158,11 @@
    "BNP Paribas CIB Consulting",
    "CIB Consulting & Transformation",
    "BNP Paribas Corporate & Institutional Banking",
-   "BNP Paribas CIB"
+   "BNP Paribas CIB",
+   "BNP Paribas",
+   "BNP Paribas Cardif",
+   "BNP Paribas Asset Management",
+   "BNP Paribas – Études Industrielles et Sectorielles"
   ],
   "type": "Internal consulting",
   "hq": "Paris, France",
@@ -1336,8 +1340,18 @@
   "ownership": "Listed (Euronext Paris: RNO), CAC 40; French State ~15% shareholder",
   "description": "French carmaker with three brands (Renault, Dacia, Alpine) plus Mobilize mobility/financial services. Sold ~2.34m vehicles in 2025 and is accelerating in EVs and outside Europe.",
   "sectors": "Passenger & light commercial vehicles (Renault, Dacia, Alpine), EVs/software, mobility & financial services (Mobilize)",
-  "health": "2025 revenue rose 3% to €57.9bn but the group booked a €10.9bn net loss due to a €9.3bn Nissan accounting charge, and margin fell to 6.3%. New CEO François Provost launched the 'futuREady' plan (Mar 2026: 36 launches by 2030, 2m vehicles/yr half outside Europe); H1 2026 revenue +9.5% with 5.2% margin and ~5.5% FY2026 guidance confirmed.",
+  "health": "2025 revenue rose 3% to €57.9bn but a €9.3bn Nissan accounting charge produced a €10.9bn net loss; CEO François Provost then launched the 'futuREady' plan (Mar 2026: 36 launches by 2030, half of volumes outside Europe). 2026 is growing but slowing: 9-month revenue was €41.8bn (+7.6% at constant FX) while Q3 2026 rose only 1.4% as volumes fell 6% (EVs now 25.8% of passenger-car sales). FY2026 guidance (~5.5% operating margin, ~€1bn automotive free cash flow) was confirmed in Oct 2026, though French registrations fell 5.9% in Nov 2026.",
   "news": [
+   {
+    "date": "2026-12-01",
+    "title": "Opens new Boulogne-Billancourt headquarters (NewR and XWork) bringing ~3,600 staff together",
+    "url": "https://www.autozine.nl/renault/nieuws/renault-opent-nieuw-hoofdkantoor"
+   },
+   {
+    "date": "2026-10-29",
+    "title": "Q3 2026 revenue €11.6bn (+1.4% at constant FX) despite 6% lower volumes; 2026 guidance confirmed",
+    "url": "https://mfn.se/all/a/renault/renault-group-delivers-resilient-q3-revenue-and-confirms-its-2026-financial-guidance-3cee15da"
+   },
    {
     "date": "2026-10-05",
     "title": "Appoints Michelin's Carine Damois as CFO, succeeding Duncan Minto in November",
@@ -1347,16 +1361,6 @@
     "date": "2026-07-29",
     "title": "H1 2026: revenue +9.5% to €30.3bn, 2026 guidance confirmed",
     "url": "https://mfn.se/all/a/renault/renault-group-delivers-robust-performance-confirms-its-2026-fy-guidance-and-rapidly-implements-futuready-be6781a8"
-   },
-   {
-    "date": "2026-03-10",
-    "title": "Unveils 'futuREady' strategic plan: 36 new models and 16 EVs for Europe by 2030",
-    "url": "https://www.electrive.com/2026/03/10/strategy-plan-futuready-renault-plans-16-new-electric-vehicles-by-2030/"
-   },
-   {
-    "date": "2026-02-19",
-    "title": "FY2025: €10.9bn net loss on Nissan charge, record automotive net cash",
-    "url": "https://en.ilsole24ore.com/art/renault-group-closes-2025-revenue-growth-579-billion-AIqbZUVB"
    }
   ],
   "recruiting": "Internships (often coded e.g. 'CS27 – Stage Bac+5') and VIE are posted on the Renault Group careers portal; end-of-studies internships are typically 6 months with a convention. Graduate programmes in France (2–5 years, 3 rotations, September start) include a 'Strategy, Internal Consulting & Partnerships' track; process = online application, 5–10 min video, then a Recruitment Day.",
@@ -1369,9 +1373,12 @@
    "https://www.electrive.com/2026/03/10/strategy-plan-futuready-renault-plans-16-new-electric-vehicles-by-2030/",
    "https://www.renaultgroup.com/en/magazine/our-group-news/futuready-turning-renault-groups-success-story-into-a-success-system/",
    "https://www.sustainabilityreports.com/renault/2025/universal-registration-document",
-   "https://www.renaultgroup.com/en/careers/graduate-programs/"
+   "https://www.renaultgroup.com/en/careers/graduate-programs/",
+   "https://mfn.se/all/a/renault/renault-group-delivers-resilient-q3-revenue-and-confirms-its-2026-financial-guidance-3cee15da",
+   "https://www.autozine.nl/renault/nieuws/renault-opent-nieuw-hoofdkantoor",
+   "https://www.ideal-investisseur.fr/en/stock-news/car-market-in-november-renault-falls-5-9-and-stellantis-stagnates/30625.html"
   ],
-  "updatedAt": "2026-10-20T11:11:27+02:00"
+  "updatedAt": "2026-12-07T09:00:00+01:00"
  },
  {
   "id": "euronext",
@@ -1393,8 +1400,13 @@
   "ownership": "Listed (Euronext Paris: ENX), CAC 40 since Sept 2025",
   "description": "Pan-European market infrastructure operating regulated exchanges in Paris, Amsterdam, Brussels, Dublin, Lisbon, Milan, Oslo and Athens, plus clearing, CSDs, data and the Nord Pool power exchange. Hosts ~1,800 issuers worth ~€7tn market cap and handles ~29% of European lit equity trading.",
   "sectors": "Cash & derivatives trading, clearing, custody & settlement (Euronext Securities), market data & indices, energy/power markets (Nord Pool), corporate services",
-  "health": "Record 2025: revenue +11.8% to €1.82bn, adjusted EBITDA margin 62.7%, net income +9.8% under the 'Innovate for Growth 2027' plan. 2026 keeps double-digit growth (Q2 underlying revenue +16.9%, EBITDA margin 66.1%), helped by Athex and Admincontrol acquisitions.",
+  "health": "Record 2025: revenue +11.8% to €1.82bn and adjusted EBITDA margin 62.7% under the 'Innovate for Growth 2027' plan. Growth accelerated in 2026: Q3 revenue rose 24.9% (17.6% like-for-like) to €547m with a 66.5% adjusted EBITDA margin, helped by the Athex and Admincontrol acquisitions, and leverage of 1.1x net debt/EBITDA allows a €350m buyback. The new European CSD settlement model went live on 21 Sept 2026, and a CEO transition to David Knibbe is planned for the May 2027 AGM.",
   "news": [
+   {
+    "date": "2026-11-05",
+    "title": "Q3 2026 revenue +24.9% to €547m, €350m share buyback; David Knibbe named intended successor to CEO Stéphane Boujnah (May 2027)",
+    "url": "https://www.euronext.com/en/investor-relations/financial-information/news/euronext-publishes-q3-2026-results-and-announces"
+   },
    {
     "date": "2026-07-30",
     "title": "Q2 2026: ninth straight quarter of double-digit growth, Nord Pool power futures boost commodities",
@@ -1409,11 +1421,6 @@
     "date": "2026-03-06",
     "title": "Confirms 21 Sept 2026 go-live of new European CSD settlement model",
     "url": "https://posttrade360.com/news/infrastructure/euronext-sets-21-september-2026-go-live-for-alternative-csd-framework/"
-   },
-   {
-    "date": "2026-02-18",
-    "title": "FY2025 results: record revenue of €1.82bn",
-    "url": "https://www.euronext.com/en/about/media/euronext-press-releases/euronext-publishes-q4-and-full-year-2025-results"
    }
   ],
   "recruiting": "Recruits early-career profiles all year via its careers page: full-time internships of at least 6 months in France, Italy, Portugal and the UK (apprenticeships in France only), with mentoring. An International Graduate Programme offers ~50 positions a year across Europe and the US with possible country rotations.",
@@ -1426,9 +1433,10 @@
    "https://www.euronext.com/en/investor-relations/financial-information/news/euronext-publishes-q1-2026-results",
    "https://www.sustainabilityreports.com/euronext/2025/universal-registration-document",
    "https://www.euronext.com/en/investor-relations/financial-information/news/euronext-join-cac-40r-index",
-   "https://euronext.com/it/node/2478523"
+   "https://euronext.com/it/node/2478523",
+   "https://www.euronext.com/en/investor-relations/financial-information/news/euronext-publishes-q3-2026-results-and-announces"
   ],
-  "updatedAt": "2026-10-20T11:11:27+02:00"
+  "updatedAt": "2026-12-07T09:00:00+01:00"
  },
  {
   "id": "richemont",
@@ -1448,8 +1456,13 @@
   "ownership": "Listed (SIX Swiss Exchange: CFR; secondary JSE); Rupert family controls voting rights",
   "description": "Swiss luxury group owning jewellery Maisons (Cartier, Van Cleef & Arpels, Buccellati, Vhernier), specialist watchmakers (Vacheron Constantin, Jaeger-LeCoultre, IWC, A. Lange & Söhne…) and fashion/accessories (Chloé, Montblanc…). Jewellery is ~75% of sales with ~30% margins.",
   "sectors": "Jewellery Maisons, Specialist Watchmakers, Fashion & Accessories",
-  "health": "FY2026 (to Mar 2026) sales +11% at constant FX to €22.4bn with operating profit €4.5bn (20.0% margin), driven by jewellery; watches remain weak. Portfolio refocus continues (YNAP sold Apr 2025, Baume & Mercier sold Jul 2026), and Q1 FY27 sales jumped ~20% at constant FX.",
+  "health": "FY2026 (to Mar 2026) sales rose 11% at constant FX to €22.4bn with a 20.0% operating margin, driven by Cartier and Van Cleef & Arpels. In H1 FY27 (Apr-Sep 2026) sales grew 16% to €12.3bn and net profit 39% to €2.5bn, with jewellery +19% at constant FX (35% segment margin) and watches recovering (+9-10%), though jewellery growth slowed to 14% in Q2 and Middle East sales fell. Portfolio refocus continues (YNAP sold Apr 2025, Baume & Mercier sold Jul 2026); management remains cautious on geopolitics.",
   "news": [
+   {
+    "date": "2026-11-13",
+    "title": "H1 FY27 sales +16% to €12.3bn and net profit +39% to €2.5bn, but Q2 jewellery slowdown hits shares",
+    "url": "https://www.hl.co.uk/shares/stock-market-news/company--news/robust-demand-for-jewellery-boosts-interim-earnings-at-richemont"
+   },
    {
     "date": "2026-07-15",
     "title": "Q1 FY27 sales up ~20% at constant FX, jewellery +24%",
@@ -1461,7 +1474,7 @@
     "url": "https://nationaljeweler.com/articles/15116-damiani-group-finalizes-acquisition-of-baume-mercier"
    },
    {
-    "date": "2026-05",
+    "date": "2026-05-22",
     "title": "FY2026 results: €22.4bn sales, special dividend proposed",
     "url": "https://www.richemont.com/news-media/press-releases-news/richemont-delivers-strong-sales-growth-and-solid-results-for-the-year-ended-31-march-2026/"
    }
@@ -1475,9 +1488,11 @@
    "https://www.journalduluxe.fr/fr/montres-joaillerie/richemont-debut-exercice-2026-en-forte-croissance",
    "https://nationaljeweler.com/articles/15116-damiani-group-finalizes-acquisition-of-baume-mercier",
    "https://tracenable.com/company/compagnie-financiere-richemont/employee-count",
-   "https://www.richemont.com/talent/students-graduates/early-career-programmes"
+   "https://www.richemont.com/talent/students-graduates/early-career-programmes",
+   "https://www.hl.co.uk/shares/stock-market-news/company--news/robust-demand-for-jewellery-boosts-interim-earnings-at-richemont",
+   "https://en.ilsole24ore.com/art/richemont-39-per-cent-half-year-profit-25-billion-16-per-cent-revenue-122-billion-AJ4vPGFC"
   ],
-  "updatedAt": "2026-10-20T11:11:27+02:00"
+  "updatedAt": "2026-12-07T09:00:00+01:00"
  },
  {
   "id": "pernod-ricard",
@@ -1496,8 +1511,13 @@
   "ownership": "Listed (Euronext Paris: RI), CAC 40; Ricard family is a reference shareholder",
   "description": "World No. 2 wines & spirits group with premium brands such as Absolut, Jameson, Chivas Regal, Martell, Ballantine's, Malibu and Perrier-Jouët/Mumm champagnes. Strong positions in India, China, the US, Europe and travel retail.",
   "sectors": "Spirits (whisky, cognac, vodka, gin, rum), champagne, ready-to-drink",
-  "health": "FY26 (to June 2026) net sales fell 3.9% organically (-14.2% reported) to €9.4bn and recurring operating profit fell 5.2% organically, hit by the US and China; net debt/EBITDA rose to 3.7x. A €1bn efficiency programme ('Fit for Future') and brand disposals are under way; Q1 FY27 sales were nearly stable (-0.9% organic) with flat organic sales guided for FY27.",
+  "health": "FY26 (to June 2026) net sales fell 3.9% organically (-14.2% reported) to €9.4bn and recurring operating profit fell 5.2% organically to €2.42bn, hit by the US (-14%) and China (-19%); net profit dropped 26% and net debt/EBITDA rose to 3.7x, though free cash flow rose 6% to €1.2bn. A €1bn 'Fit for Future' efficiency plan and disposals (Imperial Blue, Mumm Napa) are under way; Q1 FY27 sales were nearly stable (-0.9% organic) with flat organic sales guided for FY27, and the €4.70 dividend was kept with a scrip option (Nov 2026).",
   "news": [
+   {
+    "date": "2026-11-20",
+    "title": "AGM approves FY26 accounts and stable €4.70 dividend, with a scrip (shares) option for the balance",
+    "url": "https://www.webdisclosure.com/press-release/inside-information-other-news-releases-SiuZMi5M0oQ"
+   },
    {
     "date": "2026-10-15",
     "title": "Q1 FY27 sales down 0.9% organically; US and China still weak, India +19%",
@@ -1509,9 +1529,9 @@
     "url": "https://www.hl.co.uk/shares/stock-market-news/company--news/pernod-ricard-fy26-profits-slide-on-us-and-china-weakness"
    },
    {
-    "date": "2025-12-01",
-    "title": "Completes sale of Indian whisky brand Imperial Blue to Tilaknagar Industries",
-    "url": "https://www.theweek.in/wire-updates/business/2025/12/01/dcm88-biz-tilaknagar-imperial-blue.html"
+    "date": "2026-04-01",
+    "title": "Completes sale of Mumm Napa sparkling wine activities in the United States",
+    "url": "https://www.pernod-ricard.com/en/media/pernod-ricard-completes-sale-mumm-napa-sparkling-wine-activities-united-states-and-announces"
    }
   ],
   "recruiting": "Runs internship campaigns for January or March starts (6 months) in Paris, Marseille, Reims, Cognac and production sites, posted on its Workday careers site and JobTeaser; convention de stage required. Also offers apprenticeships (September starts) and VIE positions abroad.",
@@ -1523,9 +1543,12 @@
    "https://www.ideal-investisseur.fr/en/stock-news/pernod-ricard-sales-down-0-9-in-first-quarter-weighed-down-by-united-states-and-china/27170.html",
    "https://www.fccsingapore.com/news/n/news/pernod-ricard-reports-fy26-results-amid-a-challenging-market-environment.html",
    "https://www.sustainabilityreports.com/pernod-ricard/2025/universal-registration-document",
-   "https://www.jobteaser.com/fr/companies/pernodricard/newsfeed/d48a8d47-2ebf-4a99-8e78-b55572b76106-rejoignez-pernod-ricard-en-stage-en-janvier-ou-mars-2026"
+   "https://www.jobteaser.com/fr/companies/pernodricard/newsfeed/d48a8d47-2ebf-4a99-8e78-b55572b76106-rejoignez-pernod-ricard-en-stage-en-janvier-ou-mars-2026",
+   "https://www.pernod-ricard.com/en/media/fy26-full-year-sales-and-results",
+   "https://www.webdisclosure.com/press-release/inside-information-other-news-releases-SiuZMi5M0oQ",
+   "https://www.pernod-ricard.com/en/media/pernod-ricard-completes-sale-mumm-napa-sparkling-wine-activities-united-states-and-announces"
   ],
-  "updatedAt": "2026-10-20T11:11:27+02:00"
+  "updatedAt": "2026-12-07T09:00:00+01:00"
  },
  {
   "id": "dassault-syst-mes",
@@ -1547,8 +1570,13 @@
   "ownership": "Listed (Euronext Paris: DSY), CAC 40; Groupe Industriel Marcel Dassault is controlling shareholder",
   "description": "European leader in industrial software (CAD/PLM, simulation, virtual twins) through its 3DEXPERIENCE platform and brands like CATIA, SOLIDWORKS and Medidata. Serves 350,000+ customers in 150+ countries across transport & mobility, aerospace, industrial equipment and life sciences.",
   "sectors": "Industrial Innovation (CATIA, ENOVIA, SIMULIA), Mainstream Innovation (SOLIDWORKS), Life Sciences & Healthcare (Medidata)",
-  "health": "2025 revenue grew 4% at constant FX to €6.24bn with a 32.0% non-IFRS margin, but weak 2026 guidance (+3–5%) and AI-disruption fears sent the share down ~20% in Feb 2026. CEO Pascal Daloz is repositioning toward AI-powered virtual twins; H1 2026 confirmed guidance and the group is buying ArisGlobal (~$1.8bn) to shore up life sciences.",
+  "health": "2025 revenue grew 4% at constant FX to €6.24bn with a 32.0% non-IFRS margin, but weak 2026 guidance and AI-disruption fears sent the share down ~20% in Feb 2026. Momentum improved in H2 2026: Q3 revenue rose 5% at constant FX with a 31.6% non-IFRS margin (+150bps), and FY2026 guidance was raised to €6.40-6.46bn (+4-5%) with a 32.5-32.7% margin, including newly acquired ArisGlobal. CEO Pascal Daloz is repositioning the group around AI-powered virtual twins and a strengthened Life Sciences & Healthcare unit.",
   "news": [
+   {
+    "date": "2026-10-28",
+    "title": "Q3 2026 revenue +5% at constant FX to €1.55bn; FY26 targets raised and ArisGlobal deal closed",
+    "url": "https://www.3ds.com/newsroom/press-releases/dassault-systemes-strong-q3-performance-improved-fy26-objectives-and-step-change-life-sciences.md"
+   },
    {
     "date": "2026-07-24",
     "title": "Q2 2026 revenue +4% at constant FX; FY2026 targets confirmed",
@@ -1558,11 +1586,6 @@
     "date": "2026-07-23",
     "title": "Agrees to acquire drug-safety software firm ArisGlobal for ~$1.8bn",
     "url": "https://brandsit.pl/?p=1997329"
-   },
-   {
-    "date": "2026-02-11",
-    "title": "Shares plunge ~20% after weak 2026 guidance and Q4 miss",
-    "url": "https://www.itiger.com/news/1109787600"
    },
    {
     "date": "2026-02-11",
@@ -1580,9 +1603,11 @@
    "https://www.itiger.com/news/1109787600",
    "https://brandsit.pl/?p=1997329",
    "https://akamai.3ds.com/about/company/facts-and-faqs",
-   "https://www.3ds.com/careers/jobs/stage-analyste-strategie-commerciale-developpement-f-h-549899"
+   "https://www.3ds.com/careers/jobs/stage-analyste-strategie-commerciale-developpement-f-h-549899",
+   "https://www.3ds.com/newsroom/press-releases/dassault-systemes-strong-q3-performance-improved-fy26-objectives-and-step-change-life-sciences.md",
+   "https://www.ideal-investisseur.fr/en/stock-news/dassault-systemes-revenue-up-5-in-third-quarter-above-expectations-margin-at-31-6/28022.html"
   ],
-  "updatedAt": "2026-10-20T11:11:27+02:00"
+  "updatedAt": "2026-12-07T09:00:00+01:00"
  },
  {
   "id": "galeries-lafayette",
@@ -1598,11 +1623,11 @@
   "paris": "Head office and flagship store on boulevard Haussmann (Paris 9e), which generates about two-thirds of department-store activity and where group strategy and corporate teams sit.",
   "founded": "1893",
   "employees": "Nearly 8,500 (group website, year not stated)",
-  "revenue": "c. €3.1bn department-store sales (2025; consolidated group figure not published)",
+  "revenue": "c. €3.1bn (2025, group revenue as reported in Apr 2026)",
   "ownership": "Private, family-owned (Moulin/Houzé family)",
   "description": "French family retail group centred on the Galeries Lafayette department stores (Haussmann flagship, regional and affiliated stores, international stores in China, Middle East, India, Indonesia) plus La Redoute e-commerce, Mauboussin and Louis Pion. Haussmann alone did ~€2bn sales in 2025 with 35m visitors.",
   "sectors": "Department stores, e-commerce (La Redoute), jewellery/watch retail (Mauboussin, Louis Pion), luxury & fashion retail",
-  "health": "2025 department-store sales were flat at ~€3.1bn (Haussmann +4%, above 2019), after store closures and the break with BHV operator SGM. The group is refocusing on Haussmann with a €260m investment plan to 2030 to make it the world's leading department store, while exiting loss-making assets (BHV building sale, Beijing and Macau closures).",
+  "health": "2025 revenue was about €3.1bn, flat, with the Haussmann flagship at ~€2bn (nearly two-thirds of activity) and French shoppers rising to 40% of its sales as Chinese clientele fell to 22%. The group is de-risking and refocusing on Haussmann: it completed the ~€300m BHV building sale in Jan 2026, launched a €260m investment plan to 2030 in Apr 2026, and closed its Beijing flagship in May 2026 while pausing Middle East projects and prioritising India. As a private family group it publishes few figures; no H1 2026 results were found.",
   "news": [
    {
     "date": "2026-05-18",
@@ -1616,13 +1641,8 @@
    },
    {
     "date": "2026-01-28",
-    "title": "Puts BHV Marais building (valued ~€300m) up for sale after Shein controversy",
-    "url": "https://www.modaes.com/global/companies/galeries-lafayette-completes-sale-of-bhv-building-after-shein-scandal"
-   },
-   {
-    "date": "2025-11",
-    "title": "Ends affiliation with SGM and pulls its brand from seven regional stores over Shein deal",
-    "url": "https://www.journaldunet.com/business/1545821-partenariat-sgm-shein-sept-galeries-lafayette-vont-changer-d-identite/"
+    "title": "Completes sale of the BHV Marais building on rue de Rivoli (~€300m) after Shein controversy",
+    "url": "https://www.costar.com/article/1707299731/paris-4th-arrondissement-the-walls-of-bhv-marais-finally-sold"
    }
   ],
   "recruiting": "Offers end-of-studies and gap-year internships plus alternance at the Paris head office (strategy, merchandising, marketing, finance), posted on its job site and boards like JobTeaser, Welcome to the Jungle and France Travail; convention required. Process: CV + cover letter screening, phone/video motivation interview, then HR/manager interviews; interns paid ~€1,300–1,500 gross/month (2023 data).",
@@ -1635,9 +1655,11 @@
    "https://bd.fashionnetwork.com/news/Galeries-lafayette-to-close-beijing-flagship-on-may-27,1832805.html",
    "https://www.modaes.com/global/companies/galeries-lafayette-completes-sale-of-bhv-building-after-shein-scandal",
    "https://groupegalerieslafayette.com/group",
-   "https://www.planetegrandesecoles.com/galeries-lafayette-salaires-processus-de-recrutement-carriere"
+   "https://www.planetegrandesecoles.com/galeries-lafayette-salaires-processus-de-recrutement-carriere",
+   "https://www.premiumbeautynews.com/en/galeries-lafayette-group-puts,27426",
+   "https://www.costar.com/article/1707299731/paris-4th-arrondissement-the-walls-of-bhv-marais-finally-sold"
   ],
-  "updatedAt": "2026-10-20T11:11:27+02:00"
+  "updatedAt": "2026-12-07T09:00:00+01:00"
  },
  {
   "id": "eurazeo",
@@ -1701,7 +1723,9 @@
    "Deloitte Stratégie et croissance",
    "Monitor Group",
    "Deloitte Digital",
-   "Deloitte Belgium (Strategy / Monitor Deloitte)"
+   "Deloitte Belgium (Strategy / Monitor Deloitte)",
+   "Deloitte",
+   "Deloitte Luxembourg"
   ],
   "type": "Big4 consulting",
   "hq": "Deloitte France: Paris La Défense (Deloitte global: London)",
@@ -5204,5 +5228,422 @@
    "https://www.egis-group.com/all-news/egis-has-entered-into-an-agreement-to-acquire-peracon-an-australian-engineering-consultancy-specializing-in-energy-transmission-and-distribution-td"
   ],
   "updatedAt": "2026-11-23T09:00:00+01:00"
+ },
+ {
+  "id": "forvis-mazars",
+  "name": "Forvis Mazars",
+  "aliases": [
+   "Forvis Mazars",
+   "Mazars",
+   "Forvis Mazars Group",
+   "Forvis Mazars France"
+  ],
+  "type": "Large consulting firm",
+  "hq": "Paris La Défense (Courbevoie), France",
+  "paris": "French head office at Paris La Défense; Forvis Mazars in France has 5,500+ people across 45 offices after absorbing the 250-person Groupe BBM (Sept 2026). Paris hosts the group functions plus Advisory teams (Financial Advisory, Restructuring, Transaction Services, SAP/ERP consulting, sustainability) alongside audit, tax and accounting.",
+  "founded": "1945 (Mazars, Rouen); Forvis Mazars brand created in 2024 with US partner FORVIS",
+  "employees": "40,000+ professionals in 100+ countries and territories across the global network (2026, per Forvis Mazars/Consultancy.eu); 5,500+ in France after the BBM deal (Sept 2026)",
+  "revenue": "Over $5.7bn combined global revenue in FY24/25 (year to 31 Aug 2025), +11%; Advisory (incl. consulting, financial advisory, legal, sustainability) = 21% of revenue. France revenue not disclosed",
+  "ownership": "Private partnership; integrated international partnership (Forvis Mazars Group SC) allied with Forvis Mazars LLP in the US",
+  "description": "Audit, tax and advisory network of French origin, positioned just behind the Big Four. Its advisory arm covers consulting (transformation, ERP, risk), financial advisory/M&A support, sustainability and legal services, with a strong mid-market and public-sector client base.",
+  "sectors": "Generalist: financial services, public sector, industry, consumer, real estate, private equity; strong mid-market and regional (Auvergne-Rhône-Alpes, Grand Ouest) presence",
+  "health": "Steady growth: global revenue up 11% to $5.7bn in FY24/25, driven by audit. In France the firm keeps consolidating regional accounting firms (Forez Conseil, Solutec, Arrijuria in 2025, Groupe BBM in Sept 2026) and hired 6 new partners in Oct 2026, mostly in financial advisory, SAP consulting and M&A law, plus a new Private Equity lead (June 2026).",
+  "news": [
+   {
+    "date": "2026-10-29",
+    "title": "Forvis Mazars France recruits 6 new partners (financial advisory, SAP consulting, M&A law, accounting)",
+    "url": "https://www.forvismazars.com/fr/fr/a-propos/communiques-de-presse/communiques-de-presse-2026/cp-octobre-2026-6-nouveaux-associes-france"
+   },
+   {
+    "date": "2026-09-03",
+    "title": "Forvis Mazars expands in France with addition of 250-person Groupe BBM",
+    "url": "https://www.consultancy.eu/news/14318/forvis-mazars-expands-in-france-with-addition-of-250-person-groupe-bbm"
+   },
+   {
+    "date": "2026-02-24",
+    "title": "Forvis Mazars posts another year of solid growth with revenue exceeding $5.7bn",
+    "url": "https://www.forvismazars.com/group/en/who-we-are/news-publications/latest-news/forvis-mazars-posts-another-year-of-solid-growth"
+   }
+  ],
+  "recruiting": "Large volume recruiter of interns (stages), apprentices (alternance) and graduates in France via recrutement-fr.forvismazars.com, mostly in audit, financial advisory and consulting; group-level internships in Paris also appear (group finance/consolidation, international management control, group marketing). No dedicated strategy-consulting track was found: the closest fits are Consulting (transformation/ERP), Financial Advisory (transaction services, restructuring) and sustainability advisory. Regional plans announced for 2026 include ~80 hires each in Grand Est and Grand Ouest.",
+  "tinoAngle": "Your AFOCO ash-recovery project and CSR angle fit Forvis Mazars' sustainability advisory (it publishes a yearly CSR barometer and an AI & sustainability barometer with ESSCA), and its 100+ country network could later support a move to Singapore or the UK.",
+  "careersUrl": "https://recrutement-fr.forvismazars.com",
+  "website": "https://www.forvismazars.com",
+  "sources": [
+   "https://www.forvismazars.com/group/en/who-we-are/news-publications/latest-news/forvis-mazars-posts-another-year-of-solid-growth",
+   "https://www.forvismazars.com/fr/fr/a-propos/communiques-de-presse/communiques-de-presse-2026",
+   "https://www.forvismazars.com/fr/fr/a-propos/communiques-de-presse/communiques-de-presse-2026/cp-septembre-2026-rapprochement-avec-groupe-bbm",
+   "https://www.forvismazars.com/fr/fr/a-propos/communiques-de-presse/communiques-de-presse-2026/cp-octobre-2026-6-nouveaux-associes-france",
+   "https://www.consultancy.eu/news/14318/forvis-mazars-expands-in-france-with-addition-of-250-person-groupe-bbm"
+  ],
+  "updatedAt": "2026-12-07T09:00:00+01:00"
+ },
+ {
+  "id": "orange",
+  "name": "Orange",
+  "aliases": [
+   "Orange",
+   "Orange SA",
+   "Orange Business",
+   "Orange S.A.",
+   "Orange France",
+   "Orange Cyberdefense"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Issy-les-Moulineaux (Paris area), France",
+  "paris": "Group headquarters ('Bridge') in Issy-les-Moulineaux, just outside Paris, hosting group strategy, Orange Business, Orange Cyberdefense and Orange Innovation teams; France remains its largest market.",
+  "founded": "1988 as France Télécom; renamed Orange in 2013",
+  "employees": "126,909 employees (31 Dec 2024, per StockAnalysis compilation of company filings); 2025 figure not verified",
+  "revenue": "€40.4bn revenue in 2025 (+0.9%), EBITDAaL €12.5bn (+3.8%), organic cash flow €3.65bn (company results, Feb 2026); Q3 2026 revenue €12.2bn (+3.6%)",
+  "ownership": "Listed on Euronext Paris; the French State is the largest shareholder (directly and via Bpifrance)",
+  "description": "France's incumbent telecom operator and one of Europe's largest, active in Europe (France, Spain via MasOrange, Belgium, Poland, Romania...) and across Africa & Middle East. Beyond connectivity it runs Orange Business (B2B IT/cloud/sovereign AI), Orange Cyberdefense and Orange Bank remnants.",
+  "sectors": "Telecommunications, B2B IT services and cloud, cybersecurity, AI, Africa & Middle East mobile and mobile money",
+  "health": "Solid: the 'Lead the Future' 2023-25 plan hit all 2025 targets, and the new 'Trust the Future' plan (Feb 2026, to 2028) targets 380m customers, +€500m B2C and +€500m B2B revenue, and growth in cyber and sovereign AI. Orange is buying full control of MasOrange (Spain) and signed in June 2026, with Bouygues and Free, a €20.35bn carve-up of SFR (Orange's share ~€5.6bn), now under French competition review expected to last 18+ months. Q3 2026 growth accelerated (+3.6%) and the 2026 EBITDAaL target was raised.",
+  "news": [
+   {
+    "date": "2026-10-27",
+    "title": "Orange raises 2026 EBITDAaL growth target after Q3 acceleration (revenue +3.6% to €12.2bn)",
+    "url": "https://bourse.fortuneo.fr/actualites/grace-a-une-acceleration-au-troisieme-trimestre-orange-releve-un-objectif-9628974"
+   },
+   {
+    "date": "2026-07-15",
+    "title": "French competition authority to review the SFR carve-up by Orange, Bouygues Telecom and Iliad (18+ months)",
+    "url": "https://www.autoritedelaconcurrence.fr/en/press-release/telecoms-sfr-autorite-de-la-concurrence-review-acquisition-sfr-altice-france"
+   },
+   {
+    "date": "2026-06-06",
+    "title": "Orange signs joint agreement to acquire SFR assets (~€5.6bn share of a €20.35bn deal)",
+    "url": "https://www.lightreading.com/business-management/orange-signs-joint-agreement-to-acquire-sfr-to-reinforce-its-leadership-in-france"
+   },
+   {
+    "date": "2026-02-20",
+    "title": "Orange turns to trust with its new three-year 'Trust the Future' growth strategy",
+    "url": "https://www.telecomtv.com/content/digital-platforms-services/orange-turns-to-trust-with-its-new-three-year-growth-strategy-54901/amp/"
+   }
+  ],
+  "recruiting": "Orange Graduate Programme: 3 years with two positions in guided mobility in France or abroad, for 2026 graduates or Master's holders within 3 years with under 18 months' experience and fluent English (617 alumni in key positions). Large intake of interns and apprentices in France (orange.jobs), including strategy, M&A, Orange Business and Orange Innovation roles; VIE positions abroad.",
+  "tinoAngle": "Your Singapore and Australia experience plus your AI-strategy interest match Orange's 'Trust the Future' push into sovereign AI, cyber and Africa/Middle East growth, and the SFR and MasOrange integrations will need strategy and transformation profiles in Paris.",
+  "careersUrl": "https://orange.jobs",
+  "website": "https://www.orange.com",
+  "sources": [
+   "https://www.abcbourse.com/marches/orange-a-pleinement-atteint-ses-objectifs-en-2025_689431",
+   "https://www.telecomtv.com/content/digital-platforms-services/orange-turns-to-trust-with-its-new-three-year-growth-strategy-54901/amp/",
+   "https://www.lightreading.com/business-management/orange-signs-joint-agreement-to-acquire-sfr-to-reinforce-its-leadership-in-france",
+   "https://www.autoritedelaconcurrence.fr/en/press-release/telecoms-sfr-autorite-de-la-concurrence-review-acquisition-sfr-altice-france",
+   "https://bourse.fortuneo.fr/actualites/grace-a-une-acceleration-au-troisieme-trimestre-orange-releve-un-objectif-9628974",
+   "https://orange.jobs/gb/en/orange-graduate-program",
+   "https://stockanalysis.com/quote/etr/FTE/employees"
+  ],
+  "updatedAt": "2026-12-07T09:00:00+01:00"
+ },
+ {
+  "id": "marriott-international",
+  "name": "Marriott International",
+  "aliases": [
+   "Marriott International",
+   "Marriott",
+   "Marriott Bonvoy",
+   "Marriott Hotels"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Bethesda, Maryland, United States",
+  "paris": "France is a key EMEA market: 69 properties (12,000+ rooms, 16 brands, 29 cities) in June 2024 with ~10 more planned by end-2025; first French branded-residence project (Luxury Collection, Marseillan, 2029) announced Nov 2026. Corporate strategy/development roles for Europe are mostly in London, Zurich and Dubai; regional strategy internships also exist in Singapore.",
+  "founded": "1927",
+  "employees": "~414,000 (31 Dec 2025, per StockAnalysis compilation of 10-K data)",
+  "revenue": "$26.2bn total revenue in 2025; net income $2.6bn; adjusted EBITDA $5.38bn (FY2025 results, Feb 2026)",
+  "ownership": "Listed on Nasdaq (MAR); Marriott family remains a significant shareholder",
+  "description": "World's largest hotel company by rooms, with 30+ brands from luxury (Ritz-Carlton, St. Regis, Bulgari) to select service (Courtyard, Moxy), run mostly on an asset-light management and franchise model plus the Marriott Bonvoy loyalty programme.",
+  "sectors": "Hospitality: hotels, resorts, branded residences, loyalty and travel services",
+  "health": "Strong: 9,805 properties/1.78m rooms at end-2025, rising to 10,200+ properties/1.83m rooms by Q3 2026 with a record pipeline of 634,000+ rooms. Q3 2026 RevPAR +6.5%, adjusted EBITDA +12%, and 2026 guidance raised; at least $4.8bn returned to shareholders in 2026. Fast growth in EMEA branded residences (115 projects).",
+  "news": [
+   {
+    "date": "2026-11-17",
+    "title": "Marriott reaches 115 branded residences in EMEA and enters the French market via Marseillan",
+    "url": "https://hospitality-on.com/en/hospitality/marriott-reaches-115-branded-residences-emea-and-enters-french-market-marseillan"
+   },
+   {
+    "date": "2026-11-02",
+    "title": "Marriott International reports Q3 2026 results: RevPAR +6.5%, record 634,000-room pipeline, guidance raised",
+    "url": "https://marriott.gcs-web.com/node/37681"
+   },
+   {
+    "date": "2026-02-10",
+    "title": "Marriott International reports fourth quarter and full year 2025 results ($26.2bn revenue)",
+    "url": "https://marriott.gcs-web.com/news-releases/news-release-details/marriott-international-reports-fourth-quarter-and-full-year-2025"
+   }
+  ],
+  "recruiting": "EMEA University Internship Program (paid, 3-12 months, mostly hotel operations, finance, HR, events) and the Voyage Graduate Leadership Development Program (12-18 months, incl. France, Spain, Switzerland, UAE; finance, revenue management, sales & marketing tracks). Above-property strategy internships exist, e.g. 'Intern, Strategy Planning & Consulting' at the Singapore regional office (Jan-June 2027) working as internal consultant on portfolio conversions and new brands for Asia Pacific.",
+  "tinoAngle": "Your 6 months in Australian hospitality and your Singapore internship make you a credible fit for Marriott's Singapore 'Strategy Planning & Consulting' internship or its EMEA development/strategy teams, where the branded-residence and conversion boom needs analysts.",
+  "careersUrl": "https://careers.marriott.com",
+  "website": "https://www.marriott.com",
+  "sources": [
+   "https://marriott.gcs-web.com/news-releases/news-release-details/marriott-international-reports-fourth-quarter-and-full-year-2025",
+   "https://marriott.gcs-web.com/node/37681",
+   "https://hospitality-on.com/en/hospitality/marriott-raises-its-targets-after-third-quarter-65-revpar",
+   "https://hospitality-on.com/en/hospitality/marriott-reaches-115-branded-residences-emea-and-enters-french-market-marseillan",
+   "https://www.hospitalitynet.org/news/4122390.html",
+   "https://stockanalysis.com/stocks/mar/employees/",
+   "https://careers.marriott.com/intern-strategy-planning-consulting-jan-june-2027/job/4525F64720A86C1D35F7C730CB253A1E",
+   "https://careers.marriott.com/voyage-graduate-leadership-development-program-emea/job/087EF281ADA940F69CE578A138F088F1",
+   "https://life.marriott.com/?p=395578"
+  ],
+  "updatedAt": "2026-12-07T09:00:00+01:00"
+ },
+ {
+  "id": "europcar-mobility-group",
+  "name": "Europcar Mobility Group",
+  "aliases": [
+   "Europcar Mobility Group",
+   "Europcar",
+   "Europcar International",
+   "Goldcar"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Paris (13 ter boulevard Berthier, 75017), France",
+  "paris": "Group head office in Paris 17e hosts the Strategy, Transformation & Projects function, which recruits 6-month Strategy Analyst interns (e.g. January 2027 start).",
+  "founded": "1949",
+  "employees": "8,381 (2025, per Brussels Signal report on the VW deal); ~8,900 per JobTeaser listing (2026)",
+  "revenue": "€3.32bn revenue in 2025 (-2.5%), net loss €332m; fleet down 6.3% to 269,000 vehicles",
+  "ownership": "Private; ~94% held by Green Mobility Holding (Volkswagen 66%, Attestor 27%, Pon 7%). VW is buying Attestor's stake for ~€1bn (cleared by the European Commission on 10 Nov 2026), taking it to ~93% indirect ownership; completion expected 2027",
+  "description": "Major European car-rental and mobility group operating in ~130 countries through the Europcar, Goldcar (low-cost) and Fox Rent A Car brands, plus subscription and car-sharing services; central to Volkswagen's mobility-services strategy.",
+  "sectors": "Mobility: car and van rental, low-cost rental, subscription, car sharing; electrification of rental fleets",
+  "health": "Under pressure: 2025 revenue fell 2.5% to €3.32bn and the net loss widened ~28% to €332m; Europcar UK swung to a £43m loss on cost inflation. Volkswagen is taking near-full control (EU clearance Nov 2026) and S&P sees VW support as key for its refinancing needs. Bright spot: electric rentals grew 93% in 2025 with EVs ~15% of the UK fleet.",
+  "news": [
+   {
+    "date": "2026-11-10",
+    "title": "Brussels clears Volkswagen's bid for sole control of Europcar",
+    "url": "https://brusselssignal.eu/2026/11/brussels-clears-volkswagens-bid-for-sole-control-of-europcar/"
+   },
+   {
+    "date": "2026-09-25",
+    "title": "VW-backed Europcar UK plunges to £43m loss as tax hikes bite",
+    "url": "https://www.cityam.com/?p=2460607"
+   },
+   {
+    "date": "2026-04-13",
+    "title": "Europcar sees fully electric rental grow 93% in 2025",
+    "url": "https://greenfleet.net/node/20292"
+   }
+  ],
+  "recruiting": "Head office in Paris regularly posts 6-month strategy internships: 'Strategy Analyst Intern' (Strategy & Transformation team, Paris 17e, January 2027 start: business cases, transformation rollouts, leadership presentations), 'Group Market Controlling & Strategy Intern' and Strategy & Transformation business analyst internships. Apprenticeships with peaks in January and pre-summer; many staff joined as interns.",
+  "tinoAngle": "Your sales internship in Madrid and logistics internship give you operational credibility for Europcar's Paris Strategy & Transformation team, which is reshaping the business under Volkswagen's full takeover and the shift to electric fleets.",
+  "careersUrl": "https://www.jobteaser.com/en/companies/europcar",
+  "website": "https://www.europcar-mobility-group.com",
+  "sources": [
+   "https://brusselssignal.eu/2026/11/brussels-clears-volkswagens-bid-for-sole-control-of-europcar/",
+   "https://dealroom.co/news/171223-brussels-clears-volkswagens-full-takeover-of-europcar/",
+   "https://www.cityam.com/?p=2460607",
+   "https://greenfleet.net/node/20292",
+   "https://www.jobteaser.com/en/companies/europcar",
+   "https://www.jobteaser.com/en/job-offers/814eb759-e094-4e68-9cf3-97171face6b0-europcar-mobility-group-strategy-analyst-intern-january-2027-janvier-2027"
+  ],
+  "updatedAt": "2026-12-07T09:00:00+01:00"
+ },
+ {
+  "id": "cairneagle",
+  "name": "Cairneagle",
+  "aliases": [
+   "Cairneagle",
+   "Cairneagle Associates",
+   "Cairneagle Ltd"
+  ],
+  "type": "Strategy consulting – Tier 2",
+  "hq": "London, United Kingdom",
+  "paris": "No Paris office found; all open roles (graduate, intern, experienced) are London-based. Works for clients in 45+ countries.",
+  "founded": "2001",
+  "employees": "Not disclosed",
+  "revenue": "Not disclosed",
+  "ownership": "Private, partner-owned (partners include Arun Kanwar, Jorge Amirola, Sam Lecacheur, Ian Koxvold, Rupert Barclay, Fionnuala Duggan)",
+  "description": "Boutique strategy consultancy specialised in education, advising operators and investors (incl. private equity) on growth strategy, market entry, M&A, commercial due diligence and value creation across early years, K-12, higher education, edtech and education services.",
+  "sectors": "Education (early years, K-12 and international schools, higher education, professional learning, edtech); private equity / investors in education",
+  "health": "Healthy niche player: 350+ projects for clients in 45+ countries over five years, eight-time winner of the EducationInvestor Awards consulting category (latest June 2026), ranked top tier among UK education consultancies (May 2026), celebrated its 25th anniversary in July 2026 and added two partners in 2025.",
+  "news": [
+   {
+    "date": "2026-07-23",
+    "title": "Cairneagle celebrates 25 years with V&A event and EducationInvestor award",
+    "url": "https://www.consultancy.uk/news/45023/cairneagle-marks-25th-anniversary-with-educationinvestor-awards-win"
+   },
+   {
+    "date": "2026-06-23",
+    "title": "Cairneagle advises Phoenix Equity Partners on investment in Minerva Virtual Academy",
+    "url": "https://www.consultancy.uk/news/44643/ma-advisors-support-private-equity-investment-in-minerva-virtual-academy"
+   }
+  ],
+  "recruiting": "Recruits via Greenhouse: 'Consultant - Graduate Hires' (Graduate Programme 2027, start Jan/Feb or Sept 2027, London, min. 2.1 degree, no consulting experience required), 'Consultant - Intern Hires' and experienced consultants. Small teams working directly with partners, six-monthly reviews; UK right to work is asked in the application.",
+  "tinoAngle": "Your international mobility and Spanish open doors at Cairneagle, whose London teams advise on international school expansion and education investments across 45+ countries, giving you PE-style due-diligence experience in a niche strategy boutique.",
+  "careersUrl": "https://job-boards.eu.greenhouse.io/cairneagle",
+  "website": "https://www.cairneagle.com",
+  "sources": [
+   "https://www.consultancy.uk/firms/cairneagle",
+   "https://www.consultancy.uk/firms/cairneagle/news",
+   "https://www.consultancy.uk/news/45023/cairneagle-marks-25th-anniversary-with-educationinvestor-awards-win",
+   "https://www.consultancy.uk/news/44643/ma-advisors-support-private-equity-investment-in-minerva-virtual-academy",
+   "https://job-boards.eu.greenhouse.io/cairneagle",
+   "https://job-boards.eu.greenhouse.io/cairneagle/jobs/4952058101"
+  ],
+  "updatedAt": "2026-12-07T09:00:00+01:00"
+ },
+ {
+  "id": "sopra-steria",
+  "name": "Sopra Steria",
+  "aliases": [
+   "Sopra Steria",
+   "Sopra Steria Next",
+   "Sopra Steria Group",
+   "Sopra Steria Next France"
+  ],
+  "type": "Large consulting firm",
+  "hq": "Paris, France",
+  "paris": "Group head office in Paris; Sopra Steria Next (the group's consulting brand, ~4,000 consultants across Europe) is based at the Latitude campus in Courbevoie (La Défense) and recruits interns and junior consultants for digital transformation, IT strategy, aeronautics, defence & security, public services and AI change.",
+  "founded": "1968 (Sopra); merged with Steria in 2014",
+  "employees": "51,275 at end-December 2025; 52,814 at end-September 2026 incl. acquisitions; Sopra Steria Next ~4,000 consultants (2026)",
+  "revenue": "€5.65bn revenue in 2025 (-2.2% organic), operating margin 9.5%, net profit €296.8m (2025 results, Feb 2026); Q3 2026 revenue €1.42bn (+7.9%, +4.3% organic)",
+  "ownership": "Listed on Euronext Paris; founding Pasquier family holding (Sopra GMT) is the reference shareholder",
+  "description": "European consulting, digital services and software group. Sopra Steria Next is its management and digital-transformation consulting arm, combining strategy, business and technology consulting with a 'sovereign', European positioning.",
+  "sectors": "Public sector, financial services, defence/space & security, aeronautics; also energy & utilities, telecoms, transport, retail",
+  "health": "Recovering: revenue fell in 2025 but Q4 2025 returned to growth and organic growth accelerated to 4.3% in Q3 2026, with the 2026 target raised twice (+2.5-3.0%). Acquisitions of Starion and Nexova (space & cybersecurity, closed May 2026) and Digital Product Simulation; 2026-28 targets of 2-5% organic growth and 10-11% margin. Plans 8,500+ hires worldwide in 2026 incl. 3,400 in France.",
+  "news": [
+   {
+    "date": "2026-10-29",
+    "title": "Sopra Steria revenue up 7.9% in Q3 2026, growth target raised again",
+    "url": "https://www.ideal-investisseur.fr/en/stock-news/sopra-steria-revenue-up-7-9-in-third-quarter-2026-growth-target-raised/28133.html"
+   },
+   {
+    "date": "2026-04-30",
+    "title": "Sopra Steria completes acquisition of Starion and Nexova (space and cybersecurity)",
+    "url": "https://www.businesswire.com/news/home/20260430675256/en/Sopra-Steria-Completion-of-Starion-and-Nexova-Acquisitions"
+   },
+   {
+    "date": "2026-02-25",
+    "title": "Sopra Steria Group 2025 results: €5.65bn revenue, return to growth in Q4",
+    "url": "https://www.businesswire.com/news/home/20260225261586/en/sopra-steria-group-2025-results/"
+   },
+   {
+    "date": "2026-02-13",
+    "title": "Sopra Steria announces more than 8,500 hires worldwide in 2026",
+    "url": "https://www.soprasteria.com/newsroom/press-releases/details/sopra-steria-announces-more-than-8-500-hires-worldwide-in-2026"
+   }
+  ],
+  "recruiting": "France plans 3,400 permanent hires, 500 internships and 500 apprenticeships in 2026. Sopra Steria Next posts 6-month end-of-studies internships (Stage de fin d'études) and junior consultant roles in Courbevoie, Lyon, Aix, Lille and Toulouse: digital transformation in aeronautics, public services, defence & security, energy, 'Transformation Change IA' and IT strategy (Consultant junior Stratégie IT).",
+  "tinoAngle": "Your AI-strategy interest maps onto Sopra Steria Next's 'Transformation Change IA' and IT-strategy internships in La Défense, a pragmatic entry into consulting that can lead to energy or public-sector transformation work.",
+  "careersUrl": "https://www.jobteaser.com/en/companies/soprasterianext/job-offers",
+  "website": "https://www.soprasteria.com",
+  "sources": [
+   "https://www.businesswire.com/news/home/20260225261586/en/sopra-steria-group-2025-results/",
+   "https://www.ideal-investisseur.fr/en/stock-news/sopra-steria-revenue-up-7-9-in-third-quarter-2026-growth-target-raised/28133.html",
+   "https://www.businesswire.com/news/home/20260430675256/en/Sopra-Steria-Completion-of-Starion-and-Nexova-Acquisitions",
+   "https://www.soprasteria.com/newsroom/press-releases/details/sopra-steria-announces-more-than-8-500-hires-worldwide-in-2026",
+   "https://www.soprasteria.com/services/consulting/our-consulting",
+   "https://www.jobteaser.com/en/companies/soprasterianext/job-offers"
+  ],
+  "updatedAt": "2026-12-07T09:00:00+01:00"
+ },
+ {
+  "id": "cr-dit-agricole-s-a",
+  "name": "Crédit Agricole S.A.",
+  "aliases": [
+   "Crédit Agricole S.A.",
+   "Crédit Agricole",
+   "Credit Agricole",
+   "Credit Agricole SA",
+   "Groupe Crédit Agricole",
+   "CASA"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Montrouge (Paris area), France",
+  "paris": "Head office campus in Montrouge (Evergreen), just south of Paris, hosting group strategy, finance, internal consulting and innovation teams; subsidiaries (CACIB, Amundi, Crédit Agricole Assurances, LCL) are also Paris-based.",
+  "founded": "1885 (first local mutual bank); Crédit Agricole S.A. listed in 2001",
+  "employees": "~160,000 employees for Crédit Agricole Group worldwide, 55m customers, presence in 46 countries (company/Welcome to the Jungle profile, 2026)",
+  "revenue": "Crédit Agricole S.A.: €28.08bn revenues and €7.07bn net income group share in 2025; Crédit Agricole Group: €39.56bn revenues, €8.75bn net income (Feb 2026 results)",
+  "ownership": "Listed on Euronext Paris; majority-owned by the Regional Banks of the mutual Crédit Agricole Group",
+  "description": "Listed central entity of France's largest banking group, gathering retail banking (LCL, Italy, Germany), corporate & investment banking (CACIB), asset management (Amundi), insurance (Crédit Agricole Assurances), consumer finance and specialised services.",
+  "sectors": "Banking and financial services: retail banking, CIB, asset management, insurance, consumer finance, leasing; green and transition finance",
+  "health": "Strong profitability: record revenues in 2025 with ROTE 13.5%, Q3 2026 net income €1.99bn (+18%). Executing its ACT 2028 plan with European expansion: launch of Crédit Agricole Deutschland (Oct 2026), agreement to buy German Mittelstand lender IKB (Oct 2026), a Mistral AI partnership and a natural-capital unit (Crédit Agricole Capital Naturel). CET1 11.2% for CASA (Sept 2026).",
+  "news": [
+   {
+    "date": "2026-10-30",
+    "title": "Crédit Agricole S.A.: €1.99bn Q3 2026 net income, above expectations",
+    "url": "https://www.ideal-investisseur.fr/en/stock-news/credit-agricole-s-a-eur1-991-million-net-income-in-the-third-quarter-of-2026-above-expectations/28293.html"
+   },
+   {
+    "date": "2026-10-12",
+    "title": "Crédit Agricole to launch new universal bank in Germany and agrees to buy IKB",
+    "url": "https://www.fintechfutures.com/digital-banking/credit-agricole-new-universal-bank-germany-ikb-acquisition"
+   },
+   {
+    "date": "2026-02-04",
+    "title": "Crédit Agricole S.A. Q4 and full-year 2025 results: dynamic activity and strong results",
+    "url": "https://mfn.se/all/a/credit-agricole/credit-agricole-sa-fourth-quarter-2025-and-full-year-2025-results-dynamic-activity-and-strong-results-in-2025-551d6043"
+   }
+  ],
+  "recruiting": "Very large intern and apprentice recruiter in Paris/Montrouge across CASA and subsidiaries: internal consulting interns and apprentices (Consulting Interne, Montrouge), innovation & partnerships project interns (Crédit Agricole Assurances, Paris 15e, €1,100-1,900/month), strategic/ESG studies, competitive intelligence, data and financial communication internships; VIE positions abroad are also advertised (no current group graduate programme details verified).",
+  "tinoAngle": "Your CSR ash-recovery project and shared-value interest connect to Crédit Agricole's new natural-capital unit and ESG strategy teams, while its internal consulting team in Montrouge offers a corporate-strategy entry point in Paris.",
+  "careersUrl": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole",
+  "website": "https://www.credit-agricole.com",
+  "sources": [
+   "https://mfn.se/all/a/credit-agricole/credit-agricole-sa-fourth-quarter-2025-and-full-year-2025-results-dynamic-activity-and-strong-results-in-2025-551d6043",
+   "https://pressroom.credit-agricole.com/news/fourth-quarter-full-year-2025-results-a953e-94727.html",
+   "https://www.ideal-investisseur.fr/en/stock-news/credit-agricole-s-a-eur1-991-million-net-income-in-the-third-quarter-of-2026-above-expectations/28293.html",
+   "https://www.fintechfutures.com/digital-banking/credit-agricole-new-universal-bank-germany-ikb-acquisition",
+   "https://www.credit-agricole.com/en/group/discover-the-credit-agricole-group",
+   "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-chef-de-projet-innovation-et-partenariats-h-f_paris"
+  ],
+  "updatedAt": "2026-12-07T09:00:00+01:00"
+ },
+ {
+  "id": "siemens-energy",
+  "name": "Siemens Energy",
+  "aliases": [
+   "Siemens Energy",
+   "Siemens Energy AG",
+   "Siemens Gamesa"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Munich, Germany",
+  "paris": "French operations include Siemens Gamesa's offshore-wind blade and nacelle plant in Le Havre (opened 2022, €200m extension for ~115 m blades due 2026, supplying five French offshore wind farms) plus grid-technology and service activities; corporate strategy roles sit mainly in Germany (e.g. Nuremberg) and the US (Orlando).",
+  "founded": "2020 (spun off from Siemens AG)",
+  "employees": "~108,000 in 90+ countries (FY2026, Nov 2026)",
+  "revenue": "€44.2bn revenue in FY2026 (to 30 Sept 2026, +15.5% comparable), orders €68.1bn, record backlog €164bn, net income ~€4.1bn",
+  "ownership": "Listed on Frankfurt Stock Exchange (DAX); Siemens AG retains a minority stake",
+  "description": "Global energy-technology group: gas turbines and services, grid technologies (transformers, HVDC), transformation of industry (steam turbines, electrolysis) and wind power via Siemens Gamesa.",
+  "sectors": "Energy: gas power, electricity grids, industrial decarbonisation and hydrogen, onshore/offshore wind",
+  "health": "Booming: record FY2026 with revenue +15.5%, margin 12.4%, backlog €164bn, gas-turbine orders driven by AI data-centre and Middle East demand, and Siemens Gamesa back to break-even. Dividend tripled to €2.30, €9bn buyback to 2030; targets 20-22% margin by FY2030.",
+  "news": [
+   {
+    "date": "2026-11-13",
+    "title": "Siemens Energy closes record fiscal 2026 with €164bn backlog as Gas Services orders climb 46%",
+    "url": "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders"
+   },
+   {
+    "date": "2026-11-11",
+    "title": "Siemens Energy reports record year and sets ambitious targets for 2030",
+    "url": "https://www.siemens-energy.com/content/siemensenergy-aem/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html"
+   },
+   {
+    "date": "2026-08-05",
+    "title": "Siemens Energy beats Q3 expectations on AI data-centre demand; Siemens Gamesa posts first operating profit in ~4 years",
+    "url": "https://www.boursorama.com/bourse/actualites-amp/siemens-energy-depasse-les-attentes-au-t3-avec-les-centres-de-donnees-c01335d138e84ef29d1e8bb4bb35babe"
+   },
+   {
+    "date": "2026-05-12",
+    "title": "Siemens Energy raises FY2026 outlook after record orders surge",
+    "url": "https://finance.yahoo.com/sectors/energy/articles/siemens-energy-raises-fy2026-outlook-065132768.html"
+   }
+  ],
+  "recruiting": "Siemens Energy Graduate Program: 2 years, three customised assignments incl. an 8-month international placement, for Master's/PhD holders with internships, 3+ months' international experience and excellent English; tracks include 'Strategy Manager' (Industrial Steam Turbines & Generators, Nuremberg), project management, procurement and PMO. Corporate Strategy Intern roles (e.g. Orlando, US) and in France mostly apprenticeships/internships at Le Havre and engineering sites.",
+  "tinoAngle": "Your industrial waste-valorisation project and multi-country background (Singapore, Australia, Spain) tick the Siemens Energy Graduate Program's international-experience box, and its Strategy Manager track lets you work on decarbonisation strategy in a fast-growing energy business.",
+  "careersUrl": "https://jobs.siemens-energy.com",
+  "website": "https://www.siemens-energy.com",
+  "sources": [
+   "https://www.siemens-energy.com/content/siemensenergy-aem/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html",
+   "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders",
+   "https://www.boursorama.com/bourse/actualites-amp/siemens-energy-depasse-les-attentes-au-t3-avec-les-centres-de-donnees-c01335d138e84ef29d1e8bb4bb35babe",
+   "https://finance.yahoo.com/sectors/energy/articles/siemens-energy-raises-fy2026-outlook-065132768.html",
+   "https://jobs.siemens-energy.com/fr_FR/jobs/FolderDetail/Siemens-Energy-Graduate-Program-Strategy-Manager-m-f-d-Industrial-Steam-Turbines-and-Generators/293062",
+   "https://jobs.siemens-energy.com/fr_FR/jobs/FolderDetail/Siemens-Energy-Graduate-Program-Project-Manager-m-f-d/293732",
+   "https://jobs.siemens-energy.com/fr_FR/jobs/FolderDetail/Corporate-Strategy-Siemens-Energy-Intern/290855",
+   "https://www.connaissancedesenergies.org/afp/eolien-en-mer-lusine-du-havre-va-construire-des-pales-parmi-les-plus-longues-au-monde-pour-concurrencer-la-chine-250217"
+  ],
+  "updatedAt": "2026-12-07T09:00:00+01:00"
  }
 ]
