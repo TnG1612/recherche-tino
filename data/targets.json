@@ -146,8 +146,19 @@
   "firmId": "l-e-k-consulting"
  },
  {
+  "id": "oc-c",
+  "group": "Other strategy consulting firms",
+  "top": false,
+  "name": "OC&C Strategy Consultants",
+  "note": "Small Paris office strong in consumer, retail and private equity.",
+  "offersUrl": "https://careers-fr.occstrategy.com/",
+  "addedAt": "2026-12-08T14:00:00+01:00",
+  "firmId": "oc-c-strategy-consultants",
+  "rank": 14
+ },
+ {
   "id": "simon-kucher",
-  "rank": 14,
+  "rank": 15,
   "group": "Other strategy consulting firms",
   "top": false,
   "name": "Simon-Kucher",
@@ -158,7 +169,7 @@
  },
  {
   "id": "eleven-strategy",
-  "rank": 15,
+  "rank": 16,
   "group": "Other strategy consulting firms",
   "top": true,
   "name": "Eleven Strategy",
@@ -170,7 +181,7 @@
  },
  {
   "id": "estin-co",
-  "rank": 16,
+  "rank": 17,
   "group": "Other strategy consulting firms",
   "top": false,
   "name": "Estin & Co",
@@ -182,7 +193,7 @@
  },
  {
   "id": "k-a",
-  "rank": 17,
+  "rank": 18,
   "group": "Other strategy consulting firms",
   "top": false,
   "name": "Kéa",
@@ -193,7 +204,7 @@
  },
  {
   "id": "sia-partners",
-  "rank": 18,
+  "rank": 19,
   "group": "Specialist consulting firms",
   "top": true,
   "name": "Sia Partners",
@@ -205,7 +216,7 @@
  },
  {
   "id": "capgemini-invent",
-  "rank": 19,
+  "rank": 20,
   "group": "Specialist consulting firms",
   "top": false,
   "name": "Capgemini Invent",
@@ -216,7 +227,7 @@
  },
  {
   "id": "wavestone",
-  "rank": 20,
+  "rank": 21,
   "group": "Specialist consulting firms",
   "top": false,
   "name": "Wavestone",
@@ -227,7 +238,7 @@
  },
  {
   "id": "carbone-4",
-  "rank": 21,
+  "rank": 22,
   "group": "Specialist consulting firms",
   "top": false,
   "name": "Carbone 4",
@@ -238,7 +249,7 @@
  },
  {
   "id": "eurogroup-consulting",
-  "rank": 22,
+  "rank": 23,
   "group": "Specialist consulting firms",
   "top": false,
   "name": "Eurogroup Consulting",
@@ -248,8 +259,100 @@
   "firmId": "eurogroup-consulting"
  },
  {
+  "id": "alvarez-marsal",
+  "group": "Specialist consulting firms",
+  "top": false,
+  "name": "Alvarez & Marsal",
+  "note": "Restructuring and performance work; growing Paris strategy team hires interns.",
+  "offersUrl": "https://www.alvarezandmarsal.com/careers",
+  "addedAt": "2026-12-08T14:00:00+01:00",
+  "firmId": "alvarez-marsal",
+  "rank": 24
+ },
+ {
+  "id": "alixpartners",
+  "group": "Specialist consulting firms",
+  "top": false,
+  "name": "AlixPartners",
+  "note": "Turnaround and performance improvement; Paris office takes 6-month interns.",
+  "offersUrl": "https://www.alixpartners.com/careers/",
+  "addedAt": "2026-12-08T14:00:00+01:00",
+  "rank": 25
+ },
+ {
+  "id": "cra",
+  "group": "Specialist consulting firms",
+  "top": false,
+  "name": "Charles River Associates (CRA)",
+  "note": "Economic consulting; the Paris office does competition cases, so more economics than strategy.",
+  "offersUrl": "https://www.crai.com/careers/",
+  "addedAt": "2026-12-08T14:00:00+01:00",
+  "rank": 26
+ },
+ {
+  "id": "guidehouse",
+  "group": "Specialist consulting firms",
+  "top": false,
+  "name": "Guidehouse",
+  "note": "Mostly US public sector, energy and health; no office in France.",
+  "offersUrl": "https://guidehouse.com/careers",
+  "addedAt": "2026-12-08T14:00:00+01:00",
+  "rank": 27
+ },
+ {
+  "id": "huron",
+  "group": "Specialist consulting firms",
+  "top": false,
+  "name": "Huron",
+  "note": "US-centred (health, education); strategy work through Innosight; Paris office announced.",
+  "offersUrl": "https://www.huronconsultinggroup.com/en/careers",
+  "addedAt": "2026-12-08T14:00:00+01:00",
+  "rank": 28
+ },
+ {
+  "id": "deloitte",
+  "group": "Big Four consulting",
+  "top": false,
+  "name": "Deloitte (Consulting)",
+  "note": "Largest consulting practice in France; its strategy arm is Monitor Deloitte.",
+  "offersUrl": "https://www2.deloitte.com/fr/fr/careers.html",
+  "addedAt": "2026-12-08T14:00:00+01:00",
+  "rank": 29
+ },
+ {
+  "id": "pwc",
+  "group": "Big Four consulting",
+  "top": false,
+  "name": "PwC (Consulting)",
+  "note": "Transformation consulting; its strategy arm is Strategy&.",
+  "offersUrl": "https://www.pwc.fr/fr/carrieres.html",
+  "addedAt": "2026-12-08T14:00:00+01:00",
+  "rank": 30
+ },
+ {
+  "id": "ey",
+  "group": "Big Four consulting",
+  "top": false,
+  "name": "EY (Consulting)",
+  "note": "Transformation and tech consulting; strategy and M&A sit in EY-Parthenon.",
+  "offersUrl": "https://www.ey.com/fr_fr/careers",
+  "addedAt": "2026-12-08T14:00:00+01:00",
+  "rank": 31
+ },
+ {
+  "id": "kpmg-strategy",
+  "group": "Big Four consulting",
+  "top": false,
+  "name": "KPMG (Strategy)",
+  "note": "About 150 people in Paris: growth strategy, due diligence, private equity.",
+  "offersUrl": "https://emplois.kpmg.fr",
+  "addedAt": "2026-12-08T14:00:00+01:00",
+  "firmId": "kpmg-strategy",
+  "rank": 32
+ },
+ {
   "id": "totalenergies",
-  "rank": 23,
+  "rank": 33,
   "group": "Energy & industry (corporate strategy teams)",
   "top": true,
   "name": "TotalEnergies",
@@ -260,7 +363,7 @@
  },
  {
   "id": "veolia",
-  "rank": 24,
+  "rank": 34,
   "group": "Energy & industry (corporate strategy teams)",
   "top": true,
   "name": "Veolia",
@@ -272,7 +375,7 @@
  },
  {
   "id": "engie",
-  "rank": 25,
+  "rank": 35,
   "group": "Energy & industry (corporate strategy teams)",
   "top": false,
   "name": "Engie",
@@ -283,7 +386,7 @@
  },
  {
   "id": "edf",
-  "rank": 26,
+  "rank": 36,
   "group": "Energy & industry (corporate strategy teams)",
   "top": false,
   "name": "EDF",
@@ -294,7 +397,7 @@
  },
  {
   "id": "schneider-electric",
-  "rank": 27,
+  "rank": 37,
   "group": "Energy & industry (corporate strategy teams)",
   "top": false,
   "name": "Schneider Electric",
@@ -305,7 +408,7 @@
  },
  {
   "id": "air-liquide",
-  "rank": 28,
+  "rank": 38,
   "group": "Energy & industry (corporate strategy teams)",
   "top": false,
   "name": "Air Liquide",
@@ -316,7 +419,7 @@
  },
  {
   "id": "saint-gobain",
-  "rank": 29,
+  "rank": 39,
   "group": "Energy & industry (corporate strategy teams)",
   "top": false,
   "name": "Saint-Gobain",
@@ -327,7 +430,7 @@
  },
  {
   "id": "siemens",
-  "rank": 30,
+  "rank": 40,
   "group": "Energy & industry (corporate strategy teams)",
   "top": false,
   "name": "Siemens",
@@ -338,7 +441,7 @@
  },
  {
   "id": "holcim",
-  "rank": 31,
+  "rank": 41,
   "group": "Energy & industry (corporate strategy teams)",
   "top": false,
   "name": "Holcim",
@@ -349,7 +452,7 @@
  },
  {
   "id": "renault-group-incl-alpine",
-  "rank": 32,
+  "rank": 42,
   "group": "Automotive, mobility & aerospace",
   "top": true,
   "name": "Renault Group (incl. Alpine)",
@@ -361,7 +464,7 @@
  },
  {
   "id": "ferrari",
-  "rank": 33,
+  "rank": 43,
   "group": "Automotive, mobility & aerospace",
   "top": true,
   "name": "Ferrari",
@@ -372,7 +475,7 @@
  },
  {
   "id": "stellantis",
-  "rank": 34,
+  "rank": 44,
   "group": "Automotive, mobility & aerospace",
   "top": false,
   "name": "Stellantis",
@@ -383,7 +486,7 @@
  },
  {
   "id": "michelin",
-  "rank": 35,
+  "rank": 45,
   "group": "Automotive, mobility & aerospace",
   "top": false,
   "name": "Michelin",
@@ -394,7 +497,7 @@
  },
  {
   "id": "valeo",
-  "rank": 36,
+  "rank": 46,
   "group": "Automotive, mobility & aerospace",
   "top": false,
   "name": "Valeo",
@@ -405,7 +508,7 @@
  },
  {
   "id": "forvia",
-  "rank": 37,
+  "rank": 47,
   "group": "Automotive, mobility & aerospace",
   "top": false,
   "name": "Forvia",
@@ -416,7 +519,7 @@
  },
  {
   "id": "airbus",
-  "rank": 38,
+  "rank": 48,
   "group": "Automotive, mobility & aerospace",
   "top": false,
   "name": "Airbus",
@@ -427,7 +530,7 @@
  },
  {
   "id": "safran",
-  "rank": 39,
+  "rank": 49,
   "group": "Automotive, mobility & aerospace",
   "top": false,
   "name": "Safran",
@@ -438,7 +541,7 @@
  },
  {
   "id": "lvmh-incl-sephora",
-  "rank": 40,
+  "rank": 50,
   "group": "Luxury, consumer & hospitality",
   "top": true,
   "name": "LVMH (incl. Sephora)",
@@ -450,7 +553,7 @@
  },
  {
   "id": "kering",
-  "rank": 41,
+  "rank": 51,
   "group": "Luxury, consumer & hospitality",
   "top": false,
   "name": "Kering",
@@ -461,7 +564,7 @@
  },
  {
   "id": "herm-s",
-  "rank": 42,
+  "rank": 52,
   "group": "Luxury, consumer & hospitality",
   "top": false,
   "name": "Hermès",
@@ -472,7 +575,7 @@
  },
  {
   "id": "chanel",
-  "rank": 43,
+  "rank": 53,
   "group": "Luxury, consumer & hospitality",
   "top": false,
   "name": "Chanel",
@@ -483,7 +586,7 @@
  },
  {
   "id": "richemont",
-  "rank": 44,
+  "rank": 54,
   "group": "Luxury, consumer & hospitality",
   "top": false,
   "name": "Richemont",
@@ -494,7 +597,7 @@
  },
  {
   "id": "l-or-al",
-  "rank": 45,
+  "rank": 55,
   "group": "Luxury, consumer & hospitality",
   "top": false,
   "name": "L'Oréal",
@@ -505,7 +608,7 @@
  },
  {
   "id": "accor",
-  "rank": 46,
+  "rank": 56,
   "group": "Luxury, consumer & hospitality",
   "top": true,
   "name": "Accor",
@@ -516,7 +619,7 @@
  },
  {
   "id": "pernod-ricard",
-  "rank": 47,
+  "rank": 57,
   "group": "Luxury, consumer & hospitality",
   "top": false,
   "name": "Pernod Ricard",
@@ -527,7 +630,7 @@
  },
  {
   "id": "decathlon",
-  "rank": 48,
+  "rank": 58,
   "group": "Luxury, consumer & hospitality",
   "top": false,
   "name": "Decathlon",
@@ -538,7 +641,7 @@
  },
  {
   "id": "bpifrance",
-  "rank": 49,
+  "rank": 59,
   "group": "Innovation & growth",
   "top": false,
   "name": "Bpifrance",
@@ -549,7 +652,7 @@
  },
  {
   "id": "arkopharma",
-  "rank": 50,
+  "rank": 60,
   "group": "Innovation & growth",
   "top": false,
   "name": "Arkopharma",
