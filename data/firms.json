@@ -451,7 +451,10 @@
    "Strategy and",
    "PwC Strategy&",
    "Booz & Company",
-   "PwC Strategy& France"
+   "PwC Strategy& France",
+   "PwC",
+   "PwC (Consulting)",
+   "PwC France"
   ],
   "type": "Big4 consulting",
   "hq": "London, United Kingdom (PwC network); Paris team in Neuilly-sur-Seine",
@@ -1678,25 +1681,25 @@
   "ownership": "Listed (Euronext Paris: RF), SBF 120; anchor family shareholders",
   "description": "Global investment group and asset manager with €39bn AUM (end-2025) across private equity, private debt, real estate and infrastructure, managing a growing share for third-party clients. Backs ~700 companies from offices in Europe, Asia, the US and now the Middle East.",
   "sectors": "Private equity (buyout, growth, venture), private debt, real assets (real estate, infrastructure), wealth solutions",
-  "health": "2025 saw record fundraising (€5.5bn, +28%), AUM +8% to €39bn and FRE margin of 35.9%, but a Group net loss of ~€0.4bn on portfolio revaluations. H1 2026 improved (AUM €40bn, net loss narrowed to €6m, NAV €105.4/share) as the strategic plan targets asset rotation and €2.3bn shareholder returns over 2024–2027.",
+  "health": "Asset-management momentum continues: at end-September 2026 AUM was €40.4bn (+8% over 12 months), management fees €322m (+6%, third-party +14%) and realisations €2.3bn (+34%). Fundraising slowed to €2.8bn over 9M 2026 (vs €3.2bn in 9M 2025) but FY2026 is guided above €4.5bn; deployment is described as a sluggish market. H1 2026 net loss narrowed to €6m after a ~€0.4bn loss in 2025, and buybacks (~4% of capital planned for 2026) continue under the 2024-2027 plan.",
   "news": [
    {
-    "date": "2026-10-06",
+    "date": "2026-11",
+    "title": "9M 2026: AUM up 8% to €40.4bn, third-party fees up 14%; FY fundraising guided above €4.5bn",
+    "url": "https://www.ideal-investisseur.fr/en/stock-news/eurazeo-management-fees-up-6-at-end-september-up-14-for-third-parties/28728.html"
+   },
+   {
+    "date": "2026-10",
     "title": "To acquire MIYA Water, a water-efficiency solutions specialist",
     "url": "https://en.newsroom.eurazeo.com/news/eurazeo-to-acquire-miya-water-a-global-specialist-in-efficient-water-management-solutions-ee5cf-52e2c.html"
    },
    {
-    "date": "2026-09-30",
+    "date": "2026-09",
     "title": "Opens an office in Abu Dhabi",
     "url": "https://en.newsroom.eurazeo.com/news/eurazeo-opens-an-office-in-abu-dhabi-reinforcing-its-commitment-to-the-middle-east-17991-52e2c.html"
    },
    {
-    "date": "2026-09-15",
-    "title": "Completes acquisition of Netco Group",
-    "url": "https://en.newsroom.eurazeo.com/news/eurazeo-completes-the-acquisition-of-netco-group-32edf-52e2c.html"
-   },
-   {
-    "date": "2026-07-23",
+    "date": "2026-07",
     "title": "H1 2026: AUM up 9% to €40bn, net loss narrows sharply",
     "url": "https://en.newsroom.eurazeo.com/news/eurazeo-confirms-the-excellent-momentum-of-its-asset-management-and-improves-its-portfolio-value-creation-in-h1-2026-6eb1b-52e2c.html"
    }
@@ -1711,9 +1714,12 @@
    "https://www.eurazeo.com/en/newsroom/la-une",
    "https://www.sustainabilityreports.com/eurazeo/2025/universal-registration-document",
    "https://www.jobteaser.com/fr/job-offers/79262d72-3ffe-4f23-b650-39262a17e5ab-eurazeo-stage-real-estate-paris-s1-2027",
-   "https://en.wikipedia.org/wiki/Eurazeo"
+   "https://en.wikipedia.org/wiki/Eurazeo",
+   "https://www.ideal-investisseur.fr/en/stock-news/eurazeo-management-fees-up-6-at-end-september-up-14-for-third-parties/28728.html",
+   "https://quartr.com/events/eurazeo-se-rf-q3-2026_on9qk1ou",
+   "https://en.newsroom.eurazeo.com/news/"
   ],
-  "updatedAt": "2026-10-20T11:11:27+02:00"
+  "updatedAt": "2026-12-14T09:00:00+01:00"
  },
  {
   "id": "monitor-deloitte",
@@ -1725,18 +1731,19 @@
    "Deloitte Digital",
    "Deloitte Belgium (Strategy / Monitor Deloitte)",
    "Deloitte",
-   "Deloitte Luxembourg"
+   "Deloitte Luxembourg",
+   "Deloitte (Consulting)"
   ],
   "type": "Big4 consulting",
   "hq": "Deloitte France: Paris La Défense (Deloitte global: London)",
   "paris": "Monitor Deloitte's Paris team sits inside Deloitte France's consulting arm at La Défense. Its strategy offer is now branded 'Stratégie et croissance' (corporate strategy, new businesses, pricing, business-model transformation).",
   "founded": "1983 (Monitor Group, Cambridge MA); acquired by Deloitte in 2013",
-  "employees": "Paris: about 80 consultants (2019, Consultor); Deloitte worldwide: 500,000+ (FY2026)",
+  "employees": "Deloitte France strategy practice: about 20 partners and 200 staff (April 2026, Deloitte), plus about 45 Kxiop consultants joining; Deloitte worldwide: 500,000+ (FY2026)",
   "revenue": "Monitor not disclosed separately; Deloitte France about EUR 1.27bn (CFNEWS, 2026); Deloitte global USD 74.5bn (FY2026)",
   "ownership": "Partnership; part of Deloitte France (member firm of Deloitte Touche Tohmatsu Limited)",
   "description": "Monitor Deloitte is the strategy consulting brand of Deloitte, born from the 2013 acquisition of Michael Porter's Monitor Group. In France it covers corporate and business-unit strategy, growth, pricing and business-model work, with historic strength in pharma and growing work in consumer, financial services, TMT and private equity. The French strategy lead also oversees sustainability.",
   "sectors": "Pharma & life sciences, consumer & retail, financial services, TMT, private equity, industry",
-  "health": "Deloitte global revenue grew 5.7% to USD 74.5bn in FY2026 (to May 2026). Deloitte France announced a plan to accelerate consulting in late 2025 (about EUR 100M over five years) and bought industrial strategy boutique Kxiop in 2026 to strengthen its strategy unit.",
+  "health": "Deloitte global revenue grew 5.7% to USD 74.5bn in FY2026 (to May 2026). In France the strategy practice (about 20 partners, 200 staff) aims to triple its revenue within five years; it agreed in April 2026 to buy Kxiop (about EUR 10M revenue, 45 consultants, aerospace/defence and industrial transformations), which joins the Strategy, Risks & Transactions unit. Deloitte France named 19 new partners in September 2026, none publicly in strategy.",
   "news": [
    {
     "date": "2026-09",
@@ -1744,14 +1751,19 @@
     "url": "https://www.cpapracticeadvisor.com/?p=190714"
    },
    {
-    "date": "2026-06",
-    "title": "Strategy boutique Kxiop joins Deloitte France (Monitor Deloitte contact)",
-    "url": "https://www.deloitte.com/fr/fr/kxiop.html"
+    "date": "2026-09",
+    "title": "Deloitte France names 19 new partners, 7 of them in consulting",
+    "url": "https://www.deloitte.com/fr/fr/about/press-room/deloitte-nomme-19-nouveaux-associes-et-consolide-l-ensemble-de-ses-expertises.html"
    },
    {
     "date": "2026-05",
     "title": "Deloitte France secures its strategy unit with the Kxiop acquisition, first move of its consulting plan",
     "url": "https://www.cfnews.net/L-actualite/M-A-Corporate/Operations/100/Deloitte-France-securise-son-pole-Strategie-683615"
+   },
+   {
+    "date": "2026-04",
+    "title": "Deloitte France signs exclusive deal to acquire industrial strategy firm Kxiop (45 consultants)",
+    "url": "https://www.deloitte.com/fr/fr/about/press-room/deloitte-et-kxiop.html"
    }
   ],
   "recruiting": "Hires 'Stage de fin d'études – Strategy' / Strategy & Business Design interns and junior consultants, with a recruitment track separate from the rest of Deloitte consulting. Expect case and fit interviews; Monitor also runs a student strategy challenge. French and English are both used.",
@@ -1764,9 +1776,11 @@
    "https://www.deloitte.com/fr/fr/kxiop.html",
    "https://www.cfnews.net/L-actualite/M-A-Corporate/Operations/100/Deloitte-France-securise-son-pole-Strategie-683615",
    "https://www.cpapracticeadvisor.com/?p=190714",
-   "https://www.deloitte.com/fr/fr/services/consulting/services/strategy-business-design.html"
+   "https://www.deloitte.com/fr/fr/services/consulting/services/strategy-business-design.html",
+   "https://www.deloitte.com/fr/fr/about/press-room/deloitte-et-kxiop.html",
+   "https://www.deloitte.com/fr/fr/about/press-room/deloitte-nomme-19-nouveaux-associes-et-consolide-l-ensemble-de-ses-expertises.html"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-14T09:00:00+01:00"
  },
  {
   "id": "eleven-strategy",
@@ -1780,27 +1794,27 @@
   "hq": "Paris, France",
   "paris": "Single office at 5 avenue Pierre 1er de Serbie (Paris 16e), a 1,000 m² space sized for about 180 people.",
   "founded": "2008",
-  "employees": "About 75 including partners (April 2025), targeting about 100 consultants by end-2025 (Consultor)",
+  "employees": "107 staff including about 100 consultants and about 10 partners (Consultor, Sept 2026)",
   "revenue": "Not disclosed",
   "ownership": "Partner- and employee-owned (sponsorless buyout of Isai's stake in 2022); Andera Acto (Andera Partners) holds a minority stake since 2022",
   "description": "Eleven is an independent Paris strategy firm specialised in technology, data and AI-driven strategy. About 70% of its work is for large corporates (CAC 40 groups such as LVMH, Vinci, Accor, Axa) and 30% for investment funds. Besides its 'eleven strategy' team, it has an 'eleven factory' team that helps clients scale projects and builds tailored genAI tools.",
   "sectors": "Luxury, financial services, energy, industry, e-commerce, software & martech, cybersecurity, mobility, healthtech, private equity",
-  "health": "Growing fast: headcount and partnership expanded through 2024-2025, reaching ten partners in November 2025. The firm is heavily oriented towards genAI and agentic AI work, and in 2025 it was hiring across strategy, data science and AI engineering.",
+  "health": "Strong: about 25% growth, 107 staff (Sept 2026) after 31 hires the previous year, and a plan for 30-35 more hires over the next year, from consultants to partners plus a few interns and work-study students. Growth is driven by large corporates accelerating AI adoption and by PE funds commissioning AI-focused strategic due diligence; 3-4 more partners are being added, and a senior public-sector hire joined in November 2026. Turnover is about 20%.",
   "news": [
+   {
+    "date": "2026-11",
+    "title": "eleven hires the former head of the State's public transformation fund (FTAP) as principal",
+    "url": "https://www.consultor.fr/articles/eleven-debauche-le-pilote-du-fonds-de-transformation-de-letat"
+   },
+   {
+    "date": "2026-09",
+    "title": "eleven plans 30-35 hires in a year on the back of AI-driven growth",
+    "url": "https://www.consultor.fr/articles/eleven-embauche-a-marche-forcee-sur-fond-dia"
+   },
    {
     "date": "2025-11",
     "title": "eleven reaches ten partners with a new senior hire",
     "url": "https://www.consultor.fr/articles/eleven-atteint-la-barre-des-dix-associes-avec-un-nouveau-recrutement"
-   },
-   {
-    "date": "2025-04",
-    "title": "'Renew the offer every quarter': Ambroise Huret on eleven's AI-driven growth",
-    "url": "https://www.consultor.fr/articles/renouveler-loffre-chaque-trimestre-le-defi-deleven-selon-ambroise-huret"
-   },
-   {
-    "date": "2025-02",
-    "title": "eleven promotes its data & AI expert to partner",
-    "url": "https://www.consultor.fr/articles/eleven-lexpert-data-ia-est-promu-partner"
    }
   ],
   "recruiting": "Posts a 'Strategy Intern – gap year or final-year internship' role plus 'Consultant en Stratégie Junior à Manager' and AI/data consultant roles, all in Paris. Process: CV screening, 2-3 case-plus-fit rounds (often digital, innovation or data cases) and a final Partner interview. French and English.",
@@ -1811,9 +1825,11 @@
    "https://www.consultor.fr/cabinets/cabinet-de-conseil-en-strategie-eleven",
    "https://www.consultor.fr/articles/renouveler-loffre-chaque-trimestre-le-defi-deleven-selon-ambroise-huret",
    "https://www.cfnews.net/L-actualite/Exclusif-CFNEWS/Eleven-Strategy-opte-pour-un-sponsorless-396501",
-   "https://www.eleven.fr/careers"
+   "https://www.eleven.fr/careers",
+   "https://www.consultor.fr/articles/eleven-embauche-a-marche-forcee-sur-fond-dia",
+   "https://www.consultor.fr/articles/eleven-debauche-le-pilote-du-fonds-de-transformation-de-letat"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-14T09:00:00+01:00"
  },
  {
   "id": "estin-co",
@@ -1832,17 +1848,12 @@
   "ownership": "Private, founder-family controlled (Jean Estin, son Philippe Estin); main entity SCEC SAS in receivership since July 2026",
   "description": "Estin & Co is a small strategy-only firm founded in 1997 by Jean Estin, co-founder of BCG Paris. It advises CEOs of European, North American and Asian companies on growth strategy and supports private equity funds with investment analysis. Its website lists Paris, London, Zurich, New York, Shanghai and Singapore.",
   "sectors": "Growth strategy for industrial and consumer corporates, private equity due diligence",
-  "health": "Weak: in July 2026 a court opened receivership (redressement judiciaire) for SCEC SAS, the former Estin & Co entity, after years of a drawn-out succession and partner departures (Strategia Partners spin-off in 2021). Treat as high-risk for a 2027 internship.",
+  "health": "Weak: on 23 July 2026 a Paris court opened receivership (redressement judiciaire) for SCEC SAS, the former Estin & Co entity, after years of a drawn-out succession and partner departures (Strategia Partners spin-off in 2021). No public update on the outcome (continuation plan, sale or liquidation) was found as of December 2026. Treat as high-risk for a 2027 internship.",
   "news": [
    {
     "date": "2026-07",
-    "title": "Estin&Co placed in receivership: a 100% strategy boutique in turmoil",
+    "title": "Estin&Co placed in receivership (court ruling of 23 July): a 100% strategy boutique in turmoil",
     "url": "https://www.consultor.fr/articles/estin-co-en-redressement-la-fin-dune-boutique-100-conseil-en-strategie"
-   },
-   {
-    "date": "2021-09",
-    "title": "Jean Berg launches Strategia Partners, taking part of Estin's team (older context)",
-    "url": "https://www.consultor.fr/articles/estin-co-jean-berg-officialise-la-creation-de-sa-boutique-et-emmene-une-partie-des-equipes"
    }
   ],
   "recruiting": "Historically recruited consultants (and interns) from top business and engineering schools via case interviews; the careers page lists no open offers in 2026. Work is in French and English. Hiring is uncertain given the receivership.",
@@ -1855,7 +1866,7 @@
    "https://estin.com/",
    "https://village.ai/company/estin"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-14T09:00:00+01:00"
  },
  {
   "id": "k-a",
@@ -1874,7 +1885,7 @@
   "ownership": "Independent partnership with about 120 partner-shareholders; Crédit Mutuel Equity minority stake since 2021; 'entreprise à mission' since 2020",
   "description": "Kéa is an independent French strategy and transformation firm. Since 2020 it has been an 'entreprise à mission' with a strong responsible-business (CSR) identity. Since 2021 it has made about ten acquisitions or investments, including Veltys (data and AI) and Souffl, and it co-founded The Transformation Alliance network (about 900 consultants).",
   "sectors": "Retail, luxury, consumer goods, agrifood, industry, construction & real estate, financial services, private equity, energy & utilities, mobility & logistics, public sector",
-  "health": "After record revenue in 2024 (+12.8%), revenue fell 11% in 2025 in a weak French market. Sales recovered from late 2025, several large missions were won in H1 2026, and hiring continues toward an ambition of EUR 120-130M by 2032.",
+  "health": "After record revenue in 2024 (+12.8%), revenue fell 11% to EUR 47.4M in 2025 in a weak French market. Sales recovered from late 2025, several large missions were won in H1 2026, and hiring continues toward an ambition of EUR 120-130M by 2032. Its Impact (sustainability) division, consolidated in January 2026, is about 25% of activity with a 30% target by 2030.",
   "news": [
    {
     "date": "2026-09",
@@ -1882,9 +1893,9 @@
     "url": "https://www.consultor.fr/articles/coup-de-frein-pour-kea-en-2025-apres-un-chiffre-daffaires-record-lannee-precedente"
    },
    {
-    "date": "2025-08",
-    "title": "Arnaud Gangloff's plan to accelerate Kéa's growth to 2032",
-    "url": "https://www.consultor.fr/articles/le-plan-darnaud-gangloff-pour-accelerer-la-croissance-de-kea"
+    "date": "2026-01",
+    "title": "Kéa merges MySezame and Nuova Vista into a single 'Impact' sustainability division",
+    "url": "https://www.consultor.fr/articles/en-2026-kea-simplifie-son-offre-durabilite"
    }
   ],
   "recruiting": "Recruits interns and junior consultants (consultant stagiaire / consultant). Interns go through 3 rounds: a case interview, 2-3 client-situation cases, then a Partner interview. Work is mainly in French, with English needed.",
@@ -1895,9 +1906,10 @@
    "https://www.consultor.fr/cabinets/kea-and-partners-cabinet-conseil-strategie",
    "https://www.consultor.fr/articles/coup-de-frein-pour-kea-en-2025-apres-un-chiffre-daffaires-record-lannee-precedente",
    "https://www.consultor.fr/articles/le-plan-darnaud-gangloff-pour-accelerer-la-croissance-de-kea",
-   "https://www.consultor.fr/articles/kea-mise-sur-l-ia-et-la-data-avec-sa-10e-operation-de-croissance-en-3-ans-2"
+   "https://www.consultor.fr/articles/kea-mise-sur-l-ia-et-la-data-avec-sa-10e-operation-de-croissance-en-3-ans-2",
+   "https://www.consultor.fr/articles/en-2026-kea-simplifie-son-offre-durabilite"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-14T09:00:00+01:00"
  },
  {
   "id": "sia-partners",
@@ -1910,27 +1922,27 @@
   "hq": "Paris, France",
   "paris": "Paris is the founding and largest office; France generates about 40% of revenue, and two new Paris partners were named in July 2026.",
   "founded": "1999",
-  "employees": "3,000+ (December 2024)",
+  "employees": "About 3,000 consultants in 48 locations across 19 countries (January 2026, company release); plus about 100 from Seven Consulting (Aug 2026)",
   "revenue": "About EUR 500M (2024, company release, Dec 2024)",
   "ownership": "Founder-CEO Matthieu Courtecuisse holds a large majority, with about 150 executive shareholders; Blackstone made a EUR 250M minority investment in December 2024",
   "description": "Sia (rebranded from Sia Partners in January 2025) is a Paris-founded management and strategy consultancy in about 20 countries, mixing consulting with AI and data products. It has well-known energy, financial services and public sector practices. It is acquisitive: Kaiser Associates (US strategy, 2026), Seven Consulting (Australia, 2026), Precedence and The Upside (2025).",
   "sectors": "Energy & utilities, financial services, insurance & actuarial, public sector, telecoms, industry, cybersecurity, AI & data",
-  "health": "Expanding with Blackstone's backing: several acquisitions in 2025-2026, a new strategy, PE and M&A practice via Kaiser Associates (Jan 2026), and OpenAI Advanced Partner status (July 2026). Partner hires continued across Paris, the US and the Middle East in 2026.",
+  "health": "Expanding with Blackstone's backing: Kaiser Associates (Jan 2026) created a global corporate strategy, PE and M&A business line; Seven Consulting (Aug 2026) added about 100 people in Australia. Since mid-2026 Sia has stacked AI alliances (OpenAI Advanced Partner in July, Claude Partner Network Preferred Partner in October, ElevenLabs, Neo4j/Lettria in November) and launched an AI-agent training programme. Partner hires continued in Paris, the US and the Middle East.",
   "news": [
+   {
+    "date": "2026-11",
+    "title": "Sia partners with Neo4j and Lettria to build enterprise knowledge layers",
+    "url": "https://www.sia-partners.com/en/about-us/corporate-news/sia-partners-with-neo4j-and-lettria-build-enterprise-knowledge-layers"
+   },
+   {
+    "date": "2026-10",
+    "title": "Sia advances to Preferred Partner in Anthropic's Claude Partner Network",
+    "url": "https://www.sia-partners.com/en/about-us/corporate-news/sia-advances-preferred-partner-claude-partner-network"
+   },
    {
     "date": "2026-08",
     "title": "Sia expands its Australian footprint with the Seven Consulting deal",
     "url": "https://www.consultancy.com.au/news/12445/sia-significantly-expands-australian-footprint-with-seven-consulting-deal"
-   },
-   {
-    "date": "2026-07",
-    "title": "OpenAI promotes Sia to Advanced Partner in its partner network",
-    "url": "https://www.consultancy.org/news/237/openai-promotes-sia-to-advanced-partner-in-its-openai-partner-network"
-   },
-   {
-    "date": "2026-07",
-    "title": "Sia appoints two new partners in Paris",
-    "url": "https://www.consultancy.eu/news/13977/sia-appoints-niccolo-giardini-and-pierre-antoine-merle-as-partners-in-paris"
    },
    {
     "date": "2026-01",
@@ -1947,9 +1959,12 @@
    "https://www.consultancy.org/firms/sia/news",
    "https://www.sia-partners.com/en/join-us/recruitment",
    "https://www.consultancy.eu/news/14052/15-years-at-sia-jeroen-de-laat-on-building-a-leading-energy-practice-and-driving-impact",
-   "https://www.sia-partners.com/en/opportunities"
+   "https://www.sia-partners.com/en/opportunities",
+   "https://www.businesswire.com/news/home/20260127080554/en/With-the-Acquisition-of-Kaiser-Associates-Sia-Launches-a-Global-Business-Line-Dedicated-to-Corporate-Strategy-PE-MA",
+   "https://www.sia-partners.com/en/about-us/corporate-news",
+   "https://www.consultancy.eu/firms/sia/global-news"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-14T09:00:00+01:00"
  },
  {
   "id": "capgemini-invent",
@@ -5547,7 +5562,8 @@
    "Credit Agricole",
    "Credit Agricole SA",
    "Groupe Crédit Agricole",
-   "CASA"
+   "CASA",
+   "Crédit Agricole Assurances"
   ],
   "type": "Company (in-house)",
   "hq": "Montrouge (Paris area), France",
@@ -5645,5 +5661,446 @@
    "https://www.connaissancedesenergies.org/afp/eolien-en-mer-lusine-du-havre-va-construire-des-pales-parmi-les-plus-longues-au-monde-pour-concurrencer-la-chine-250217"
   ],
   "updatedAt": "2026-12-07T09:00:00+01:00"
+ },
+ {
+  "id": "temus",
+  "name": "Temus",
+  "aliases": [
+   "Temus Pte Ltd",
+   "Temus Singapore"
+  ],
+  "type": "Large consulting firm",
+  "hq": "Singapore",
+  "paris": "No Paris or European office; the firm is anchored in Singapore with a growing Southeast Asian presence (Manila and Bangkok via Thinking Machines since July 2026).",
+  "founded": "2021 (established in April 2021 by Temasek in partnership with UST)",
+  "employees": "About 600 (October 2026, company release); '500-strong' in July 2026",
+  "revenue": "Not disclosed",
+  "ownership": "Private; set up by Temasek with US digital services firm UST (ownership split not disclosed)",
+  "description": "Temus is a Singapore digital transformation consultancy created by Temasek to support enterprises and public agencies and Singapore's Smart Nation vision. It combines consulting and design with AI and data, cloud, application engineering and low-code delivery, and works for clients in financial services, health, defence, government and infrastructure. In 2026 it launched an AI Foundry and took over the Manila-founded AI firm Thinking Machines Data Science.",
+  "sectors": "Public sector & government services, financial services, health & precision medicine, defence, telecoms, infrastructure, energy & waste management",
+  "health": "Growing fast: from about 200 staff in 2022 to about 600 in October 2026. In 2026 it launched an AI Foundry hiring 50 AI professionals in Singapore (May), invested in and took over Thinking Machines Data Science (July), and signed a five-year Joint Innovation Centre with PRECISE for Singapore's National Precision Medicine programme (October).",
+  "news": [
+   {
+    "date": "2026-10",
+    "title": "PRECISE and Temus set up a Joint Innovation Centre to advance precision health in Singapore",
+    "url": "https://www.malaymail.com/amp/news/money/mediaoutreach/2026/10/02/precise-and-temus-establish-joint-innovation-centre-to-advance-precision-health-in-singapore/491479"
+   },
+   {
+    "date": "2026-07",
+    "title": "Temus and Thinking Machines Data Science join forces to scale enterprise AI across Southeast Asia",
+    "url": "https://temus.com/press-releases/temus-thinking-machines-data-science/"
+   },
+   {
+    "date": "2026-05",
+    "title": "Temus expands AI hiring and launches an AI Foundry in Singapore",
+    "url": "https://www.edb.gov.sg/news-and-insights/temus-expands-ai-hiring-launches-foundry-in-singapore"
+   }
+  ],
+  "recruiting": "Hires interns in cohorts on its Greenhouse board (e.g. Consulting Intern, January to May 2027), working on project teams led by a Manager or Director: research, analysis, written outputs and decks. It also hires junior Consulting Associates. Fluent English is required and another regional language is preferred; the form asks for citizenship, so non-Singaporeans need a work pass. It also runs a Step IT Up career-conversion programme for Singaporeans.",
+  "tinoAngle": "Your six months in Singapore and your interest in AI strategy fit Temus's new AI Foundry and its public-sector transformation work, and its energy and waste-management clients give your AFOCO valorisation project a natural talking point.",
+  "careersUrl": "https://temus.com/careers/",
+  "website": "https://temus.com/",
+  "sources": [
+   "https://temus.com/press-releases/temus-poised-to-support-transformation-of-enterprises-and-public-sector-to-shape-singapores-digital-future/",
+   "https://www.edb.gov.sg/news-and-insights/temus-expands-ai-hiring-launches-foundry-in-singapore",
+   "https://temus.com/press-releases/temus-thinking-machines-data-science/",
+   "https://www.malaymail.com/amp/news/money/mediaoutreach/2026/10/02/precise-and-temus-establish-joint-innovation-centre-to-advance-precision-health-in-singapore/491479",
+   "https://job-boards.greenhouse.io/temus/jobs/5390013008",
+   "https://temus.com/careers/"
+  ],
+  "updatedAt": "2026-12-14T09:00:00+01:00"
+ },
+ {
+  "id": "thales",
+  "name": "Thales",
+  "aliases": [
+   "Thales Group",
+   "Thales SA",
+   "Thales S.A.",
+   "Groupe Thales",
+   "Thales DIS France SAS"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Meudon (Paris region), France",
+  "paris": "Group headquarters campus is in Meudon, just outside Paris; Île-de-France accounts for about 1,630 of the roughly 3,300 hires planned in France in 2026.",
+  "founded": "2000 (renamed from Thomson-CSF)",
+  "employees": "85,000+ in 65 countries (FY2025 results, March 2026)",
+  "revenue": "EUR 22.1bn sales (2025, +8.8% organic); 2026 guidance EUR 23.3-23.6bn",
+  "ownership": "Listed on Euronext Paris (CAC 40); Dassault Aviation holds about 27% (Dassault Aviation, 2026) and the French State is the other reference shareholder",
+  "description": "Thales is a French technology group in defence and security, aerospace and space, and cyber and digital identity, with about EUR 4.5bn a year spent on R&D. It co-owns Thales Alenia Space and in October 2025 agreed with Airbus and Leonardo to merge their space businesses into a European champion (Project Bromo), where Thales will hold 32.5%.",
+  "sectors": "Defence & security, aerospace (avionics), space, cybersecurity & digital identity",
+  "health": "Strong, driven by European rearmament. 2025 sales grew 8.8% organically to EUR 22.1bn, with a 12.4% adjusted EBIT margin and EUR 25.3bn order intake. Nine-month 2026 orders rose 15% organically, and Thales expects 2026 growth at the top of its 6-7% range or above. The space joint venture with Airbus and Leonardo (about EUR 6.5bn revenue, 25,000 staff) is expected to start in 2027, subject to approvals.",
+  "news": [
+   {
+    "date": "2026-10",
+    "title": "Thales: orders up 15% over nine months, growth expected at the top of the guidance range",
+    "url": "https://www.ideal-investisseur.fr/en/stock-news/thales-orders-up-15-over-nine-months-growth-expected-at-top-of-guidance-range/27704.html"
+   },
+   {
+    "date": "2026-08",
+    "title": "Brazil's CADE clears the Airbus, Thales and Leonardo space joint venture without conditions",
+    "url": "https://teletime.com.br/14/08/2026/cade-airbus-thales-leonardo/"
+   },
+   {
+    "date": "2026-03",
+    "title": "Thales reports its 2025 full-year results: sales of EUR 22.1bn, adjusted EBIT up 13%",
+    "url": "https://webdisclosure.com/press-release/thales-epa-ho-thales-reports-its-2025-full-year-results-press-release-3rd-march-2026-CJIC5vBd5X2"
+   },
+   {
+    "date": "2026-02",
+    "title": "Thales to recruit more than 9,000 people in 2026, about a third in France",
+    "url": "https://clubic.com//actualite-599740-thales-annonce-un-enorme-plan-de-9-000-recrutements-pour-2026-dont-le-tiers-en-france.html"
+   }
+  ],
+  "recruiting": "Very large early-careers intake: in 2026 Thales plans about 1,700 interns and 1,600 apprentices (Bac+2 to Bac+5) in France, and interns and apprentices made up 15% of French hires in 2025. Business-school roles at the Meudon HQ include Strategy & Marketing, product policy, M&A and marketing & sales transformation internships (6 months, final year or gap year, fluent French and English).",
+  "tinoAngle": "Your CSR work on industrial waste valorisation and your interest in open innovation give you a strong angle for a Strategy & Marketing internship at the Meudon headquarters, where 2026-2027 is dominated by the European space merger and rearmament-driven growth.",
+  "careersUrl": "https://careers.thalesgroup.com/global/en/france-early-careers",
+  "website": "https://www.thalesgroup.com/",
+  "sources": [
+   "https://webdisclosure.com/press-release/thales-epa-ho-thales-reports-its-2025-full-year-results-press-release-3rd-march-2026-CJIC5vBd5X2",
+   "https://www.ideal-investisseur.fr/en/stock-news/thales-orders-up-15-over-nine-months-growth-expected-at-top-of-guidance-range/27704.html",
+   "https://en.ilsole24ore.com/art/space-leonardo-thales-and-airbus-sign-shareholder-agreement-targets-new-alliance-AHFp4CHD",
+   "https://news.bloomberglaw.com/antitrust/airbus-leonardo-thales-seal-deal-to-merge-satellite-operations",
+   "https://teletime.com.br/14/08/2026/cade-airbus-thales-leonardo/",
+   "https://www.dassault-aviation.com/en/group/about-us/shareholding-structure-and-organization-chart/",
+   "https://www.jobteaser.com/en/companies/thales/newsfeed/065d0819-1440-4591-8be5-f8656baec8cd-thales-recrute-plus-de-9000-nouveaux-collaborateurs-en-2026",
+   "https://clubic.com//actualite-599740-thales-annonce-un-enorme-plan-de-9-000-recrutements-pour-2026-dont-le-tiers-en-france.html",
+   "https://www.engagement-jeunes.com/fr/detail-offre/40119876/stage-thales-strategie-marketing-politique-produit-et-digitalisation-h-f.html",
+   "https://money.cnn.com/2000/12/06/europe/thales/"
+  ],
+  "updatedAt": "2026-12-14T09:00:00+01:00"
+ },
+ {
+  "id": "ab-inbev",
+  "name": "AB InBev",
+  "aliases": [
+   "Anheuser-Busch InBev",
+   "Anheuser-Busch InBev SA/NV",
+   "AB InBev France",
+   "ABI"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Leuven, Belgium",
+  "paris": "AB InBev France has about 225 employees, with offices in central Paris (4th arrondissement) and Lille; the France GMT graduate programme is based in Paris.",
+  "founded": "Traces its roots to 1366 (company profile); the current group was built through mergers",
+  "employees": "About 137,000 in more than 40 countries (2025)",
+  "revenue": "USD 59.3bn (2025, +2.0% organic); USD 48.4bn over nine months of 2026 (+5.4% organic)",
+  "ownership": "Publicly listed (Euronext Brussels: ABI, NYSE: BUD, Mexico: ANB, Johannesburg: ANH); reference-shareholder split not checked here",
+  "description": "AB InBev is the world's largest brewer, with more than 400 beer brands, including Budweiser, Corona, Stella Artois and Michelob Ultra, and Leffe, Hoegaarden and Tripel Karmeliet in France. It is pushing into 'Beyond Beer' and no-alcohol drinks and runs BEES, a B2B digital ordering and marketplace platform for retailers.",
+  "sectors": "Beer & beverages (FMCG), Beyond Beer and no-alcohol drinks, B2B e-commerce (BEES)",
+  "health": "Highly profitable, with volumes recovering. 2025 revenue was USD 59.3bn with a 35.8% EBITDA margin and USD 11.3bn free cash flow, while volumes fell 2.3%. In 2026, nine-month revenue rose 5.4% organically and volumes 0.7%. No-alcohol beer revenue grew 35% in Q3, the interim dividend went up, and a USD 6bn buyback is running. China remains weak (Q3 2026 volumes down 16.8%).",
+  "news": [
+   {
+    "date": "2026-10",
+    "title": "AB InBev reports third quarter 2026 results: revenue up 4.9% organically, interim dividend raised",
+    "url": "https://www.cityam.com/ab-inbev-reports-third-quarter-2026-results/"
+   },
+   {
+    "date": "2026-02",
+    "title": "AB InBev reports full year 2025 results: underlying EPS up 6%, USD 11.3bn free cash flow",
+    "url": "https://www.businesswire.com/news/home/20260211688662/en"
+   },
+   {
+    "date": "2026-01",
+    "title": "AB InBev to buy back a 49.9% stake in its US metal container plants for about USD 3bn",
+    "url": "https://www.foodbev.com/news/ab-inbev-plans-to-reacquire-minority-stake-in-us-metal-container-operations-for-3bn"
+   },
+   {
+    "date": "2025-12",
+    "title": "AB InBev completes USD 490M deal for 85% of punch maker BeatBox",
+    "url": "https://www.retaildetail.eu/news/food/ab-inbev-succeeds-in-acquiring-punch-maker-beatbox/"
+   }
+  ],
+  "recruiting": "The European Graduate Management Traineeship (GMT) runs in Belgium, France, Germany, the Netherlands, Italy and the UK: 10 months from August, with three rotations across Sales, Commercial, Supply Chain and Digital Transformation. Applications open September to November. Steps: online tests, a virtual interview with a leader, an 'ABI Day' of group business cases, and a final panel with senior leaders. You must graduate before September 2027 with at most 2 years of experience, speak fluent English and the local language, and only your first application counts.",
+  "tinoAngle": "Your sales internship in Madrid and your import/export logistics internship map directly onto the GMT's commercial and supply rotations, and your interest in shared value fits AB InBev's push into no-alcohol and Beyond Beer.",
+  "careersUrl": "https://europecareers.ab-inbev.com/programmes/graduate-management-traineeship",
+  "website": "https://www.ab-inbev.com/",
+  "sources": [
+   "https://www.businesswire.com/news/home/20260211688662/en",
+   "https://www.cityam.com/ab-inbev-reports-third-quarter-2026-results/",
+   "https://www.foodbev.com/news/ab-inbev-plans-to-reacquire-minority-stake-in-us-metal-container-operations-for-3bn",
+   "https://www.retaildetail.eu/news/food/ab-inbev-succeeds-in-acquiring-punch-maker-beatbox/",
+   "https://www.welcometothejungle.com/fr/companies/ab-inbev-france-new/jobs/graduate-management-traineeship-programme-gmt-france_paris_AIF_Z90eO3q",
+   "https://europecareers.ab-inbev.com/programmes/graduate-management-traineeship",
+   "https://www.sec.gov/Archives/edgar/data/1668717/000119312526049841/d891969dex992.htm"
+  ],
+  "updatedAt": "2026-12-14T09:00:00+01:00"
+ },
+ {
+  "id": "groupe-tf1",
+  "name": "Groupe TF1",
+  "aliases": [
+   "TF1",
+   "TF1 Group",
+   "TF1 SA",
+   "Télévision Française 1"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Boulogne-Billancourt (Paris region), France",
+  "paris": "Headquarters at 1 quai du Point du Jour in Boulogne-Billancourt, on the edge of Paris; the group strategy team is based there.",
+  "founded": "1987 (privatised TF1 group, JobTeaser profile)",
+  "employees": "3,640 (end 2025)",
+  "revenue": "EUR 2,297M (2025, -2.5% reported); EUR 1,454M over nine months of 2026",
+  "ownership": "Listed on Euronext Paris; Bouygues holds 46.8%, employees 10.5%, free float 42.3%",
+  "description": "Groupe TF1 is France's leading private TV and media group: TF1, TMC, TFX, TF1 Séries Films and LCI, the free streaming platform TF1+ (38 million monthly users), and the production arm Studio TF1 (formerly Newen Studios, 50+ labels). It reaches about 60 million viewers a month and is shifting from linear advertising to streaming.",
+  "sectors": "Media & broadcasting, streaming / AVOD, advertising, content production",
+  "health": "Under pressure, but restructuring. 2025 revenue fell 2.5% and net profit fell 25% to EUR 153M as linear advertising declined. Nine-month 2026 revenue was down 6.6%, while TF1+ advertising grew about 20% thanks to the Netflix distribution deal. In December 2026 TF1, Bouygues and RTL signed exclusive talks for TF1 to take over M6 (about EUR 300M a year in synergies, completion expected by mid-2028).",
+  "news": [
+   {
+    "date": "2026-12",
+    "title": "TF1 plans to acquire M6 in a deal with Bouygues and RTL Group",
+    "url": "https://www.advanced-television.com/2026/12/10/tf1-plans-m6-acquisition/"
+   },
+   {
+    "date": "2026-10",
+    "title": "TF1: revenue down 6.6% over nine months, TF1+ advertising accelerates",
+    "url": "https://www.ideal-investisseur.fr/en/stock-news/tf1-revenue-down-6-6-over-nine-months-tf1-advertising-accelerates/28267.html"
+   },
+   {
+    "date": "2026-06",
+    "title": "TF1 and TF1 live TV channels go live on Netflix in France",
+    "url": "https://www.bouygues.com/app/uploads/2026/06/Press-release-More-to-watch-all-in-one-place-TF1-and-TF1-Live-TV-channels-now-available-on-Netflix-in-France.pdf"
+   },
+   {
+    "date": "2026-02",
+    "title": "TF1 reports lower 2025 net profit as advertising weakens",
+    "url": "https://www.cbnews.fr/medias/tf1-affiche-benefice-net-2025-recul"
+   }
+  ],
+  "recruiting": "Regular internships and work-study placements in Boulogne-Billancourt (e.g. 'Stage - Chargé(e) de mission Stratégie', January 2027, 6 months, in the group strategy team). 25% of new junior hires previously interned or did work-study at the group, and work-study recruiting peaks in March. Employees can work remotely at least 2 days a week. Fluent French is expected.",
+  "tinoAngle": "Your strategy Master and corporate-strategy goal fit TF1's group strategy team just as it prepares the M6 takeover and its shift to streaming, which gives you a live M&A and market-analysis story to discuss in interviews.",
+  "careersUrl": "https://www.groupe-tf1.fr/fr/carrieres",
+  "website": "https://www.groupe-tf1.fr/",
+  "sources": [
+   "https://www.cbnews.fr/medias/tf1-affiche-benefice-net-2025-recul",
+   "https://www.ideal-investisseur.fr/en/stock-news/tf1-revenue-down-6-6-over-nine-months-tf1-advertising-accelerates/28267.html",
+   "https://www.bouygues.com/app/uploads/2026/06/Press-release-More-to-watch-all-in-one-place-TF1-and-TF1-Live-TV-channels-now-available-on-Netflix-in-France.pdf",
+   "https://www.advanced-television.com/2026/12/10/tf1-plans-m6-acquisition/",
+   "https://www.abcbourse.com/analyses/chiffres/TFIp",
+   "https://www.jobteaser.com/fr/companies/tf1"
+  ],
+  "updatedAt": "2026-12-14T09:00:00+01:00"
+ },
+ {
+  "id": "alpha-fmc",
+  "name": "Alpha FMC",
+  "aliases": [
+   "Alpha FMC",
+   "Alpha Financial Markets Consulting",
+   "Alpha",
+   "Alpha FMC Group",
+   "Alpha Financial Markets Consulting plc"
+  ],
+  "type": "Large consulting firm",
+  "hq": "London, UK",
+  "paris": "It has a Paris asset & wealth management team that hires 6-month end-of-studies interns, with a possible CDI afterwards. The final interview is in person with senior staff from Alpha France.",
+  "founded": "2003",
+  "employees": "1,500+ consultants (September 2026, Consultancy.uk)",
+  "revenue": "Not disclosed (private since the 2024 Bridgepoint takeover)",
+  "ownership": "Private equity-backed: Bridgepoint took the firm private in 2024 through a takeover of about GBP 626M (agreed June 2024), ending its AIM listing, which began in 2017",
+  "description": "Alpha FMC (Alpha Financial Markets Consulting) is a London-headquartered consultancy that works for asset managers, wealth managers and insurers. Its work covers strategy, operating model, distribution, and investment technology and platform delivery (SimCorp, Charles River). It serves clients across North America, the UK, Europe, MENA and APAC.",
+  "sectors": "Asset management, wealth management, insurance, investment operations & technology",
+  "health": "Growing through acquisitions with Bridgepoint's backing. It agreed to buy SimCorp specialist JPSB (April 2026) and Charles River specialist Elgin White, adding 100+ consultants (May 2026). Elgin White describes itself as Alpha's fourth acquisition in two years. Alpha also hired senior partners in New York (May 2026) and London (September 2026).",
+  "news": [
+   {
+    "date": "2026-09",
+    "title": "Alpha FMC names Mark Wightman senior partner to grow its international asset & wealth management business",
+    "url": "https://www.consultancy.uk/news/45740/alpha-fmc-names-mark-wightman-partner-in-asset-management-team"
+   },
+   {
+    "date": "2026-05",
+    "title": "Alpha FMC adds Charles Cummins as senior partner in New York wealth management",
+    "url": "https://www.consulting.us/news/13429/alpha-fmc-adds-charles-cummin-as-senior-partner-in-new-york"
+   },
+   {
+    "date": "2026-05",
+    "title": "Alpha FMC adds 100 staff with the Elgin White deal",
+    "url": "https://www.consultancy.uk/news/44102/alpha-fmc-adds-100-staff-with-elgin-white-deal"
+   },
+   {
+    "date": "2026-04",
+    "title": "Alpha FMC to acquire SimCorp consulting specialist JPSB",
+    "url": "https://www.consultancy.uk/news/43757/alpha-fmc-to-acquire-simcorp-consulting-specialist-jpsb"
+   }
+  ],
+  "recruiting": "London 'Asset and Wealth Management Consulting Graduate Analyst 2027' (September 2027 start, rolling, listed deadline 31 Dec 2026) and Paris 'Intern Consultant AWM' (6 months, possible CDI). The Paris process has 5 stages: application, 30-min motivation interview, 50-min online cognitive test, 60-min case study, and a 60-min in-person final with the Alpha France senior team. Paris requires C1+ English and native French. Neither posting mentions UK visa sponsorship.",
+  "tinoAngle": "Alpha FMC's Paris end-of-studies internship turns your strategy Master and bilingual French-English profile into a specialist route into financial-services strategy, a sector that is less crowded than generalist consulting.",
+  "careersUrl": "https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8333827002",
+  "website": "https://alphafmc.com/",
+  "sources": [
+   "https://markets.financialcontent.com/stocks/article/gnwcq-2026-4-13-alpha-fmc-to-acquire-jpsb",
+   "https://www.consultancy.uk/firms/alpha/news",
+   "https://www.consultancy.uk/news/44102/alpha-fmc-adds-100-staff-with-elgin-white-deal",
+   "https://www.consultancy.uk/news/45740/alpha-fmc-names-mark-wightman-partner-in-asset-management-team",
+   "https://www.consulting.us/news/13429/alpha-fmc-adds-charles-cummin-as-senior-partner-in-new-york",
+   "https://www.consultancy.uk/news/37582/alpha-fmc-agrees-to-626-million-takeover-bid-from-bridgepoint",
+   "https://www.bridgepointgroup.com/investment-strategies/private-equity/portfolio/middle-market/business-and-financial-services/alphafmc",
+   "https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8333827002"
+  ],
+  "updatedAt": "2026-12-14T09:00:00+01:00"
+ },
+ {
+  "id": "fti-consulting",
+  "name": "FTI Consulting",
+  "aliases": [
+   "FTI Consulting",
+   "FTI",
+   "FTI Consulting, Inc.",
+   "FTI Consulting LLP",
+   "FTI Consulting France"
+  ],
+  "type": "Large consulting firm",
+  "hq": "Washington, D.C., USA",
+  "paris": "Paris office at 10 rue de Bassano (75116). It offers transactions, restructuring & turnaround, risk & compliance, investigations, and data & analytics. FTI strengthened Paris Transaction Services with senior hires in February and November 2026.",
+  "founded": "1982",
+  "employees": "8,200+ in 32 countries and territories (30 September 2026)",
+  "revenue": "USD 3.8bn (FY2025). FY2026 guidance is USD 3.94-4.10bn, and Q3 2026 revenue was a record USD 1.013bn (+6%).",
+  "ownership": "Listed on the NYSE (ticker FCN); Chairman and CEO Steven H. Gunby",
+  "description": "FTI Consulting is a global expert advisory firm for organisations facing crisis and transformation. It has five segments: Corporate Finance (restructuring, transactions, business transformation), Forensic & Litigation Consulting, Economic Consulting, Technology, and Strategic Communications. Business Transformation teams do market sizing, strategic planning and performance improvement, for example for TMT clients.",
+  "sectors": "Corporate finance & restructuring, transactions/M&A, business transformation, TMT, energy, economic & regulatory consulting, investigations, strategic communications",
+  "health": "Solid. Q3 2026 revenue was a record USD 1.013bn (+5.9% y/y), FY2026 revenue guidance was reaffirmed, and the adjusted EPS outlook was raised (October 2026). Billable headcount was 6,575 at 30 September 2026. Corporate Finance is the largest segment (USD 424M in Q3 2026).",
+  "news": [
+   {
+    "date": "2026-11",
+    "title": "FTI Consulting appoints Aurélien Louis (ex-Deloitte) to build transactions capabilities in France",
+    "url": "https://www.fticonsulting.com/en/france/newsroom/fti-consulting-appoints-aurlien-louis-to-build-on-transactions-capabilities-in-france"
+   },
+   {
+    "date": "2026-10",
+    "title": "FTI Consulting reports record Q3 2026 revenue of USD 1.013bn and raises full-year adjusted EPS outlook",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000887936/000119312526441751/fcn-ex99_1.htm"
+   },
+   {
+    "date": "2026-02",
+    "title": "FTI Consulting strengthens transaction capabilities in France with the arrival of Mustapha Labassi",
+    "url": "https://www.fticonsulting.com/fr-fr/france/newsroom/fti-consulting-strengthens-transactional-capabilities-france-arrival-mustapha-labassi"
+   }
+  ],
+  "recruiting": "Off-cycle 6-month analyst internships in Europe, for example 'January 2027 Analyst Intern, Business Transformation (TMT), Corporate Finance' in Barcelona (rolling, fluent English). It also runs London summer internships and graduate consultant roles (Business Transformation, Capital Markets), and Paris internships in energy economic consulting, transactions advisory and marketing. Paris postings ask for fluent English and a strong quantitative profile.",
+  "tinoAngle": "FTI's Business Transformation team (strategic planning, market sizing) is a strategy role inside a corporate-finance house, and your Madrid internship and Spanish make its Barcelona January 2027 internship a natural fit.",
+  "careersUrl": "https://www.welcometothejungle.com/fr/companies/fti-consulting-fr",
+  "website": "https://www.fticonsulting.com/",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000887936/000119312526441751/fcn-ex99_1.htm",
+   "https://www.fticonsulting.com/en/france/newsroom/fti-consulting-appoints-aurlien-louis-to-build-on-transactions-capabilities-in-france",
+   "https://www.fticonsulting.com/fr-fr/france/newsroom/fti-consulting-strengthens-transactional-capabilities-france-arrival-mustapha-labassi",
+   "https://welcometothejungle.com/en/companies/fti-consulting-fr/jobs/intern-energy-economic-financial-consulting_paris",
+   "https://ir.fticonsulting.com/corporate-profile"
+  ],
+  "updatedAt": "2026-12-14T09:00:00+01:00"
+ },
+ {
+  "id": "pa-consulting",
+  "name": "PA Consulting",
+  "aliases": [
+   "PA Consulting",
+   "PA Consulting Group",
+   "PA",
+   "PA Consulting, part of Jacobs"
+  ],
+  "type": "Large consulting firm",
+  "hq": "London, UK",
+  "paris": "No Paris office. PA operates from the UK, the US and Europe, including the Nordics and the Netherlands (Jacobs, March 2026).",
+  "founded": "1943",
+  "employees": "About 4,000 (March 2026)",
+  "revenue": "GBP 790M (2023, latest published figure; +0.5% y/y). Not reported separately since the Jacobs buyout.",
+  "ownership": "Wholly owned by Jacobs Solutions (NYSE: J) since 20 March 2026. Jacobs bought 65% in 2021 and the remaining stake for about GBP 1.2bn upfront, valuing PA at about GBP 3.05bn enterprise value. CEO: Christian Norris.",
+  "description": "PA Consulting is a UK innovation and transformation consultancy that combines strategy, technology, and design & engineering, including its Global Innovation and Technology Centre in Cambridgeshire. It is strong in UK government, defence & security, health and energy. Its rotational graduate programme includes strategy rotations (growth strategy, sourcing, economics & investment strategy).",
+  "sectors": "Public sector & government, defence & security, health & life sciences, energy & utilities, transport, consumer & manufacturing, financial services",
+  "health": "Stable, with new parent backing. Jacobs closed the full buyout in March 2026 and plans to run PA and Jacobs 'as a single global team'. Revenue grew at a 12% CAGR from 2016 to the deal. Partner hires continued in 2026 (defence, public sector), along with joint wins such as the UK transport security consortium.",
+  "news": [
+   {
+    "date": "2026-10",
+    "title": "PA Consulting strengthens public sector practice with Simon King appointment",
+    "url": "https://www.consultancy.uk/news/45758/pa-consulting-strengthens-public-sector-practice-with-simon-king-appointment"
+   },
+   {
+    "date": "2026-09",
+    "title": "PA Consulting joins sovereign AI coalition Cosine to power AI in the nuclear sector",
+    "url": "https://www.consultancy.uk/news/45626/pa-consulting-joins-sovereign-ai-coalition-cosine-to-power-ai-in-nuclear-sector"
+   },
+   {
+    "date": "2026-03",
+    "title": "Jacobs completes acquisition of the remaining stake in PA Consulting",
+    "url": "https://s205.q4cdn.com/384284279/files/doc_news/Jacobs-completes-acquisition-of-the-remaining-stake-in-PA-Consulting-2026.pdf"
+   },
+   {
+    "date": "2026-02",
+    "title": "Jacobs and PA Consulting selected to head UK transport security consortium",
+    "url": "https://www.consultancy.uk/news/43195/jacobs-and-pa-consulting-selected-to-head-uk-transport-security-consortium"
+   }
+  ],
+  "recruiting": "London early-careers intake for autumn 2027: the 18-month Graduate Consulting Rotational Programme (open to any degree, GBP 32,500 plus benefits, rotations include growth strategy and economics & investment strategy), plus Digital & Data, Cyber, and Market & Consumer Insights graduate roles, and summer internships. Recruitment is rolling, so apply early. UK right to work is required, with no visa sponsorship.",
+  "tinoAngle": "The growth-strategy and economics rotations in PA's graduate programme fit your strategy Master, and its sustainability-heavy energy and utilities work fits your interest in waste valorisation. Check UK right to work first.",
+  "careersUrl": "https://www.paconsulting.com/careers/early-careers/uk-graduate-programmes",
+  "website": "https://www.paconsulting.com/",
+  "sources": [
+   "https://www.consultancy.uk/firms/pa-consulting/news",
+   "https://www.consultancy.uk/news/42685/jacobs-moves-to-deepen-pa-consulting-investment-with-16-billion-deal",
+   "https://s205.q4cdn.com/384284279/files/doc_news/Jacobs-completes-acquisition-of-the-remaining-stake-in-PA-Consulting-2026.pdf",
+   "https://fintool.com/news/jacobs-pa-consulting-3-billion-acquisition",
+   "https://www.consultancy.uk/firms/pa-consulting/global-news/consulting/financial-data",
+   "https://www.paconsulting.com/careers/early-careers/uk-graduate-programmes",
+   "https://www.paconsulting.com/about"
+  ],
+  "updatedAt": "2026-12-14T09:00:00+01:00"
+ },
+ {
+  "id": "suez",
+  "name": "SUEZ",
+  "aliases": [
+   "SUEZ",
+   "Suez",
+   "SUEZ SA",
+   "SUEZ Group",
+   "Groupe SUEZ",
+   "Suez Taleo"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Puteaux (Paris La Défense), France",
+  "paris": "The group headquarters and corporate functions, including the Group M&A team that recruits interns, are in Puteaux (La Défense). France is SUEZ's largest market.",
+  "founded": "About 160 years of history (company, 2025). The current SUEZ was formed in January 2022 when a consortium bought it after the Veolia takeover of the former group.",
+  "employees": "About 40,000 in 40 countries (2026)",
+  "revenue": "EUR 9.5bn (2025). H1 2026 revenue was EUR 4.743bn (+3.2%) and EBITDA EUR 781M (+7.6%).",
+  "ownership": "Unlisted. The main shareholders are Meridiam, GIP and the Caisse des Dépôts group, and employee shareholders hold 4.5% (September 2025). Chairman: Thierry Déau. CEO: Xavier Girre since 1 July 2025.",
+  "description": "SUEZ is a French group for water services (drinking water, wastewater, desalination) and waste recycling and recovery for cities and industry. It operates in about 40 countries, including France, the UK, Central Europe, Africa, the Middle East and Asia. Its strategic roadmap is 'Safety, Solutions, Success', with a 2030 Sustainability Roadmap.",
+  "sectors": "Water & wastewater, desalination, waste collection, recycling & recovery, hazardous waste, circular economy",
+  "health": "Operationally improving: H1 2026 EBITDA rose 7.6%, G&A costs fell 5.8% and the order backlog reached a record EUR 3bn (including a EUR 2bn, 15-year Oman contract). Leverage is high, with net debt of EUR 5.9bn (June 2026) and a Moody's Baa2 rating with negative outlook. A EUR 600M green bond issued in 2026 was 3.7x oversubscribed.",
+  "news": [
+   {
+    "date": "2026-11",
+    "title": "Groundbreaking of the Aqaba-Amman desalination plant for Jordan's water security",
+    "url": "https://www.suez.com/en/news/press-releases/aqaba-amman-desalination-plant-critical-infrastructure-project-jordan-s-water-security"
+   },
+   {
+    "date": "2026-10",
+    "title": "SUEZ strengthens hazardous and non-hazardous waste treatment in western France (SEDA site extension)",
+    "url": "https://www.suez.com/en/news/press-releases/suez-strengthens-hazardous-non-hazardous-waste-treatment-activities-west-france"
+   },
+   {
+    "date": "2026-10",
+    "title": "SUEZ wins Kalundborg (Denmark) contract to upgrade wastewater micropollutant treatment",
+    "url": "https://www.suez.com/en/news/press-releases/micropollutant-treatment-wastewater-suez-public-water-denmark"
+   },
+   {
+    "date": "2026-07",
+    "title": "H1 2026 results: revenue EUR 4.743bn, EBITDA +7.6%, record EUR 3bn backlog",
+    "url": "https://www.suez.com/-/media/suez-global/files/publication-docs/pdf-english/finance/20260729---press-release---h1-results.pdf"
+   }
+  ],
+  "recruiting": "Puteaux group functions offer 6-month internships such as 'Stage - Chargé(e) d'opération M&A' (January 2027, valuation and modelling, fluent French and English; prior IB or fund experience preferred). Programmes: a 24-month Graduate Programme Manager track with rotations in France or abroad, a Graduate Experts cohort (16 in 2026), and about 40 VIE posts per year for EU citizens (6-24 months, including business development and sustainability roles).",
+  "tinoAngle": "Your AFOCO project on industrial ash recovery is exactly SUEZ's recycling and recovery business, so you can talk about waste valorisation from real experience in its M&A or strategy interviews. A VIE could later take you abroad, for example to Asia.",
+  "careersUrl": "https://www.suez.com/en/careers/students-and-young-graduates",
+  "website": "https://www.suez.com/",
+  "sources": [
+   "https://www.suez.com/-/media/suez-global/files/publication-docs/pdf-english/finance/20260729---press-release---h1-results.pdf",
+   "https://suez.com/en/news",
+   "https://www.suez.com/en/news/press-releases/appointment-xavier-girre-ceo-suez",
+   "https://www.suez.com/en/news/press-releases/go-suez-2025-success-suez-second-employee-shareholding-plan",
+   "https://www.suez.com/en/news/press-releases/suez-new-chapter-history-acquisition-consortium-shareholders-appointment-new-ceo-sabrina-soussan",
+   "https://www.suez.com/en/group/finance",
+   "https://www.suez.com/en/careers/students-and-young-graduates/graduate-programme-manager"
+  ],
+  "updatedAt": "2026-12-14T09:00:00+01:00"
  }
 ]
