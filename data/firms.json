@@ -516,7 +516,9 @@
    "Parthenon-EY",
    "EY-Parthenon Strategy & Transactions",
    "EY Strategy and Transactions",
-   "Ernst & Young"
+   "Ernst & Young",
+   "EY (Consulting)",
+   "EY"
   ],
   "type": "Big4 consulting",
   "hq": "London, United Kingdom (EY global); Parthenon originally Boston, USA",
@@ -1979,13 +1981,23 @@
   "hq": "Paris, France (Capgemini group); French base in Issy-les-Moulineaux",
   "paris": "The French teams are based at 145-151 quai du Président Roosevelt, Issy-les-Moulineaux, on the edge of Paris, where most strategy and transformation offers are posted.",
   "founded": "2018 (successor to Capgemini Consulting)",
-  "employees": "12,500+ worldwide (January 2026)",
-  "revenue": "More than EUR 1.2bn including subsidiaries (January 2026); Capgemini group H1 2026 revenue EUR 12.08bn",
+  "employees": "12,500+ worldwide (January 2026); Capgemini group 417,500 (30 September 2026)",
+  "revenue": "More than EUR 1.2bn including subsidiaries (January 2026); Capgemini group EUR 18.2bn for the first nine months of 2026",
   "ownership": "Wholly owned by Capgemini SE (listed on Euronext Paris)",
   "description": "Capgemini Invent is the strategy, innovation and transformation consulting brand of Capgemini. It includes the design agency frog and Cambridge Consultants. It works from strategy through to implementation, with strong practices in automotive, intelligent industry, energy transition and the public sector.",
   "sectors": "Automotive & manufacturing, intelligent industry, energy transition & utilities, life sciences, financial services, consumer & retail, public sector",
-  "health": "Capgemini group revenue rose 8.8% in H1 2026 (EUR 12.08bn), and 2026 guidance was raised, mainly thanks to acquisitions (WNS, Cloud4C). Invent appointed a new CEO, Volker Darius, in January 2026.",
+  "health": "Strong at group level: revenue rose 11.4% at constant currency over the first nine months of 2026, helped by the WNS acquisition, and the 2026 growth target was raised to 9.0-9.5%. The group's Strategy & Transformation services grew 18.6% in Q3 2026 on demand linked to agentic AI, although the group expects slower growth of 3-4% in Q4. Volker Darius has led Invent since January 2026.",
   "news": [
+   {
+    "date": "2026-10",
+    "title": "Capgemini Q3 2026 revenue up 11.7% at constant currency; full-year growth target raised to 9.0-9.5%",
+    "url": "https://investors.capgemini.com/en/publication/q3-2026-revenues/"
+   },
+   {
+    "date": "2026-09",
+    "title": "Capgemini signs an agreement to sell Capgemini Government Solutions",
+    "url": "https://investors.capgemini.com/en/publication/capgemini-signs-a-definitive-agreement-to-sell-capgemini-government-solutions/"
+   },
    {
     "date": "2026-07",
     "title": "Capgemini lifts 2026 revenue growth view after acquisition-led H1 beat",
@@ -2006,9 +2018,11 @@
    "https://www.capgemini.com/fr-fr/carrieres/parcours-professionnels/carrieres-chez-capgemini-invent/",
    "https://www.investing.com/news/earnings/capgemini-lifts-2026-revenue-growth-view-after-acquisitionled-h1-beat-4822370",
    "https://www.jobteaser.com/fr/companies/capgemini-invent/job-offers",
-   "https://www.consulting.us/news/938/capgemini-invent-launches-consumes-capgemini-consulting-brand"
+   "https://www.consulting.us/news/938/capgemini-invent-launches-consumes-capgemini-consulting-brand",
+   "https://investors.capgemini.com/en/publication/q3-2026-revenues/",
+   "https://investors.capgemini.com/en/publication/capgemini-signs-a-definitive-agreement-to-sell-capgemini-government-solutions/"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "id": "wavestone",
@@ -2021,13 +2035,23 @@
   "hq": "Paris La Défense, France",
   "paris": "The Paris region is Wavestone's main hub. Most of its French consultants work on transformation projects for CAC 40 and SBF 120 companies; there are also French offices in Nantes, Lyon and Marseille.",
   "founded": "1990 (as Solucom; renamed Wavestone in 2016)",
-  "employees": "6,111 (31 March 2026)",
-  "revenue": "EUR 954.3M (FY2025/26, year to March 2026)",
+  "employees": "6,365 (30 September 2026)",
+  "revenue": "EUR 954.3M (FY2025/26); EUR 457.2M in H1 2026/27",
   "ownership": "Listed on Euronext Paris; founders remain reference shareholders",
   "description": "Wavestone is a French consulting firm focused on business and technology transformation for large corporates and public bodies. It is known for cybersecurity, IT and AI transformation, and sector strategy work, and operates in 17 countries including Singapore and Hong Kong. Its 'Lead the shift' plan targets EUR 1.4bn revenue by 2030 and leadership in AI transformation.",
   "sectors": "Banking & insurance, luxury & retail, energy & utilities, transport & manufacturing, public sector, telecoms; cyber, data & AI, CTO advisory",
-  "health": "Flat growth: FY2025/26 revenue rose 1% to EUR 954.3M while net income rose 8% to EUR 82.1M. For 2026/27 the firm expects low single-digit organic growth, and its new plan to 2030 relies on AI and up to EUR 800M of acquisitions.",
+  "health": "Under pressure: H1 2026/27 revenue was flat (-1% like-for-like), the operating margin slipped from 10.3% to 9.1% and net income fell to EUR 18.1M after a EUR 13.1M impairment. The firm now targets a margin of about 12% and slightly positive organic growth for the year. AI work reached 24% of revenue, and it says it has been more cautious on recruitment.",
   "news": [
+   {
+    "date": "2026-12",
+    "title": "H1 2026/27: recurring operating margin 9.1%, net income down to EUR 18.1M after an impairment",
+    "url": "https://www.boursorama.com/bourse/actualites/wavestone-1er-semestre-2026-27-marge-operationnelle-recurrente-de-9-1-resultat-net-impacte-par-une-depreciation-des-relations-clientele-objectifs-annuels-2026-27-affines-7090395ad231d5e4ce82cecbfb465d74"
+   },
+   {
+    "date": "2026-10",
+    "title": "H1 2026/27 revenue stable at EUR 457.2M; AI Builders and Sand Cherry acquisitions consolidated",
+    "url": "https://www.wavestone.com/fr/regul-information/chiffre-daffaires-stable-au-1er-semestre-2026-27-4572-m-eur-confirmation-des-objectifs-2026-27-revises/"
+   },
    {
     "date": "2026-06",
     "title": "FY2025/26 results: net income +8%, 'Lead the shift' plan to 2030 unveiled",
@@ -2047,9 +2071,11 @@
    "https://www.abcbourse.com/marches/resultats-202526-resultat-net-en-progression-de-8--lead-the-shift-le-pla_697787",
    "https://www.wavestone.com/fr/",
    "https://www.wavestone.com/fr/carrieres/nos-offres/?city=paris-fr%2Cnantes-fr%2Clyon-fr%2Cmarseille-fr&sort=desc",
-   "https://www.jobteaser.com/fr/companies/wavestone/job-offers"
+   "https://www.jobteaser.com/fr/companies/wavestone/job-offers",
+   "https://www.boursorama.com/bourse/actualites/wavestone-1er-semestre-2026-27-marge-operationnelle-recurrente-de-9-1-resultat-net-impacte-par-une-depreciation-des-relations-clientele-objectifs-annuels-2026-27-affines-7090395ad231d5e4ce82cecbfb465d74",
+   "https://www.wavestone.com/fr/regul-information/chiffre-daffaires-stable-au-1er-semestre-2026-27-4572-m-eur-confirmation-des-objectifs-2026-27-revises/"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "id": "carbone-4",
@@ -2069,22 +2095,27 @@
   "ownership": "Independent, founder-led (Jean-Marc Jancovici, Alain Grandjean, Laurent Morel)",
   "description": "Carbone 4 is an independent French consultancy specialised in climate strategy: decarbonisation, adaptation to physical climate risk and biodiversity. It has five activities (Consulting, Carbon4 Finance, Academy, MyCO2, IF Initiative), more than 800 client references and 3,000+ projects. Recent clients include L'Oréal, Renault Trucks, ArianeGroup and Lactalis.",
   "sectors": "Industry & manufacturing, agrifood, energy, transport & logistics, finance (climate data), real estate, public sector",
-  "health": "Stable to growing: it opened its first office outside France in Luxembourg and is still posting case studies and publications through 2026 (Sept 2026 study on AI and planetary limits). It is recruiting interns for September 2026 and January 2027.",
+  "health": "Active: it published a steady run of client cases in autumn 2026 (Somfy, SNCF Gares & Connexions, Malakoff Humanis, Ecotone) and a September study on AI and planetary limits. It has an office in Luxembourg. Financial figures are not disclosed.",
   "news": [
+   {
+    "date": "2026-11",
+    "title": "Case study: Somfy's climate strategy and team training",
+    "url": "https://carbone4.com/en/case-studies/carbone-4-is-helping-somfy-develop-its-climate-strategy-and-empower-its-teams"
+   },
+   {
+    "date": "2026-11",
+    "title": "Case study: avoided-emissions method for SNCF Gares & Connexions green bonds",
+    "url": "https://carbone4.com/en/case-studies/sncf-stations-connections-a-methodology-for-calculating-emissions-avoidances-to-finance-station-renovations-through-green-bonds"
+   },
+   {
+    "date": "2026-10",
+    "title": "Case study: biodiversity roadmap for Malakoff Humanis' investments",
+    "url": "https://carbone4.com/en/case-studies/malakoff-humanis-in-partnership-with-carbone-4-is-laying-the-groundwork-for-a-biodiversity-roadmap-for-all-of-its-investments"
+   },
    {
     "date": "2026-09",
     "title": "Carbone 4 publication: the explosion of AI and the environmental crisis",
     "url": "https://carbone4.com/en/publications/the-explosion-of-artificial-intelligence-and-the-environmental-crisis-is-it-going-too-far"
-   },
-   {
-    "date": "2026-06",
-    "title": "Case study: Renault Trucks integrates physical climate risks into industrial site management",
-    "url": "https://carbone4.com/en/case-studies/renault-trucks-integrates-physical-climate-risks-into-industrial-site-management-using-the-ocara-methodology"
-   },
-   {
-    "date": "2026-06",
-    "title": "Case study: L'Oréal decarbonisation through green electricity purchasing",
-    "url": "https://carbone4.com/en/case-studies/loreal-decarbonization-purchasing-green-electricity"
    }
   ],
   "recruiting": "Posts 'Internship Consultant (M/F)' at Carbone 4 Advisory (intakes in September 2026 and January 2027), with a possible job offer at the end. The profile is analytical (Excel, PowerPoint), often with a scientific background and a strong climate and energy interest. French is required; some roles also need native English, Spanish or Dutch.",
@@ -2096,9 +2127,13 @@
    "https://www.carbone4.com/en/cp-expands-presence-into-luxembourg-to-strengthen-its-support-for-economic-players-in-the-decarbonization-and-transformation-of-activities",
    "https://carbone4.com/en/internship-consultant",
    "https://paperjam.lu/article/carbone-4-s-implante-au-luxemb",
-   "https://carbone4.com/en/about/press"
+   "https://carbone4.com/en/about/press",
+   "https://carbone4.com/en/resources",
+   "https://carbone4.com/en/case-studies/carbone-4-is-helping-somfy-develop-its-climate-strategy-and-empower-its-teams",
+   "https://carbone4.com/en/case-studies/sncf-stations-connections-a-methodology-for-calculating-emissions-avoidances-to-finance-station-renovations-through-green-bonds",
+   "https://carbone4.com/en/case-studies/malakoff-humanis-in-partnership-with-carbone-4-is-laying-the-groundwork-for-a-biodiversity-roadmap-for-all-of-its-investments"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "id": "eurogroup-consulting",
@@ -2117,22 +2152,27 @@
   "ownership": "Independent, partner-owned French firm; member of the Nextcontinent alliance of independent consultancies",
   "description": "Eurogroup Consulting is an independent French strategy, organisation and management consulting firm. It is especially strong with the public sector, energy & utilities, defence & aerospace, and banking & insurance clients. Its service lines are strategy, organisational and HR transformation, technology transformation and performance.",
   "sectors": "Public sector, energy & utilities, defence & aerospace, insurance & social protection, banking, health, transport & mobility, industry",
-  "health": "Steady public-sector pipeline: in February 2026 it led the consortium that won the three-year UGAP framework contract for organisational and HR transformation consulting. It published French industrial competitiveness studies in 2026.",
+  "health": "Steady: it appointed three new partners in autumn 2026 and in February 2026 led the consortium that won the three-year UGAP framework contract for organisational and HR transformation. It also joined the 'Agentic AI and Work' coalition in 2026. Revenue is not disclosed.",
   "news": [
+   {
+    "date": "2026-11",
+    "title": "Eurogroup Consulting partners the 2026 Salon des Maires (mayors' conference)",
+    "url": "https://www.eurogroupconsulting.com/en/publications/our-news/eurogroup-consulting-is-a-partner-of-the-2026-mayors-conference"
+   },
+   {
+    "date": "2026-10",
+    "title": "Three new partners (associés) appointed",
+    "url": "https://www.eurogroupconsulting.com/en/our-news/felicitations-a-nos-trois-nouveaux-associes"
+   },
+   {
+    "date": "2026-09",
+    "title": "Contribution to the Institut Montaigne report on healthy longevity",
+    "url": "https://www.eurogroupconsulting.com/en/our-news/bien-vieillir-eurogroup-consulting-contribue-au-nouveau-rapport-de-l-institut-montaigne-sur-la-longevite-en-sante"
+   },
    {
     "date": "2026-05",
     "title": "Study: transforming France's industrial competitiveness is a EUR 150bn opportunity",
     "url": "https://www.consultancy.eu/news/13634/study-transforming-frances-industrial-competitiveness-is-a-150-billion-opportunity"
-   },
-   {
-    "date": "2026-02",
-    "title": "Eurogroup Consulting, BearingPoint and Seban Avocats win the UGAP organisational and HR transformation contract",
-    "url": "https://www.seban-associes.avocat.fr/wp-content/uploads/2026/02/CP-Eurogroup-BearingPoint-SebanAvocats-UGAP2026-VF.pdf"
-   },
-   {
-    "date": "2025-12",
-    "title": "Nextcontinent president François Pouzeratte (Eurogroup senior partner) sets course for global growth in second term",
-    "url": "https://www.consultancy.eu/news/12832/nextcontinent-president-francois-pouzeratte-sets-course-for-global-growth-in-second-term"
    }
   ],
   "recruiting": "Recruits 'Consultant stagiaire' (6-month end-of-studies internships), apprentices and 'Consultant débutant'. Peaks are in September and January, and interns are often hired afterwards. Process: a 45-min interview with a partner, then a 1h30 interview with a director or manager that includes a written exercise. Mainly in French.",
@@ -2144,9 +2184,13 @@
    "https://www.eurogroupconsulting.com/nous-rejoindre",
    "https://www.seban-associes.avocat.fr/wp-content/uploads/2026/02/CP-Eurogroup-BearingPoint-SebanAvocats-UGAP2026-VF.pdf",
    "https://www.jobteaser.com/es/companies/eurogroup-consulting-france",
-   "https://www.consultancy.eu/news/12832/nextcontinent-president-francois-pouzeratte-sets-course-for-global-growth-in-second-term"
+   "https://www.consultancy.eu/news/12832/nextcontinent-president-francois-pouzeratte-sets-course-for-global-growth-in-second-term",
+   "https://www.eurogroupconsulting.com/en/category/our-news",
+   "https://www.eurogroupconsulting.com/en/publications/our-news/eurogroup-consulting-is-a-partner-of-the-2026-mayors-conference",
+   "https://www.eurogroupconsulting.com/en/our-news/felicitations-a-nos-trois-nouveaux-associes",
+   "https://www.eurogroupconsulting.com/en/our-news/bien-vieillir-eurogroup-consulting-contribue-au-nouveau-rapport-de-l-institut-montaigne-sur-la-longevite-en-sante"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "id": "veolia",
@@ -2159,12 +2203,17 @@
   "paris": "Group headquarters and corporate functions (strategy, finance, business development) sit in Aubervilliers, just north of Paris, alongside large Île-de-France operating businesses.",
   "founded": "1853 (as Compagnie Générale des Eaux)",
   "employees": "About 215,000 (2025)",
-  "revenue": "€44.4bn (2025)",
+  "revenue": "€44.4bn (2025); €33.3bn for the first nine months of 2026",
   "ownership": "Listed on Euronext Paris (CAC 40), widely held",
   "description": "World leader in environmental services across water, waste and energy management. Its 'ecological transformation' positioning spans water treatment technologies, hazardous waste, recycling and local energy loops for cities and industry.",
   "sectors": "Water, waste and hazardous waste, energy services, environmental technologies",
-  "health": "Record 2025 results above guidance: EBITDA €7.05bn (+6.3% organic, margin 15.9%) and net income €1.2bn (+10.9%), with the GreenUp 2024-2027 plan's ROCE target reached two years early. Guidance for 2026 targets 5-6% organic EBITDA growth; the group is reshaping its portfolio with ~€3bn of planned disposals.",
+  "health": "Solid: nine-month 2026 EBITDA reached €5.4bn (+5.1% organic, 16.2% margin) and Q3 revenue rose 5.0%. Guidance for 2026 is confirmed at 5-6% organic EBITDA growth. Net debt rose to €25.4bn after the $3bn Clean Earth deal, and disposals of more than €2bn are planned by mid-2028.",
   "news": [
+   {
+    "date": "2026-11",
+    "title": "Nine-month 2026 results: growth speeds up in Q3, 2026 guidance confirmed",
+    "url": "https://www.businesswire.com/news/home/20261104786070/en/Strengthening-of-Growth-in-the-Third-Quarter-and-Strong-Results-Driven-by-International-Operations-Confirm-the-Value-of-Veolias-Strategic-Positioning"
+   },
    {
     "date": "2026-07",
     "title": "Veolia posts very solid H1 2026 results, confirming the strength of its model",
@@ -2189,9 +2238,10 @@
    "https://businesswire.com/news/home/20260225241172/en/Veolia-Environnement-2025-a-Pivotal-Year-Record-Results-Above-Guidance",
    "https://pulse2.com/veolia-completes-3-billion-clean-earth-acquisition-doubling-u-s-hazardous-waste-business/",
    "https://veolia.com/en/newsroom/press-releases",
-   "https://jobs.veolia.com/en/location/france-jobs/2702/3017382/2"
+   "https://jobs.veolia.com/en/location/france-jobs/2702/3017382/2",
+   "https://www.businesswire.com/news/home/20261104786070/en/Strengthening-of-Growth-in-the-Third-Quarter-and-Strong-Results-Driven-by-International-Operations-Confirm-the-Value-of-Veolias-Strategic-Positioning"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "id": "engie",
@@ -2205,12 +2255,17 @@
   "paris": "Group headquarters and corporate teams (strategy, M&A, finance) are on the Engie campus in La Garenne-Colombes, west of Paris near La Défense.",
   "founded": "2008 (GDF Suez merger; renamed Engie in 2015)",
   "employees": "More than 90,000 in 30 countries (2025)",
-  "revenue": "€71.9bn (2025)",
+  "revenue": "€71.9bn (2025); €54.3bn for the first nine months of 2026",
   "ownership": "Listed on Euronext Paris (CAC 40); the French State is the largest shareholder (about a quarter of the capital)",
   "description": "Global energy utility focused on the energy transition: renewables and storage, flexible generation, gas and electricity networks, and energy solutions for businesses and cities. It had 57.2 GW of renewable capacity installed at end-2025 and targets 95 GW by 2030.",
   "sectors": "Renewables, power generation, energy networks and infrastructure, energy services",
-  "health": "2025 revenue €71.9bn (-0.7% organic) and net recurring income €4.9bn, down from €5.5bn as Belgian nuclear exits; non-nuclear EBIT grew 2.2% organically. In 2026 it closed the £10.5bn UK Power Networks acquisition and raised its 2026 net recurring income guidance to €4.9-5.5bn after H1.",
+  "health": "Good momentum, higher debt: nine-month 2026 revenue rose 2.9% to €54.3bn and EBIT excluding nuclear 9.7% to €7.0bn, and 2026 net recurring income is expected at the upper end of €4.9-5.5bn. UK Power Networks, bought in May 2026, already added €452M of EBIT but took economic net debt to €62.5bn (4.2x EBITDA). Installed renewables and storage reached 60.2 GW.",
   "news": [
+   {
+    "date": "2026-11",
+    "title": "Nine-month 2026 results: 2026 net income now expected at the upper end of €4.9-5.5bn",
+    "url": "https://www.engie.com/app/uploads/2026/11/PR-ENGIE-9M-2026-results.pdf"
+   },
    {
     "date": "2026-07",
     "title": "Engie raises its 2026 net income guidance after a very solid first half",
@@ -2235,9 +2290,10 @@
    "https://www.engie.com/app/uploads/2026/03/PR-ENGIE-FY-2025-VDEF.pdf",
    "https://www.marketscreener.com/news/engie-sa-completed-the-acquisition-of-uk-power-networks-holdings-limited-from-devin-international-li-ce7f58d3df8ff023",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-07-31-engie-releve-sa-prevision-de-resultat-net-pour-2026.html",
-   "https://www.engie.com/en/candidates/work-for-engie/join-engie/search-for-a-vacancy"
+   "https://www.engie.com/en/candidates/work-for-engie/join-engie/search-for-a-vacancy",
+   "https://www.engie.com/app/uploads/2026/11/PR-ENGIE-9M-2026-results.pdf"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "id": "edf",
@@ -5563,7 +5619,9 @@
    "Credit Agricole SA",
    "Groupe Crédit Agricole",
    "CASA",
-   "Crédit Agricole Assurances"
+   "Crédit Agricole Assurances",
+   "LCL (Crédit Agricole)",
+   "LCL"
   ],
   "type": "Company (in-house)",
   "hq": "Montrouge (Paris area), France",
@@ -6102,5 +6160,300 @@
    "https://www.suez.com/en/careers/students-and-young-graduates/graduate-programme-manager"
   ],
   "updatedAt": "2026-12-14T09:00:00+01:00"
+ },
+ {
+  "id": "mbda",
+  "name": "MBDA",
+  "aliases": [
+   "MBDA France",
+   "MBDA Missile Systems"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Le Plessis-Robinson (Paris area), France",
+  "paris": "The strategy internships are based in Le Plessis-Robinson, south-west of Paris, in the Strategy & Future Growth directorate.",
+  "founded": "Not stated in the sources checked (Dec 2026)",
+  "employees": "About 20,000 (March 2026), with 2,800 hires planned in 2026",
+  "revenue": "€5.8bn (2025), up from €4.9bn in 2024",
+  "ownership": "Airbus 37.5%, BAE Systems 37.5%, Leonardo 25% (2026)",
+  "description": "MBDA is Europe's main missile maker, owned jointly by three defence groups. It designs and builds missiles and missile systems such as Aster. Europe accounted for 70% of its 2025 orders.",
+  "sectors": "Defence, missiles & air defence, aerospace",
+  "health": "Growing very fast: 2025 orders were €13.2bn and the backlog reached €44.4bn. Missile output doubled between 2023 and 2025 with another 40% planned for 2026, and the group will invest €5bn over 2026-2030.",
+  "news": [
+   {
+    "date": "2026-03",
+    "title": "MBDA doubles missile production and plans a €5bn investment over 2026-2030",
+    "url": "https://defence-industry.eu/mbda-doubles-missile-production-expands-investment-plans/"
+   },
+   {
+    "date": "2026-03",
+    "title": "Inside MBDA's €5bn bet: 2,800 hires in 2026, record €44.4bn order book",
+    "url": "https://sldinfo.com/2026/03/doubling-down-on-missiles-inside-mbdas-e5-billion-bet-on-europes-defense-revival/"
+   },
+   {
+    "date": "2026-03",
+    "title": "MBDA to double Aster air-defence missile output in 2026",
+    "url": "https://www.defensenews.com/global/europe/2026/03/26/mbda-to-double-aster-air-defense-missile-output-in-2026/"
+   }
+  ],
+  "recruiting": "Two 6-month strategy internships are on the site: product and technology strategic steering (January 2027, flexible) and business innovation and experimentation (from February 2027, flexible). Defence employers often run background checks, so allow extra time.",
+  "tinoAngle": "Your open-innovation interest fits the Business Innovation internship, which looks for SME and start-up partners to prototype quickly; use your AFOCO project lead role to show you can run such a project.",
+  "careersUrl": "https://www.welcometothejungle.com/en/companies/mbda-france-fr/jobs/stage-strategie-innovation-business-et-experimentation-france-f-h_le-plessis-robinson_MF_pWOzx2r",
+  "website": "https://www.mbda-systems.com/",
+  "sources": [
+   "https://defence-industry.eu/mbda-doubles-missile-production-expands-investment-plans/",
+   "https://sldinfo.com/2026/03/doubling-down-on-missiles-inside-mbdas-e5-billion-bet-on-europes-defense-revival/"
+  ],
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "id": "groupe-adp",
+  "name": "Groupe ADP",
+  "aliases": [
+   "ADP",
+   "Aéroports de Paris",
+   "Aeroports de Paris",
+   "Paris Aéroport"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Tremblay-en-France (Paris-CDG airport), France",
+  "paris": "The head office is at Paris-Charles de Gaulle airport, where the CEO-office and holdings internships are based. Paris Aéroport handled 51.6M passengers in H1 2026.",
+  "founded": "Not stated in the sources checked (Dec 2026)",
+  "employees": "More than 6,000 in Paris (2026); group total not stated in the source checked",
+  "revenue": "€3.2bn in H1 2026 (+1.6%)",
+  "ownership": "Listed on Euronext Paris; shareholder breakdown not checked. Chairman and CEO: Philippe Pascal.",
+  "description": "Groupe ADP runs the Paris airports and holds stakes in airports abroad, including TAV Airports (Turkey, Almaty, Tbilisi), GMR Airports in India and Santiago in Chile. Group airports handled 179.2M passengers in H1 2026.",
+  "sectors": "Airports, retail & hospitality, real estate, infrastructure concessions",
+  "health": "Mixed: H1 2026 net income rose to €312M from €97M, but traffic is flat (+0.2%) and 2026 guidance was cut to EBITDA of €2.30-2.35bn. Net debt is €9.1bn (3.9x EBITDA). A draft 2027-2034 regulation contract plans €8.2bn of investment in Paris.",
+  "news": [
+   {
+    "date": "2026-07",
+    "title": "H1 2026 results: net income up, 2026 traffic and EBITDA guidance lowered",
+    "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/07/FCECO082805_20260729.pdf"
+   },
+   {
+    "date": "2026-02",
+    "title": "ADP: growth of the Paris airports in 2025, more moderate outlook for 2026",
+    "url": "https://www.voyages-d-affaires.com/en/adp-aeroports-paris-avenir"
+   },
+   {
+    "date": "2026-02",
+    "title": "Retail revenue up by double digits in 2025, average spend slips",
+    "url": "https://moodiedavittreport.com/groupe-adp-posts-double-digit-rise-in-retail-revenue-but-average-spend-slips-in-2025/"
+   }
+  ],
+  "recruiting": "Two 6-month internships at the CDG head office are on the site: project officer in the Chairman and CEO's office (early February 2027) and analyst for the French holdings (January 2027).",
+  "tinoAngle": "The CEO-office internship starts in early February 2027 and mixes strategy, governance and executive committees; your hospitality work in Australia and your logistics internship give you a concrete view of passengers and freight.",
+  "careersUrl": "https://www.engagement-jeunes.com/fr/detail-offre/40090695/stage-groupe-adp-analyste-participations-france-f-h.html",
+  "website": "https://www.parisaeroport.fr/",
+  "sources": [
+   "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/07/FCECO082805_20260729.pdf",
+   "https://www.engagement-jeunes.com/fr/detail-offre/40090695/stage-groupe-adp-analyste-participations-france-f-h.html"
+  ],
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "id": "ouiact",
+  "name": "OuiACT",
+  "aliases": [
+   "Oui Act",
+   "OuiAct"
+  ],
+  "type": "Strategy consulting – Tier 2",
+  "hq": "Paris, France",
+  "paris": "The team works in Paris's 5th arrondissement; the firm has also advertised internships at a La Rochelle office.",
+  "founded": "2020",
+  "employees": "Nearly 30 (2026)",
+  "revenue": "Not disclosed",
+  "ownership": "Not disclosed; it is a mission-driven company (société à mission)",
+  "description": "OuiACT is a young climate-strategy consultancy for companies and local authorities. It works on carbon footprints, low-carbon strategies, climate adaptation, life-cycle analyses, territorial climate plans and training. It says it has supported nearly 100 companies and 120 local authorities.",
+  "sectors": "Climate strategy, local authorities, private companies, life-cycle analysis, training",
+  "health": "Growing from a small base: it went from 1 to nearly 30 people since 2020 and reports low staff turnover. No financial figures are published.",
+  "news": [
+   {
+    "date": "2026-10",
+    "title": "Two climate-strategy internships posted for February 2027 (private and public sector teams)",
+    "url": "https://jobs.makesense.org/fr/jobs/ouiact-stage-de-6-mois-consultante-en-strategie-climat-pole-secteur-prive-fevrier-2027-RSsSCAQzs0sQMEnllTst"
+   }
+  ],
+  "recruiting": "Two 6-month consultant internships start in February 2027 (€1,000 gross a month plus meal vouchers). Three steps: a 20-30 minute call, a one-hour interview with the future manager, then 30 minutes with the Director of Operations. Business-school profiles are welcome; climate knowledge, Excel and PowerPoint are expected.",
+  "tinoAngle": "Your AFOCO ash-recovery project gives you a real industrial case to discuss, and OuiACT trains interns in the Bilan Carbone method, which would add a recognised technical skill to your strategy profile.",
+  "careersUrl": "https://jobs.makesense.org/en/projects/ouiact-4591",
+  "website": "https://oui-act.com",
+  "sources": [
+   "https://jobs.makesense.org/fr/jobs/ouiact-stage-de-6-mois-consultante-en-strategie-climat-pole-secteur-prive-fevrier-2027-RSsSCAQzs0sQMEnllTst",
+   "https://jobs.makesense.org/en/projects/ouiact-4591"
+  ],
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "id": "ratp-group",
+  "name": "RATP Group",
+  "aliases": [
+   "RATP",
+   "Groupe RATP",
+   "RATP Dev",
+   "RATP Cap Île-de-France"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Paris, France",
+  "paris": "Paris is the core of the business: 94% of H1 2026 investment was in Île-de-France. The Strategy & Development team recruits interns in Paris.",
+  "founded": "Not stated in the sources checked (Dec 2026)",
+  "employees": "Not stated in the sources checked (Dec 2026)",
+  "revenue": "€7.9bn (2025, +11%); €4.0bn in H1 2026",
+  "ownership": "French state-owned public company (EPIC). Chairman and CEO: Xavier Piechaczyk.",
+  "description": "RATP Group runs the Paris metro and much of the region's transport, and operates networks elsewhere through RATP Dev, including in Italy, South Africa and the United States. Subsidiaries made 38% of revenue in H1 2026.",
+  "sectors": "Urban transport, infrastructure, engineering, real estate, energy networks",
+  "health": "Recovering, but facing competition: 2025 net profit was €217M after a €25M loss in 2024. H1 2026 net income fell to €81M from €153M, mainly because of one-off gains in 2025. Bus routes around Paris are being opened to tender while subsidiaries grow quickly (+23%).",
+  "news": [
+   {
+    "date": "2026-07",
+    "title": "H1 2026 results: subsidiaries up 23%, net income €81M",
+    "url": "https://ratpgroup.com/api/media/20260731---cp---resultats-semestriels-2026-du-groupe-ratp.pdf"
+   },
+   {
+    "date": "2026-07",
+    "title": "RATP speeds up diversification despite lower profit",
+    "url": "https://mesinfos.fr/75000-paris/resultats-2026-la-ratp-accelere-sa-diversification-malgre-un-benefice-en-baisse-336481.html"
+   },
+   {
+    "date": "2026-03",
+    "title": "2025 annual results: revenue up 11%, back to a €217M profit",
+    "url": "https://ratpgroup.com/en/media-and-publication/press-releases/ratp-group-annual-results-2025/"
+   }
+  ],
+  "recruiting": "The Strategy & Development team has a 6-month strategic analyst internship (January 2027): transport-sector watch, benchmarks, notes for senior management and support for the intrapreneurship programme.",
+  "tinoAngle": "The strategic analyst internship combines benchmarks with the intrapreneurship programme, which matches your open-innovation interest; mention Singapore's transport network as a comparison you know first-hand.",
+  "careersUrl": "https://freehire.me/jobs/stage-analyste-strategique-h-f-sfd-ratpgroup-qf534da2",
+  "website": "https://ratpgroup.com/",
+  "sources": [
+   "https://ratpgroup.com/api/media/20260731---cp---resultats-semestriels-2026-du-groupe-ratp.pdf",
+   "https://ratpgroup.com/en/media-and-publication/press-releases/ratp-group-annual-results-2025/",
+   "https://freehire.me/jobs/stage-analyste-strategique-h-f-sfd-ratpgroup-qf534da2"
+  ],
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "id": "procter-gamble",
+  "name": "Procter & Gamble",
+  "aliases": [
+   "P&G",
+   "P&G France",
+   "Procter & Gamble France",
+   "Procter and Gamble"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Cincinnati, United States",
+  "paris": "The French office that recruits interns is in Asnières-sur-Seine, just north-west of Paris.",
+  "founded": "Not stated in the sources checked (Dec 2026)",
+  "employees": "Not stated in the sources checked (Dec 2026)",
+  "revenue": "$87.0bn net sales (fiscal year to June 2026, +3%)",
+  "ownership": "Listed on the New York Stock Exchange",
+  "description": "Procter & Gamble is one of the world's largest consumer goods groups, with operations in about 70 countries. It sells household, beauty, health and personal-care brands.",
+  "sectors": "Consumer goods, home care, beauty, health care, baby & family care",
+  "health": "Solid but slow: fiscal 2026 net earnings were $16.1bn with organic sales up only 1%. Organic growth picked up to 4% in the September 2026 quarter, although margins fell on commodity costs. A two-year productivity plan costs $1.0-1.6bn before tax.",
+  "news": [
+   {
+    "date": "2026-10",
+    "title": "Q1 fiscal 2027: organic sales up 4%; sales guidance raised after the Thorne acquisition",
+    "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/"
+   },
+   {
+    "date": "2026-07",
+    "title": "Fiscal 2026 results: net sales of $87.0bn, organic growth of 1%",
+    "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/"
+   }
+  ],
+  "recruiting": "A 6-month Strategic Finance internship (January 2027, €1,600 gross a month) in Asnières covers investment cases, launch economics and competitor analysis.",
+  "tinoAngle": "Strategic Finance at P&G is a route into business cases and category decisions in a large group; your Madrid sales internship shows you understand the commercial side behind the numbers.",
+  "careersUrl": "https://freehire.me/jobs/strategic-finance-internship-procter-gamble-france-p336d5km",
+  "website": "https://us.pg.com/",
+  "sources": [
+   "https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/",
+   "https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/",
+   "https://freehire.me/jobs/strategic-finance-internship-procter-gamble-france-p336d5km"
+  ],
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "id": "caisse-des-d-p-ts",
+  "name": "Caisse des Dépôts",
+  "aliases": [
+   "Caisse des Dépôts – Banque des Territoires",
+   "Banque des Territoires",
+   "CDC",
+   "Groupe Caisse des Dépôts"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Paris, France",
+  "paris": "The Banque des Territoires strategy internship is based in the 13th arrondissement.",
+  "founded": "Not stated in the sources checked (Dec 2026)",
+  "employees": "Not stated in the sources checked (Dec 2026)",
+  "revenue": "Attributable net income €5bn (2025); aggregate total assets €1,393bn (2025)",
+  "ownership": "French public financial institution. CEO: Olivier Sichel.",
+  "description": "Caisse des Dépôts is a public long-term investor that finances the French economy. Its Banque des Territoires arm supports local authorities and local projects, with work on territorial cohesion, ecological transformation and sovereignty.",
+  "sectors": "Public finance, local development, infrastructure, asset management, ecological transition",
+  "health": "Very solid: 2025 net income was stable at €5bn, equity rose 10% to €76bn and the group contributed €3.3bn to the State budget (+55%).",
+  "news": [
+   {
+    "date": "2026-03",
+    "title": "2025 results: €5bn net income, equity up 10%",
+    "url": "https://www.caissedesdepots.fr/eclairage/en/news/eu5bn-net-income-stability-and-performance-caisse-des-depots-2025"
+   }
+  ],
+  "recruiting": "The Banque des Territoires strategy team offers a 6-month internship from January 2027 to help build its 2028-2032 strategic plan: market analyses, benchmarks and material for strategic committees.",
+  "tinoAngle": "Helping write a 2028-2032 strategic plan is rare for an intern, and ecological transformation is one of its themes, so lead with your AFOCO waste-valorisation project and your interest in shared value.",
+  "careersUrl": "https://caissedesdepots-recrute.fr/offre/stage-6m-charge-chargee-de-mission-strategie-de-la-banque-des-territoires-paris/",
+  "website": "https://www.caissedesdepots.fr/",
+  "sources": [
+   "https://www.caissedesdepots.fr/eclairage/en/news/eu5bn-net-income-stability-and-performance-caisse-des-depots-2025",
+   "https://caissedesdepots-recrute.fr/offre/stage-6m-charge-chargee-de-mission-strategie-de-la-banque-des-territoires-paris/"
+  ],
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "id": "singtel",
+  "name": "Singtel",
+  "aliases": [
+   "Singapore Telecommunications",
+   "Singtel Group",
+   "NCS",
+   "Nxera"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Singapore",
+  "paris": "No Paris role found; the strategy internship is in Singapore.",
+  "founded": "Not stated in the sources checked (Dec 2026)",
+  "employees": "Not stated in the sources checked (Dec 2026)",
+  "revenue": "S$7.29bn operating revenue in H1 FY2027 (six months to September 2026, +6%)",
+  "ownership": "Listed in Singapore (ticker Z74); shareholders not checked. Group CEO: Yuen Kuan Moon.",
+  "description": "Singtel is Singapore's main telecoms group. It also owns the IT services firm NCS and is moving into digital infrastructure, with data centres run through Nxera and STT GDC, which it bought with KKR.",
+  "sectors": "Telecoms, data centres, IT services, digital infrastructure",
+  "health": "Healthy underlying business: H1 FY2027 net profit fell 55% to S$1.54bn only because of one-off gains a year earlier, while underlying profit rose 10%. The full-year operating profit outlook was raised. Net debt is S$9.0bn.",
+  "news": [
+   {
+    "date": "2026-11",
+    "title": "H1 FY2027: underlying profit up 10%, full-year outlook raised",
+    "url": "https://lightreading.com/finance/singtel-s-fundamentals-hold-firm-despite-55-profit-plunge-in-1h-fy2027"
+   },
+   {
+    "date": "2026-11",
+    "title": "Singtel shares post their biggest gain since August after the upgrade",
+    "url": "https://www.thestar.com.my/business/business-news/2026/11/13/singtel-posts-biggest-gain-since-august-on-h1-profit-rise-upgraded-annual-outlook"
+   },
+   {
+    "date": "2025-11",
+    "title": "H1 FY2026 net profit of S$3.40bn, lifted by exceptional gains",
+    "url": "https://www.telecomtv.com/content/digital-platforms-services/singtel-posts-h1-fy26-net-profit-of-s-3-40bn-54274/"
+   }
+  ],
+  "recruiting": "An Investment & Strategy internship in Singapore covers market research, M&A and greenfield deals, with a focus on data centres and sustainability. No start date is given; ask early about the work pass for a foreign student.",
+  "tinoAngle": "Your six months in Singapore set you apart for its Investment & Strategy internship, where data centres and sustainability meet deal work.",
+  "careersUrl": "https://groupcareers.singtel.com/job/Intern%2C-Investment-&-Strategy-Sing/1365870766/",
+  "website": "https://www.singtel.com/",
+  "sources": [
+   "https://lightreading.com/finance/singtel-s-fundamentals-hold-firm-despite-55-profit-plunge-in-1h-fy2027",
+   "https://groupcareers.singtel.com/job/Intern%2C-Investment-&-Strategy-Sing/1365870766/"
+  ],
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  }
 ]

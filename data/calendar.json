@@ -4,24 +4,12 @@
   "programme": "2027 Graduate Programmes (UK, 12 programmes)",
   "zone": "UK / London",
   "status": "Open",
-  "note": "Targetjobs listed 'Apply by: 26/12/2026' (page updated 27 Nov); the Targetjobs page could not be loaded on 14 Dec. Gradcracker now shows the deadline as 'Ongoing' and Intervyo still shows Open (closing TBC). Roles can close early once filled, so apply this week. Start 1 Sep 2027 (London, Birmingham, Bristol, Glasgow, Manchester).",
+  "note": "Closing date to work to: 26 Dec 2026 (Targetjobs, page updated 27 Nov; it could not be loaded on 21 Dec). Gradcracker shows the deadline as 'Ongoing' and Intervyo still lists the 12 programmes as Open. EY says roles close once filled, so apply before Christmas. Start September 2027 (London, Manchester, Birmingham, Glasgow, Belfast, Bristol).",
   "source": "Targetjobs",
   "url": "https://targetjobs.co.uk/jobs/ey-parthenon-graduate-programmes-september-2027-intake-248721",
   "id": "ey-parthenon-2027-graduate-programmes-uk-12-programmes",
-  "updatedAt": "2026-12-14T09:00:00+01:00",
+  "updatedAt": "2026-12-21T08:50:15+01:00",
   "deadline": "2026-12-26"
- },
- {
-  "org": "L.E.K. Consulting",
-  "programme": "2027 London Associate",
-  "zone": "UK / London",
-  "status": "Closed",
-  "deadline": "2026-10-25",
-  "source": "Intervyo UK consulting tracker",
-  "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
-  "id": "l-e-k-consulting-2027-london-associate",
-  "updatedAt": "2026-12-07T09:00:00+01:00",
-  "note": "Full-time closed on 25 Oct. The London Summer Associate 2027 is open until 3 Jan 2027 (Intervyo internship tracker, checked 7 Dec)."
  },
  {
   "org": "OC&C",
@@ -29,23 +17,23 @@
   "zone": "UK / London",
   "status": "Closed",
   "deadline": "2026-11-01",
-  "note": "Closed on 1 Nov. The OC&C London Associate Consultant Summer Internship 2027 is open until 4 Jan 2027 (Intervyo, checked 7 Dec).",
+  "note": "Closed on 1 Nov (Intervyo, checked 21 Dec). The OC&C London Associate Consultant Summer Internship 2027 is open until 4 Jan 2027.",
   "source": "Intervyo UK consulting tracker",
   "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
   "id": "oc-c-associate-consultant-2027-28-london",
-  "updatedAt": "2026-12-07T09:00:00+01:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "org": "Accenture Strategy",
   "programme": "2027-28 Strategy Graduate Programme (London)",
   "zone": "UK / London",
   "status": "Open",
-  "deadlineNote": "No fixed deadline; Intervyo flags it as possibly closed (unconfirmed) on 14 Dec",
+  "deadlineNote": "No fixed deadline; Intervyo still flags it as closed but unconfirmed (21 Dec)",
   "source": "Targetjobs + Intervyo UK consulting tracker",
   "url": "https://targetjobs.co.uk/jobs/strategy-graduate-programme-2027-2028-249523",
   "id": "accenture-strategy-2027-28-strategy-graduate-programme-london",
-  "updatedAt": "2026-12-14T09:00:00+01:00",
-  "note": "WARNING (14 Dec): Intervyo now flags the Strategy Graduate Programme as 'Closed, not confirmed' (its FAQ says it 'has closed'), while Gradcracker still shows 'Ongoing' with no closed notice and Targetjobs shows no expiry. Accenture closes the window once it has enough applications. Check the status of your application / the Accenture job portal now. One role, one location per year; start dates Sep 2027 to Aug 2028."
+  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "note": "WARNING (21 Dec): Intervyo still shows 'Closed, not confirmed' and says Accenture's own careers page showed nothing open at its last check. Targetjobs shows no closing notice: Accenture closes once it has enough applications. Check the status of your application on the Accenture portal. One location per year; start dates Sep 2027 to Aug 2028, first come, first served."
  },
  {
   "org": "Strategy&",
@@ -55,8 +43,8 @@
   "source": "PwC UK careers",
   "url": "https://www.pwc.co.uk/careers/early-careers/graduate/strategy.html",
   "id": "strategy-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-07T09:00:00+01:00",
-  "note": "Intervyo now lists it as Closed (opened 14 Sep, closed 18 Nov), and the PwC UK page still says 'Our applications are now closed' (checked 7 Dec). Join the PwC Talent Community to hear if roles reopen. The Strategy& 2027 Summer Internship is still open on Intervyo (closing TBC), but it targets penultimate-year students.",
+  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "note": "Closed on 18 Nov (Intervyo, checked 21 Dec). The Strategy& 2027 Summer Internship is still open there (closing TBC), but it targets penultimate-year students.",
   "deadline": "2026-11-18"
  },
  {
@@ -67,44 +55,20 @@
   "source": "Intervyo UK consulting tracker",
   "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
   "id": "kearney-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-07T09:00:00+01:00",
+  "updatedAt": "2026-12-21T08:50:15+01:00",
   "deadline": "2026-10-27",
-  "note": "Closed on 27 Oct (Intervyo, checked 7 Dec)."
- },
- {
-  "org": "Oliver Wyman",
-  "programme": "2027 Graduate Programme (UK)",
-  "zone": "UK / London",
-  "status": "Closed",
-  "source": "Gradcracker",
-  "url": "https://www.gradcracker.com/hub/1115/oliver-wyman/graduate-job/82585/entry-level-consultant",
-  "id": "oliver-wyman-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-07T09:00:00+01:00",
-  "note": "The Gradcracker listing for the OW Entry Level Consultant (London) role gave a 25 Oct 2026 deadline, so the cycle has closed. Intervyo still shows TBC (7 Dec). The OW London Summer Internship 2027 is open until 15 Jan 2027.",
-  "deadline": "2026-10-25"
- },
- {
-  "org": "Monitor Deloitte",
-  "programme": "2027 Graduate Programme (UK)",
-  "zone": "UK / London",
-  "status": "Closed",
-  "source": "Targetjobs",
-  "url": "https://targetjobs.co.uk/jobs/advisory-monitor-deloitte-full-time-graduate-london-253019",
-  "id": "monitor-deloitte-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-07T09:00:00+01:00",
-  "deadline": "2026-10-19",
-  "note": "Targetjobs 'Advisory - Monitor Deloitte - Full Time Graduate - London' expired on 19 Oct 2026 (start 1 Sep 2027). Intervyo still shows TBC (checked 7 Dec)."
+  "note": "Closed on 27 Oct (Intervyo, checked 21 Dec)."
  },
  {
   "org": "Simon-Kucher",
   "programme": "2027 Graduate Programme (UK)",
   "zone": "UK / London",
   "status": "Not open yet",
-  "deadlineNote": "TBC: Intervyo still shows dates TBC on 14 Dec (opens TBC, closes TBC, video interview)",
+  "deadlineNote": "TBC: Intervyo still shows no opening or closing date (21 Dec)",
   "source": "Intervyo UK consulting tracker",
   "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
   "id": "simon-kucher-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-14T09:00:00+01:00",
+  "updatedAt": "2026-12-21T08:50:15+01:00",
   "note": "Still no UK 2027 graduate listing on 14 Dec (Intervyo dates TBC; no Targetjobs/Bright Network graduate posting found). The only recent London listing, a Life Sciences Summer 2027 Internship, closed on 1 Dec 2026. Simon-Kucher London mostly hires off-cycle interns, so check its UK vacancies page."
  },
  {
@@ -128,8 +92,8 @@
   "source": "Consultor",
   "url": "https://www.consultor.fr/carrieres/offre-d-emploi",
   "id": "advancy-strategy-ey-parthenon-paris-interns-and-junior-consultants",
-  "updatedAt": "2026-12-14T09:00:00+01:00",
-  "note": "Advancy's Recruitee page 'Paris Strategy Consultant Intern (end of studies)' still shows its application form on 14 Dec (final-year Master's, fluent French and English; no deadline). Consultor also lists an EY-Parthenon 'Consultant débutant en stratégie' CDI in Paris (posted 15 May 2026). Strategy& Paris has no live offer surfaced."
+  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "note": "Advancy's end-of-studies strategy internship in Paris still has a live application form (Recruitee copy of 17 Dec) and a Consultor page (posted 17 Jul 2026); final-year Master's, fluent French and English, no deadline. The EY-Parthenon and Strategy& Paris offers were not re-checked on 21 Dec."
  },
  {
   "org": "Kearney",
@@ -161,11 +125,11 @@
   "zone": "Paris / Île-de-France",
   "status": "Rolling",
   "deadlineNote": "Standing offer on Consultor",
-  "note": "Consultor 'Business Analyst Intern' offer (ADL Paris, posted 8 Jul 2026, available from January 2027) still online on 14 Dec with no closing date: https://www.consultor.fr/carrieres/offre-d-emploi/business-analyst-intern",
+  "note": "Consultor 'Business Analyst Intern' offer (ADL Paris, posted 8 Jul 2026, available from January 2027) shows no closing date or closed notice (page copy of 13 Dec): https://www.consultor.fr/carrieres/offre-d-emploi/business-analyst-intern",
   "source": "Consultor",
   "url": "https://www.consultor.fr/carrieres/offre-d-emploi",
   "id": "arthur-d-little-business-analyst-intern-paris",
-  "updatedAt": "2026-12-14T09:00:00+01:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "org": "Société Générale",
@@ -197,11 +161,11 @@
   "zone": "Asia",
   "status": "Open",
   "deadlineNote": "Apply now; intakes on 1 Mar 2027 and 16 Aug 2027",
-  "note": "10-month programme for fresh graduates and early-career professionals; page updated 14 Dec 2026 and still has an 'Apply now' button (jobs.careers.gov.sg). Intakes: 1 Mar 2027 and 16 Aug 2027. No deadline or nationality rule stated, so check.",
+  "note": "10-month programme for fresh graduates and early-career professionals from all disciplines; page updated 18 Dec 2026 and still has an 'Apply now' link. Intakes: 1 Mar to 31 Dec 2027 and 16 Aug 2027 to 15 Jun 2028. No deadline or nationality rule stated, so check.",
   "source": "EDB Careers",
   "url": "https://www.edb.gov.sg/en/careers/associate-programme",
   "id": "singapore-economic-development-board-edb-edb-associate-programme-2027",
-  "updatedAt": "2026-12-14T09:00:00+01:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "org": "Enterprise Singapore",
@@ -209,35 +173,35 @@
   "zone": "Asia",
   "status": "Open",
   "deadlineNote": "Applications open; no closing date stated",
-  "note": "Page still says 'Applications are now open' (14 Dec), no closing date. For recent Honours graduates with under 2 years' experience; international experience or a foreign language is a bonus. Nationality eligibility not stated.",
+  "note": "Page still says applications are open (21 Dec), no closing date. For recent Honours graduates with under 2 years' experience; international experience or a foreign language is a bonus. Nationality eligibility not stated.",
   "source": "Enterprise Singapore",
   "url": "https://www.enterprisesg.gov.sg/about-us/careers/for-students-and-graduates/Management-Associate-Programme",
   "id": "enterprise-singapore-management-associate-programme",
-  "updatedAt": "2026-12-14T09:00:00+01:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "org": "Bain & Company",
   "programme": "Associate Consultant Intern (Paris)",
   "zone": "Paris / Île-de-France",
   "status": "Not open yet",
-  "deadlineNote": "Unconfirmed: RoadToOffer (as of 10 Dec) says a Paris window is open now and closes end of December 2026 (June 2027 start), then Jan-Feb 2027 (Sep 2027 start); Bain gives no Paris dates",
+  "deadlineNote": "Unconfirmed: a third-party guide (RoadToOffer, 10 Dec) says a Paris window is open and closes at the end of December (June 2027 start), then January-February 2027 for a September 2027 start",
   "source": "Consultor offer page",
   "url": "https://www.consultor.fr/carrieres/offre-d-emploi/associate-consultant-intern-2",
   "id": "bain-company-associate-consultant-intern-paris",
-  "updatedAt": "2026-12-14T09:00:00+01:00",
-  "note": "Re-checked 14 Dec: Bain's French ACI page still gives no Paris deadline or apply button and says to check the office page; ACI requires graduating by June 2027 depending on office. RoadToOffer infers an open Nov-Dec window closing end of December. Status kept 'Not open yet' as Bain has not confirmed, but check the Bain Paris portal before Christmas."
+  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "note": "Bain publishes no dated Paris calendar. RoadToOffer rates its own confidence as moderate: the months come from Bain pages it read on 7 Nov, the years are inferred. Status stays 'Not open yet' because Bain has not confirmed it, but check the Bain Paris portal before 31 December."
  },
  {
   "org": "Roland Berger",
   "programme": "Junior Consultant 2027 (Paris)",
   "zone": "Paris / Île-de-France",
   "status": "Rolling",
-  "deadlineNote": "No deadline stated; Apply Now button still live on 14 Dec 2026",
+  "deadlineNote": "No deadline stated; Apply Now button still live on 20 Dec 2026",
   "note": "Asks for 6 months of professional experience, a cover letter, and familiarity with AI tools in analytical work.",
   "source": "Roland Berger careers",
   "url": "https://www.rolandberger.com/en/Join/All-Jobs/Junior-Consultant(e)-(F-H)-2027-REF4412M.html",
   "id": "roland-berger-junior-consultant-2027-paris",
-  "updatedAt": "2026-12-14T09:00:00+01:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "org": "McKinsey & Company",
@@ -245,11 +209,11 @@
   "zone": "Paris / Île-de-France",
   "status": "Rolling",
   "deadlineNote": "No deadline stated on the page",
-  "note": "Page still indexed (6-month Tech & AI internship, Paris) but the latest copy (Oct) shows no apply button or dates; a newer listing (ref 115138) also exists. Confirm on McKinsey careers that it still takes applications.",
+  "note": "6-month Tech & AI internship in Paris; the job page itself was not re-opened on 21 Dec. McKinsey's Paris intake calendar gives fixed windows for interns, the current one closing on 3 Jan 2027: see the separate McKinsey intern row.",
   "source": "McKinsey careers",
   "url": "https://www.mckinsey.com/careers/search-jobs/jobs/businessanalystintern-techai-112014?loc=Paris",
   "id": "mckinsey-company-business-analyst-intern-tech-ai-paris-6-months",
-  "updatedAt": "2026-12-14T09:00:00+01:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "org": "DBS",
@@ -271,8 +235,8 @@
   "source": "Intervyo UK consulting tracker",
   "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
   "id": "fti-consulting-2027-graduate-schemes-london",
-  "updatedAt": "2026-12-07T09:00:00+01:00",
-  "note": "Closed on 20 Nov (Intervyo shows Closed, checked 7 Dec)."
+  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "note": "Closed on 20 Nov (Intervyo, checked 21 Dec)."
  },
  {
   "org": "Elixirr",
@@ -282,9 +246,9 @@
   "source": "Targetjobs",
   "url": "https://targetjobs.co.uk/jobs/2027-graduate-analyst-246849",
   "id": "elixirr-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-07T09:00:00+01:00",
+  "updatedAt": "2026-12-21T08:50:15+01:00",
   "deadline": "2026-11-18",
-  "note": "Closed. Targetjobs said 'Applications closed: 17/11/2026'; Intervyo now lists it as Closed with an 18 Nov closing date (checked 7 Dec)."
+  "note": "Closed on 18 Nov (Intervyo, checked 21 Dec)."
  },
  {
   "org": "AlphaSights",
@@ -315,23 +279,23 @@
   "programme": "Stagiaire Consultant(e) (F/H) 2027 (Paris)",
   "zone": "Paris / Île-de-France",
   "status": "Rolling",
-  "deadlineNote": "No deadline or start dates stated; Apply Now (SmartRecruiters) still live on 14 Dec 2026",
+  "deadlineNote": "No deadline or start dates stated; Apply Now (SmartRecruiters) still live on 20 Dec 2026",
   "note": "Strategy-consulting internship campaign for 2027 at the Paris office (ref REF4381R). It is the internship route next to the Junior Consultant 2027 role, and a fit for a Jan-Jul 2027 end-of-studies internship.",
   "source": "Roland Berger careers",
   "url": "https://www.rolandberger.com/en/Join/All-Jobs/Stagiaire-Consultant(e)-(F-H)-2027-REF4381R.html",
   "id": "roland-berger-stagiaire-consultant-e-f-h-2027-paris",
-  "updatedAt": "2026-12-14T09:00:00+01:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "org": "Bain & Company",
   "programme": "Associate Consultant Intern 2027 (London)",
   "zone": "UK / London",
   "status": "Open",
-  "note": "Now open: Bain's London page says ACI 2027 applications run from 16 Nov 2026 to 12 Jan 2027. Eligibility requires expected graduation in 2028, so as a 2027 graduate you are probably not eligible; check before applying.",
+  "note": "Open from 16 Nov 2026 to 12 Jan 2027 (Bain London page, copy of 20 Dec). It is for penultimate-year students graduating in 2028, so as a 2027 graduate you are probably not eligible. Bain London's full-time Associate Consultant role is closed until autumn 2027.",
   "source": "Bain & Company London university hiring",
   "url": "https://www.bain.com/careers/recruiting/bfls/london-ac/",
   "id": "bain-company-associate-consultant-intern-2027-london",
-  "updatedAt": "2026-12-14T09:00:00+01:00",
+  "updatedAt": "2026-12-21T08:50:15+01:00",
   "deadline": "2027-01-12"
  },
  {
@@ -339,12 +303,12 @@
   "programme": "Corporate strategy internships, January 2027 start (EDP Strategy, Paris HQ; EU Strategy, Rueil-Malmaison)",
   "zone": "Paris / Île-de-France",
   "status": "Open",
-  "deadlineNote": "No deadline; open as long as the offers are online (EDP Strategy posted 7 Sep / 30 Oct 2026, EU Strategy posted 9 Sep 2026)",
-  "note": "Two 6-month corporate strategy internships starting January 2027 at Danone (food/FMCG). The EDP Strategy page is still online on 14 Dec with no closed notice; January start is close, so apply now. Danone also lists Global Waters Strategy & Insights and Global Dairy Strategic Insights January 2027 internships. EU Strategy offer on JobTeaser: https://www.jobteaser.com/fr/job-offers/5f73c0aa-35f1-4af8-a3c9-e58afacc6ffa-danone-internship-eu-strategy-intern-january-2027-w-m",
+  "deadlineNote": "No deadline; EDP Strategy page now dated 16 Dec 2026 with an Apply button",
+  "note": "Two 6-month corporate strategy internships starting January 2027 at Danone (food/FMCG). The EDP Strategy page was live on 20 Dec; it warns of technical issues that may block submissions, so retry if the form fails. The January start is close, so apply now. The EU Strategy offer was not re-checked this week: https://www.jobteaser.com/fr/job-offers/5f73c0aa-35f1-4af8-a3c9-e58afacc6ffa-danone-internship-eu-strategy-intern-january-2027-w-m",
   "source": "Danone careers",
   "url": "https://careers.danone.com/uki/en/jobs/internship-edp-strategy-january-2027-m-w-27715-en-us.html",
   "id": "danone-corporate-strategy-internships-january-2027-start-edp-strategy-paris-hq-eu-strategy-rueil-malmaison",
-  "updatedAt": "2026-12-14T09:00:00+01:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "id": "pernod-ricard-global-business-strategy-intern-january-2027-paris",
@@ -400,11 +364,11 @@
   "zone": "Paris / Île-de-France",
   "status": "Rolling",
   "deadlineNote": "No deadline; BCG advises applying at least 5 months before your desired start date",
-  "note": "MBB strategy internship at BCG Paris for Master's students (business/engineering schools, Sciences Po); needs prior internship experience and fluent French and English; case study for end-of-studies internships. WTTJ listing still has an Apply button (latest copy 1 Nov; not re-captured on 14 Dec). Apply now for a spring 2027 start.",
+  "note": "WARNING: BCG's own careers site showed one 'Visiting Associate, Internship, France' posting as filled (copy of 27 Oct), while the Welcome to the Jungle listing still had an Apply button on 1 Nov. BCG publishes no dated Paris window, so look for the current posting on careers.bcg.com. For Master's students with prior internship experience and fluent French and English.",
   "source": "Welcome to the Jungle",
   "url": "https://www.welcometothejungle.com/en/companies/boston-consulting-group/jobs/visiting-associate-internship-france_paris_BCG_J3z7kVR",
   "id": "welcometothejungle-com-en-companies-boston-consulting-group-jobs-visiting-associate-internship-france-paris-bcg-j3z7kvr",
-  "updatedAt": "2026-12-14T09:00:00+01:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "org": "Airbus",
@@ -452,7 +416,7 @@
   "source": "Singlife careers",
   "url": "https://singlife.com/en/careers/management-associate-programme",
   "id": "singlife-management-associate-programme-2027-singapore",
-  "updatedAt": "2026-12-14T09:00:00+01:00"
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "org": "Revolut",
@@ -489,5 +453,125 @@
   "url": "https://www.jobleads.com/fr/job/oliver-wyman-intern-paris--paris--e3bac4317889ef30a3111d2d0ff354443",
   "id": "oliver-wyman-intern-consultant-track-paris",
   "updatedAt": "2026-12-14T09:00:00+01:00"
+ },
+ {
+  "org": "McKinsey & Company",
+  "programme": "Business Analyst Intern, Paris: current intake window",
+  "zone": "Paris / Île-de-France",
+  "status": "Open",
+  "deadline": "2027-01-03",
+  "note": "McKinsey's Paris intake calendar: the current intern window runs 13 Nov to 3 Jan. Next ones: 4 Jan to 18 Feb (per RoadToOffer), 19 Feb to 15 Apr, 16 Apr to 27 May, 28 May to 8 Jul. McKinsey asks interns to apply about six months before arrival, so this window suits a mid-2027 start.",
+  "source": "McKinsey Paris intake windows 2026-2027 (PDF)",
+  "url": "https://www.mckinsey.com/~/media/mckinsey/locations/europe%20and%20middle%20east/france/careers/careers%20in%20france/intake-windows-2026-2027.pdf",
+  "id": "mckinsey-company-business-analyst-intern-paris-current-intake-window",
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "org": "McKinsey & Company",
+  "programme": "Junior / Business Analyst (CDI, Paris): current intake window",
+  "zone": "Paris / Île-de-France",
+  "status": "Open",
+  "deadline": "2027-01-14",
+  "note": "Full-time entry role after your Master's. Current window: 20 Nov to 14 Jan, with answers expected around 27 January. Next windows: 15 Jan to 4 Mar, 5 Mar to 29 Apr, 30 Apr to 24 Jun.",
+  "source": "McKinsey Paris intake windows 2026-2027 (PDF)",
+  "url": "https://www.mckinsey.com/~/media/mckinsey/locations/europe%20and%20middle%20east/france/careers/careers%20in%20france/intake-windows-2026-2027.pdf",
+  "id": "mckinsey-company-junior-business-analyst-cdi-paris-current-intake-window",
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "org": "Orange",
+  "programme": "Orange Graduate Program 2027",
+  "zone": "Paris / Île-de-France",
+  "status": "Not open yet",
+  "deadline": "2027-03-15",
+  "note": "Opens 18 January 2027; online tests run 18 January to 15 March. Three-year programme in France or abroad, rotating between field roles and strategic functions. The page mentions 2026 graduates or a Master 2 from the last three years, and under 18 months of experience excluding internships, so check that a 2027 graduation date qualifies. Locations are not specified.",
+  "source": "Orange careers",
+  "url": "https://orange.jobs/fr/fr/etudiant/orange-graduate-program",
+  "id": "orange-orange-graduate-program-2027",
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "org": "OC&C",
+  "programme": "Associate Consultant Intern (Paris)",
+  "zone": "Paris / Île-de-France",
+  "status": "Rolling",
+  "deadlineNote": "No application deadline listed",
+  "note": "Open only to final-year students, which fits an end-of-studies internship. Seen through RoadToOffer's Paris guide (OC&C details checked 7 Nov); OC&C's own page could not be opened on 21 Dec, so confirm there: https://careers-fr.occstrategy.com/vacancies/210/associate-consultant-intern-paris-office.html",
+  "source": "RoadToOffer Paris guide",
+  "url": "https://www.roadtooffer.com/blog/consulting-recruiting-france",
+  "id": "oc-c-associate-consultant-intern-paris",
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "org": "Kéa",
+  "programme": "Interns and junior consultants (Paris)",
+  "zone": "Paris / Île-de-France",
+  "status": "Rolling",
+  "deadlineNote": "Recruits all year, no fixed deadlines",
+  "note": "Kéa takes interns and CDI hires throughout the year (RoadToOffer Paris guide, checked 6 Nov). Apply through https://www.kea-partners.com/nous-rejoindre/",
+  "source": "RoadToOffer Paris guide",
+  "url": "https://www.roadtooffer.com/blog/consulting-recruiting-france",
+  "id": "k-a-interns-and-junior-consultants-paris",
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "org": "Advancy",
+  "programme": "2027 Graduate Programme (London)",
+  "zone": "UK / London",
+  "status": "Open",
+  "deadlineNote": "Closing date TBC (Intervyo, 20 Dec)",
+  "note": "One junior role open since 22 Feb. One of the few strategy firms still open in London for 2027. Offer page: https://advancy.recruitee.com/o/london-junior-consultant-fulltime",
+  "source": "Intervyo UK consulting tracker",
+  "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
+  "id": "advancy-2027-graduate-programme-london",
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "org": "Frontier Economics",
+  "programme": "2027 Graduate Programme (UK)",
+  "zone": "UK / London",
+  "status": "Open",
+  "deadlineNote": "Opened 27 Nov; closing date TBC",
+  "note": "Economic consulting (competition, regulation, policy). Intervyo gives no degree requirement; economic consultancies usually want strong economics, so check eligibility first.",
+  "source": "Intervyo UK consulting tracker",
+  "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
+  "id": "frontier-economics-2027-graduate-programme-uk",
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "org": "ZS Associates",
+  "programme": "2027 Graduate Programme (UK)",
+  "zone": "UK / London",
+  "status": "Open",
+  "deadlineNote": "Opened 9 Dec; closing date TBC",
+  "note": "Newest opening on the UK tracker, one role. Eligibility is not shown on the tracker, so check the ZS careers page.",
+  "source": "Intervyo UK consulting tracker",
+  "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
+  "id": "zs-associates-2027-graduate-programme-uk",
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "org": "PA Consulting",
+  "programme": "2027 Graduate Programme (UK)",
+  "zone": "UK / London",
+  "status": "Open",
+  "deadlineNote": "Opened 22 Oct; closing date TBC",
+  "note": "Two roles open, including the Consulting Rotational Programme with growth strategy rotations: https://www.gradcracker.com/hub/401/pa-consulting-group/graduate-job/86826/2027-graduate-consulting-rotational-programme-analyst",
+  "source": "Intervyo UK consulting tracker",
+  "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
+  "id": "pa-consulting-2027-graduate-programme-uk",
+  "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "org": "Newton",
+  "programme": "2027 Graduate Programme (UK)",
+  "zone": "UK / London",
+  "status": "Open",
+  "deadlineNote": "Opened 14 Sep; closing date TBC",
+  "note": "Operations and transformation consulting on client sites across the UK, flexible 2027 start dates.",
+  "source": "Intervyo UK consulting tracker",
+  "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
+  "id": "newton-2027-graduate-programme-uk",
+  "updatedAt": "2026-12-21T08:50:15+01:00"
  }
 ]
