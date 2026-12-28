@@ -2311,27 +2311,27 @@
   "ownership": "100% owned by the French State (delisted in 2023)",
   "description": "France's integrated electricity company and the world's largest nuclear operator, active in generation, transmission/distribution (via Enedis/RTE stakes), supply and energy services. Subsidiaries include EDF power solutions (renewables), Dalkia and Framatome, with major operations in the UK and Italy.",
   "sectors": "Nuclear and hydro power, renewables, networks, energy supply and services",
-  "health": "2025 sales €113.3bn and net income €8.4bn (down from €11.4bn on lower power prices), while French nuclear output rose to 373 TWh and net debt fell €2.9bn. EDF expects 2026 EBITDA about 10% lower; its EPR2 programme (six reactors, estimated at €72.8bn) targets a final investment decision in late 2026 under CEO Bernard Fontana.",
+  "health": "H1 2026 sales were €57.4bn, with EBITDA down to €14.1bn (from €15.5bn) and net income €5.2bn; net financial debt was stable at €51.5bn and French nuclear output rose 8 TWh to 189.9 TWh. EDF expects 2026 EBITDA about 10% below 2025 on lower power prices. In December 2026 it took the final investment decision on six EPR2 reactors (€72.8bn in 2020 euros), conditional on EU approval of a state loan covering 60% of the cost and a ~€100/MWh contract for difference.",
   "news": [
    {
-    "date": "2026-07",
-    "title": "H1 2026 results: higher nuclear output, lower EBITDA on falling prices and heatwaves",
-    "url": "https://www.taiwannews.com.tw/en/news/6412274"
+    "date": "2026-12-23",
+    "title": "Orano and EDF sign contracts worth over €10bn to secure the nuclear fuel cycle beyond 2040",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3427072/0/en/edf-orano-and-edf-secure-the-nuclear-fuel-cycle-beyond-2040.html"
    },
    {
-    "date": "2026-02",
-    "title": "EDF welcomes the new multi-year energy programme (PPE3), including six EPR2 reactors",
-    "url": "https://www.edf.fr/sites/groupe/files/epresspack/12620/CP-EDF-salue-la-publication-de-la-nouvelle-programmation-pluriannuelle-de-lenergie-1.pdf"
+    "date": "2026-12-14",
+    "title": "EDF approves final investment decision for six EPR2 reactors (Penly, Gravelines, Bugey)",
+    "url": "https://www.ans.org/news/2026-12-14/article-8661/"
    },
    {
-    "date": "2026-02",
-    "title": "2025 annual results: strong operational performance, reduced net financial debt",
-    "url": "https://www.edf.fr/en/2025-annual-results"
+    "date": "2026-12-08",
+    "title": "EDF welcomes the sixth Nuclear Policy Council: EPR2 phase 2 (eight more reactors) and NUWARD SMR at Tricastin",
+    "url": "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/edf-welcomes-the-outcomes-of-the-sixth-nuclear-policy-council"
    },
    {
-    "date": "2025-12",
-    "title": "EDF puts the cost of its EPR2 programme at €72.8bn, FID targeted late 2026",
-    "url": "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/edf-shares-its-forecasted-cost-estimate-of-the-epr2-programme-for-eu728bn"
+    "date": "2026-07-31",
+    "title": "H1 2026 results: higher nuclear output, EBITDA down to €14.1bn on lower prices",
+    "url": "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/2026-half-year-results"
    }
   ],
   "recruiting": "EDF hosts several hundred interns every year across all profiles, posted on its EDF Recrute portal with dedicated filters for internships, theses and VIE. VIE assignments last 6 to 24 months abroad and are open to candidates under 29. Subsidiaries (EDF power solutions, Dalkia, Framatome) also recruit interns.",
@@ -2343,9 +2343,13 @@
    "https://www.edf.fr/backend/entreprises/en/the-edf-group/edf-at-a-glance",
    "https://www.taiwannews.com.tw/en/news/6412274",
    "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/edf-shares-its-forecasted-cost-estimate-of-the-epr2-programme-for-eu728bn",
-   "https://www.edf.fr/entreprises/faq-entreprises/contact/nous-rejoindre/comment-acceder-aux-offres-de-stage"
+   "https://www.edf.fr/entreprises/faq-entreprises/contact/nous-rejoindre/comment-acceder-aux-offres-de-stage",
+   "https://www.globenewswire.com/news-release/2026/12/23/3427072/0/en/edf-orano-and-edf-secure-the-nuclear-fuel-cycle-beyond-2040.html",
+   "https://www.ans.org/news/2026-12-14/article-8661/",
+   "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/edf-welcomes-the-outcomes-of-the-sixth-nuclear-policy-council",
+   "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/2026-half-year-results"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "id": "schneider-electric",
@@ -2363,22 +2367,22 @@
   "ownership": "Listed on Euronext Paris (CAC 40), widely held",
   "description": "Global specialist in energy management and industrial automation, selling electrical distribution, data-centre infrastructure, building and grid software. Asia is a major region, with Singapore serving as a key regional hub.",
   "sectors": "Energy management, electrical equipment, data centres, industrial automation, software",
-  "health": "Record 2025 revenue of €40.2bn (+8.9% organic) with an 18.7% adjusted EBITA margin; net income €4.2bn. Growth accelerated in 2026 (Q3 revenue +16.9% organic, guidance raised), and in October 2026 CEO Olivier Blum signed a ~$22.6bn deal to buy US software firm PTC, under the 'Advancing Energy Tech' 2026-2030 plan.",
+  "health": "Record 2025 revenue of €40.2bn (+8.9% organic) with an 18.7% adjusted EBITA margin. Growth accelerated in 2026: 9M revenue reached €32.7bn (+15% organic) and Q3 €11.5bn (+17%), and 2026 guidance was raised to 12-14% organic revenue growth. The all-cash ~$22.6bn PTC deal (announced October 2026) is funded by a ~€6bn share issue plus new debt, with closing expected by Q3 2027 subject to regulatory approvals.",
   "news": [
    {
-    "date": "2026-10",
-    "title": "Record Q3 2026: revenue up 16.9% organically, full-year targets raised again",
-    "url": "https://www.ideal-investisseur.fr/en/stock-news/schneider-electric-revenue-up-16-9-organically-in-third-quarter-adjusted-ebita-target-raised/27273.html"
+    "date": "2026-10-20",
+    "title": "Schneider Electric raises about €6bn in new equity to help fund the PTC acquisition",
+    "url": "https://www.ideal-investisseur.fr/en/stock-news/schneider-electric-raises-approximately-6-billion-euros-in-equity-to-finance-ptc-acquisition/27469.html"
    },
    {
-    "date": "2026-10",
-    "title": "Schneider Electric agrees to acquire PTC for about $22.6bn",
-    "url": "https://latele.ch/articles/schneider-electric-acquiert-ptc-pour-22-6-milliards-de-dollars"
+    "date": "2026-10-17",
+    "title": "Record Q3 2026: revenue €11.5bn, up 17% organically; 2026 targets raised",
+    "url": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/schneider-ups-guidance-quarterly-revenue-jumps-17"
    },
    {
-    "date": "2026-02",
-    "title": "Schneider Electric posts record 2025 revenue of €40.2bn",
-    "url": "https://www.aa.com.tr/en/energy/finance/schneider-electric-posts-record-2025-revenue-of-402b/54970"
+    "date": "2026-10-05",
+    "title": "Schneider Electric agrees to buy PTC for about $22.6bn, its largest-ever acquisition",
+    "url": "https://www.energyconnects.com/news/utilities/2026/october/schneider-expands-in-ai-with-record-23-billion-acquisition/"
    }
   ],
   "recruiting": "Schneider is one of the most active campus recruiters in France, with many 4-6 month internships (strategy, supply chain, finance, data) posted on its careers site and on JobTeaser. It runs a large VIE programme worldwide and graduate/early-career programmes. Head-office roles sit in Rueil-Malmaison and Grenoble.",
@@ -2390,9 +2394,12 @@
    "https://www.aa.com.tr/en/energy/finance/schneider-electric-posts-record-2025-revenue-of-402b/54970",
    "https://latele.ch/articles/schneider-electric-acquiert-ptc-pour-22-6-milliards-de-dollars",
    "https://www.ideal-investisseur.fr/en/stock-news/schneider-electric-revenue-up-16-9-organically-in-third-quarter-adjusted-ebita-target-raised/27273.html",
-   "https://www.jobteaser.com/en/companies/schneider-electric/job-offers"
+   "https://www.jobteaser.com/en/companies/schneider-electric/job-offers",
+   "https://www.ideal-investisseur.fr/en/stock-news/schneider-electric-raises-approximately-6-billion-euros-in-equity-to-finance-ptc-acquisition/27469.html",
+   "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/schneider-ups-guidance-quarterly-revenue-jumps-17",
+   "https://www.energyconnects.com/news/utilities/2026/october/schneider-expands-in-ai-with-record-23-billion-acquisition/"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "id": "air-liquide",
@@ -2409,22 +2416,27 @@
   "ownership": "Listed on Euronext Paris (CAC 40), widely held with a large base of individual shareholders",
   "description": "World leader in industrial and medical gases, technologies and services for industry and healthcare. It is a key player in low-carbon hydrogen, carbon capture and electronics gases.",
   "sectors": "Industrial gases, healthcare, electronics, hydrogen and energy transition",
-  "health": "Record 2025 with revenue of €26.9bn (+2% comparable), operating margin above 20% and recurring net profit above €3.5bn, completing the ADVANCE 2022-2025 plan. Targets +100bp margin in both 2026 and 2027; the ~€3bn DIG Airgas acquisition (South Korea) closed in January 2026, and H1 2026 recurring net profit rose 9.9% excluding currency.",
+  "health": "Record 2025 revenue of €26.9bn closed the ADVANCE plan. 9M 2026 revenue was €21.1bn (+2.8% comparable), with Q3 at €7.26bn (+3.0%), and the group confirmed a +100bp margin improvement for both 2026 and 2027. The BEYOND 2030 plan (October 2026), launched after activist Elliott took a stake, targets ~10% annual recurring EPS growth, more than €40bn of capital allocation and a €4bn buyback.",
   "news": [
+   {
+    "date": "2026-10-29",
+    "title": "Q3 2026: revenue €7.26bn (+3.0% comparable); first €1bn buyback tranche launched",
+    "url": "https://www.webdisclosure.com/press-release/air-liquide-epa-ai-q3-2026-air-liquide-accelerates-driven-by-sales-growth-and-the-launch-of-its-strategic-plan-l6M49P5A7DA"
+   },
+   {
+    "date": "2026-10-05",
+    "title": "Air Liquide launches its BEYOND 2030 plan with €40bn+ capital allocation and a first-ever €4bn share buyback",
+    "url": "https://www.ideal-investisseur.fr/en/stock-news/air-liquide-beyond-plan-with-eur40-billion-capital-allocation-and-eur4-billion-share-buyback/26407.html"
+   },
+   {
+    "date": "2026-08-31",
+    "title": "Activist investor Elliott builds a stake in Air Liquide, pushing for higher margins",
+    "url": "https://semafor.com/article/08/31/2026/elliott-takes-a-stake-in-french-giant-air-liquide"
+   },
    {
     "date": "2026-07",
     "title": "H1 2026 results: second-quarter acceleration and continued margin improvement",
     "url": "https://www.airliquide.com/investors/first-half-2026-results"
-   },
-   {
-    "date": "2026-02",
-    "title": "2025 record performance; Air Liquide confirms growth outlook and new 2027 margin target",
-    "url": "https://www.airliquide.com/group/press-releases-news/2026-02-20/2025-record-performance-and-confident-its-transformation-dynamic-air-liquide-confirms-its-growth"
-   },
-   {
-    "date": "2026-01",
-    "title": "Air Liquide closes ~€3bn DIG Airgas acquisition, becoming leader in South Korea",
-    "url": "https://chemxplore.com/news/air-liquide-h1-results-growth-performance"
    }
   ],
   "recruiting": "Air Liquide posts head-office internships in Paris (e.g. group operations control) and many apprenticeships, plus VIE assignments abroad; it also runs a fresh-graduate programme coordinated from head office. Offers appear on its careers site and on JobTeaser.",
@@ -2435,9 +2447,12 @@
    "https://www.airliquide.com/group/press-releases-news/2026-02-20/2025-record-performance-and-confident-its-transformation-dynamic-air-liquide-confirms-its-growth",
    "https://chemxplore.com/news/air-liquide-h1-results-growth-performance",
    "https://www.airliquide.com/investors/first-half-2026-results",
-   "https://www.jobteaser.com/en/companies/air-liquide/job-offers"
+   "https://www.jobteaser.com/en/companies/air-liquide/job-offers",
+   "https://www.webdisclosure.com/press-release/air-liquide-epa-ai-q3-2026-air-liquide-accelerates-driven-by-sales-growth-and-the-launch-of-its-strategic-plan-l6M49P5A7DA",
+   "https://www.ideal-investisseur.fr/en/stock-news/air-liquide-beyond-plan-with-eur40-billion-capital-allocation-and-eur4-billion-share-buyback/26407.html",
+   "https://semafor.com/article/08/31/2026/elliott-takes-a-stake-in-french-giant-air-liquide"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "id": "saint-gobain",
@@ -2454,27 +2469,27 @@
   "ownership": "Listed on Euronext Paris (CAC 40), widely held",
   "description": "Worldwide leader in light and sustainable construction, designing and distributing materials and solutions for buildings, infrastructure and industry (glass, insulation, plaster, construction chemicals). It has a manufacturing presence in 81 countries.",
   "sectors": "Building materials, construction chemicals, glass and insulation, high-performance materials",
-  "health": "2025 sales were flat at €46.5bn (+2.1% local currencies) with an 11.4% operating margin and net income €2.9bn, closing the Grow & Impact plan. The new 'Lead & Grow' 2026-2030 plan drives bolt-on acquisitions (FOSROC, Cemix, Asia, D.S. Brown); H1 2026 net income fell 13% amid a mixed market.",
+  "health": "2025 sales were flat at €46.5bn (+2.1% in local currencies) with net income of €2.9bn. 9M 2026 sales reached €35.2bn (+1.2% like-for-like), with Q3 improving to +2.5%, and the group targets an EBITDA margin above 15.0% for 2026. Under the 'Lead & Grow' plan it made 17 acquisitions year-to-date by October 2026 (including Xypex, D.S. Brown and Stachema) and sold its Nordic distributor Dahl.",
   "news": [
    {
-    "date": "2026-10",
-    "title": "Saint-Gobain agrees to acquire D.S. Brown, a US infrastructure solutions company",
-    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-15-saint-gobain-met-la-main-sur-ds-brown-company-aux-etats-unis.html"
+    "date": "2026-12-08",
+    "title": "Saint-Gobain completes the acquisition of D.S. Brown, a US specialist in bridge and airport solutions",
+    "url": "https://www.ideal-investisseur.fr/en/stock-news/saint-gobain-completes-the-acquisition-of-d-s-brown-a-u-s-specialist-in-bridges-and-airports/31224.html"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "Saint-Gobain completes the acquisition of Czech concrete admixtures maker Stachema",
+    "url": "https://www.ideal-investisseur.fr/en/stock-news/saint-gobain-completes-the-acquisition-of-czech-company-stachema-a-specialist-in-concrete-admixtures/30628.html"
+   },
+   {
+    "date": "2026-10-27",
+    "title": "Q3 2026 sales: €11.6bn, +2.5% like-for-like, growth in all regions",
+    "url": "https://www.webdisclosure.com/press-release/saint-gobain-epa-sgo-q3-2026-sales-xOBaVbQOaeu"
    },
    {
     "date": "2026-07",
     "title": "H1 2026: earnings down, 2026 outlook confirmed with second-half sales growth expected",
     "url": "https://www.rttnews.com/3673663/saint-gobain-h1-results-down-sees-sales-growth-in-h2-backs-fy26-outlook-stock-up.aspx"
-   },
-   {
-    "date": "2026-07",
-    "title": "Saint-Gobain expands in Asia with acquisitions in Vietnam and Japan",
-    "url": "https://www.finanzwire.com/article/saint-gobain-expands-in-asia-through-strategic-acquisitions-MZ7GkJR23H1"
-   },
-   {
-    "date": "2026-02",
-    "title": "Full-year 2025 results: sales up 2.1% and operating income up 3.8% in local currencies",
-    "url": "https://webdisclosure.com/press-release/saint-gobain-epa-sgo-full-year-2025-results-QArWvqvwUKW"
    }
   ],
   "recruiting": "Saint-Gobain recruits interns, apprentices and VIEs through its JoinUs portal; no prior sector experience is needed and each student gets a mentor. The process is four steps: online application, phone call, one or two interviews, then onboarding. Internships can lead to fixed-term or permanent contracts.",
@@ -2486,9 +2501,12 @@
    "https://saint-gobain.com/en/finance/saint-gobain-figures",
    "https://www.saint-gobain-northamerica.com/pressrelease/new-strategic-plan-lead-grow-saint-gobain-leverages-its-leadership-accelerate-its-profitable-growth",
    "https://www.rttnews.com/3673663/saint-gobain-h1-results-down-sees-sales-growth-in-h2-backs-fy26-outlook-stock-up.aspx",
-   "https://saint-gobain.com/en/students-trainees-work-experience-vie"
+   "https://saint-gobain.com/en/students-trainees-work-experience-vie",
+   "https://www.ideal-investisseur.fr/en/stock-news/saint-gobain-completes-the-acquisition-of-d-s-brown-a-u-s-specialist-in-bridges-and-airports/31224.html",
+   "https://www.ideal-investisseur.fr/en/stock-news/saint-gobain-completes-the-acquisition-of-czech-company-stachema-a-specialist-in-concrete-admixtures/30628.html",
+   "https://www.webdisclosure.com/press-release/saint-gobain-epa-sgo-q3-2026-sales-xOBaVbQOaeu"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "id": "siemens",
@@ -2501,27 +2519,32 @@
   "hq": "Munich, Germany",
   "paris": "Siemens France is headquartered in the La Défense business district (Paris area), with just over 6,000 employees and about €2.4bn revenue in France (FY2024); many Paris-region roles are also posted in Saint-Denis.",
   "founded": "1847",
-  "employees": "About 318,000 (FY2025, continuing operations)",
-  "revenue": "€78.9bn (FY2025, year to Sept.)",
+  "employees": "About 319,000 (30 Sept. 2026)",
+  "revenue": "€83.4bn (FY2026, year to Sept.)",
   "ownership": "Listed on the Frankfurt Stock Exchange (DAX), widely held",
   "description": "German technology group combining industrial automation and software (Digital Industries), smart infrastructure, and rail (Mobility), and majority owner of Siemens Healthineers. It positions itself as a 'ONE Tech Company' focused on digital and AI-driven industrial technology.",
   "sectors": "Industrial automation and software, smart infrastructure, mobility, healthcare",
-  "health": "FY2025 revenue €78.9bn (+5% comparable) and record net income of €10.4bn; the 'ONE Tech Company' programme (Nov 2025) raised the mid-term growth ambition to 6-9%. Record Q3 FY2026 orders led to a raised EPS outlook, and the spin-off of Siemens Healthineers is planned for a shareholder vote in February 2027.",
+  "health": "FY2026 (to Sept.) revenue rose 8% comparable to €83.4bn, and comparable orders jumped 25% to a record €108.2bn (book-to-bill 1.30). Net income was €9.5bn, down from €10.4bn in FY2025, which included a €2.1bn gain on the Innomotics sale. For FY2027 Siemens guides 9-11% comparable revenue growth and EPS pre-PPA of €10.20-10.80, and plans to spin off a 34.1% Healthineers stake to shareholders (separation set for 30 April 2027).",
   "news": [
    {
-    "date": "2026-08",
-    "title": "Siemens reports record third quarter of fiscal 2026 and raises outlook",
-    "url": "https://tedmag.com/siemens-ag-reports-record-third-quarter-raises-outlook/"
+    "date": "2026-12-11",
+    "title": "Siemens sets 30 April 2027 for the Healthineers separation; shareholder votes in February 2027",
+    "url": "https://www.mddionline.com/ivd/siemens-sets-april-2027-date-for-healthineers-separation"
    },
    {
-    "date": "2026-04",
+    "date": "2026-11-12",
+    "title": "Outstanding fiscal 2026: revenue €83.4bn, record orders of €108.2bn; Industrial AI to drive growth",
+    "url": "https://press.siemens.com/global/uk/node/7496"
+   },
+   {
+    "date": "2026-07-20",
+    "title": "Siemens to acquire Precision Innovations to expand AI-powered chip design software",
+    "url": "https://news.siemens.com/pl-pl/siemens-to-acquire-precision-innovations/"
+   },
+   {
+    "date": "2026-04-17",
     "title": "Siemens clarifies timeline for the spin-off of Siemens Healthineers shares",
     "url": "https://press.siemens.com/global/en/pressrelease/siemens-clarifies-timeline-spin-siemens-healthineers-shares"
-   },
-   {
-    "date": "2025-11",
-    "title": "Record FY2025 results; Siemens launches its ONE Tech Company programme",
-    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:4f2a7444-211a-4f8c-b01c-16f4e4cbe3b9/251113-press-release-en.pdf"
    }
   ],
   "recruiting": "Siemens France offers internships, alternance and early-career roles across its Paris-region and industrial sites, and runs the Siemens Graduate Program (including a France production track at Haguenau). Internal consulting arm Advanta also hires interns. Offers are on jobs.siemens.com, filterable by country and experience level.",
@@ -2533,9 +2556,12 @@
    "https://tedmag.com/siemens-ag-reports-record-third-quarter-raises-outlook/",
    "https://press.siemens.com/global/en/pressrelease/siemens-clarifies-timeline-spin-siemens-healthineers-shares",
    "https://assets.new.siemens.com/siemens/assets/api/uuid:0acf997f-a9bb-492d-9d78-19d3ed580ffe/siemens-en-France-PPT-web.pdf",
-   "https://www.siemens.com/fr-fr/company/jobs/early-careers/"
+   "https://www.siemens.com/fr-fr/company/jobs/early-careers/",
+   "https://www.mddionline.com/ivd/siemens-sets-april-2027-date-for-healthineers-separation",
+   "https://press.siemens.com/global/uk/node/7496",
+   "https://news.siemens.com/pl-pl/siemens-to-acquire-precision-innovations/"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "id": "holcim",
@@ -2554,22 +2580,27 @@
   "ownership": "Listed on the SIX Swiss Exchange, widely held",
   "description": "Global leader in innovative and sustainable building materials (cement, aggregates, ready-mix and building solutions), refocused on Europe, Latin America and Asia-Middle-East-Africa after spinning off its North American business in 2025. Its low-carbon ECOPact and ECOPlanet ranges and recycled construction materials are central to its strategy.",
   "sectors": "Cement, aggregates, ready-mix concrete, building solutions, recycled materials",
-  "health": "2025 net sales CHF 15.7bn (+3% LC) and recurring EBIT CHF 2.9bn (+10.3%, margin 18.3%), though reported net income fell to CHF 387m due to a Nigeria divestment effect. Under the 'NextGen Growth 2030' strategy it completed the Xella and Cementos Pacasmayo deals in 2026 and upgraded 2026 guidance after H1.",
+  "health": "2025 net sales were CHF 15.7bn with recurring EBIT of CHF 2.9bn (18.3% margin). In Q3 2026 net sales rose 15.5% to CHF 4.66bn (+5.1% organic) and recurring EBIT 16.8% to CHF 976m (20.9% margin). Holcim raised its 2026 guidance to 10-12% organic recurring EBIT growth with free cash flow of about CHF 2bn, and keeps making bolt-on deals under 'NextGen Growth 2030'.",
   "news": [
+   {
+    "date": "2026-12-15",
+    "title": "Holcim awarded a 15-year Carbon Contract for Difference (up to €1.98bn) for carbon capture at Lägerdorf, Germany",
+    "url": "https://live.deutsche-boerse.com/news/Holcim-awarded-Carbon-Contract-for-Difference-in-Germany-advancing-carbon-capture-at-Laegerdorf-ad9b54bd-0ec0-456c-af32-f35484f6527e"
+   },
+   {
+    "date": "2026-11-05",
+    "title": "Holcim completes acquisition of Australia's Burdett Group (aggregates and recycling)",
+    "url": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/holcim-completes-acquisition-australias-burdett-group"
+   },
+   {
+    "date": "2026-10-23",
+    "title": "Holcim raises 2026 earnings outlook after Q3 recurring EBIT rises 16.8%",
+    "url": "https://www.cemnet.com/News/story/182324/holcim-raises-earnings-outlook-after-stronger-third-quarter.html"
+   },
    {
     "date": "2026-07",
     "title": "Strong H1 2026 with 11.5% organic growth in recurring EBIT; guidance upgraded",
     "url": "https://www.holcim.com/media/media-releases/h1-2026-results"
-   },
-   {
-    "date": "2026-04",
-    "title": "French court finds Lafarge guilty of financing terrorism in Syria",
-    "url": "https://www.aljazeera.com/news/2026/4/13/french-court-rules-cement-giant-lafarge-guilty-of-funding-syrian-terrorism"
-   },
-   {
-    "date": "2026-02",
-    "title": "Holcim FY 2025 results: all targets achieved, NextGen Growth 2030 in full execution",
-    "url": "https://www.holcim.com/sites/holcim/files/docs/27022026-press-finance-holcim-fy-2025-results-en.pdf"
    }
   ],
   "recruiting": "Holcim France advertises CDI, apprenticeship (alternance) and some internship roles across its French sites and Paris-region offices, mainly via its careers site and job boards such as Indeed. Group-level internships and graduate opportunities are listed on holcim.com/careers.",
@@ -2580,9 +2611,13 @@
    "https://www.holcim.com/sites/holcim/files/docs/27022026-press-finance-holcim-fy-2025-results-en.pdf",
    "https://www.holcim.com/media/media-releases/h1-2026-results",
    "https://www.aljazeera.com/news/2026/4/13/french-court-rules-cement-giant-lafarge-guilty-of-funding-syrian-terrorism",
-   "https://fr.indeed.com/cmp/Holcim/jobs"
+   "https://fr.indeed.com/cmp/Holcim/jobs",
+   "https://live.deutsche-boerse.com/news/Holcim-awarded-Carbon-Contract-for-Difference-in-Germany-advancing-carbon-capture-at-Laegerdorf-ad9b54bd-0ec0-456c-af32-f35484f6527e",
+   "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/holcim-completes-acquisition-australias-burdett-group",
+   "https://www.cemnet.com/News/story/182324/holcim-raises-earnings-outlook-after-stronger-third-quarter.html",
+   "https://www.rttnews.com/3702155/holcim-q3-recurring-ebit-net-sales-climb-lifts-fy26-earnings-view-backs-sales-forecast.aspx"
   ],
-  "updatedAt": "2026-10-20T17:56:56+02:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "id": "ferrari",
@@ -6455,5 +6490,439 @@
    "https://groupcareers.singtel.com/job/Intern%2C-Investment-&-Strategy-Sing/1365870766/"
   ],
   "updatedAt": "2026-12-21T08:50:15+01:00"
+ },
+ {
+  "id": "spie",
+  "name": "SPIE",
+  "aliases": [
+   "SPIE SA",
+   "SPIE France",
+   "SPIE Groupe"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Cergy-Pontoise (Val-d'Oise), France",
+  "paris": "Group head office in Cergy-Pontoise (Paris region); SPIE France planned 2,000+ hires in 2026, including 360 in Île-de-France, its largest region.",
+  "founded": "1900",
+  "employees": "~55,000 worldwide (2026 company boilerplate)",
+  "revenue": "€10.38bn (2025), +4.8%; EBITA €793m (7.6% margin)",
+  "ownership": "Listed on Euronext Paris (CAC Mid 60); employee shareholding plan with 27,000+ subscribers in 2026",
+  "description": "European leader in multi-technical services for energy and communications: electrical, mechanical and HVAC engineering, facility management, industrial services and ICT for buildings, industry and energy infrastructure. Grows through a steady stream of bolt-on acquisitions, especially in Germany.",
+  "sectors": "Energy transition and grids, industry, commercial buildings, data centres, ICT, nuclear; about half of revenue aligned with the EU Taxonomy (2025)",
+  "health": "Record 2025: revenue €10.38bn (+4.8%), EBITA €793m (+11.4%) and a 7.6% margin, aiming for 8% and EBITA above €1bn by 2028. In 2026, organic growth picked up to +4.7% in Q3, nine-month revenue reached €8.04bn (+7.0%), and seven bolt-ons added close to €800m of annual revenue. Markus Holzke took over as CEO after the April 2026 AGM.",
+  "news": [
+   {
+    "date": "2026-10-30",
+    "title": "SPIE Q3 2026: revenue up 13.7% (organic +4.7%), 2026 outlook confirmed; seven bolt-ons worth ~€800m announced year to date",
+    "url": "https://menafn.com/1111888589/SPIE-Press-Release-Q3-2026-Results"
+   },
+   {
+    "date": "2026-03-26",
+    "title": "SPIE plans 2,000+ hires in France in 2026, including 600 work-study contracts",
+    "url": "https://www.spie.com/en/news/spie-has-over-2000-jobs-offer-throughout-france-including-600-work-study-programmes"
+   },
+   {
+    "date": "2026-03-25",
+    "title": "SPIE agrees to acquire SGS Industrial Services (~€180m revenue) to grow industrial services in Germany",
+    "url": "https://www.spie.com/en/news/spie-signs-agreement-acquisition-sgs-industrial-services-expanding-industrial-services-germany"
+   },
+   {
+    "date": "2026-03-06",
+    "title": "SPIE 2025 results: record 7.6% EBITA margin; Markus Holzke to succeed Gauthier Louette as CEO",
+    "url": "https://www.spie.com/en/news/2025-full-year-results"
+   }
+  ],
+  "recruiting": "Hiring is mostly technical (technicians, project and site managers) through spie-job.com, plus 600 work-study contracts in France in 2026. Head-office roles such as the Business & Strategy Analyst CDD and M&A Analyst CDI support a very active bolt-on acquisition programme.",
+  "tinoAngle": "With seven acquisitions in 2026 alone, SPIE's M&A and strategy teams constantly screen and integrate targets, so your import/export and commercial background plus your industrial-waste project would help you read the industrial-services businesses it buys.",
+  "careersUrl": "https://www.spie-job.com",
+  "website": "https://www.spie.com",
+  "sources": [
+   "https://www.spie.com/en/news/2025-full-year-results",
+   "https://menafn.com/1111888589/SPIE-Press-Release-Q3-2026-Results",
+   "https://www.spie.com/en/news/spie-signs-agreement-acquisition-sgs-industrial-services-expanding-industrial-services-germany",
+   "https://www.spie.com/en/news/spie-has-over-2000-jobs-offer-throughout-france-including-600-work-study-programmes",
+   "https://www.easybourse.com/international/news/1527749/spie-veut-recruter-pour-plus-2-000-postes-en-france-en-2026.html",
+   "https://wikiwand.com/EN/SPIE_SA"
+  ],
+  "updatedAt": "2026-12-28T09:00:00+01:00"
+ },
+ {
+  "id": "frame",
+  "name": "Frame",
+  "aliases": [
+   "FRAME",
+   "Frame Advisory",
+   "Frame Conseil"
+  ],
+  "type": "Strategy consulting – Tier 2",
+  "hq": "104 rue Réaumur, 75002 Paris, France",
+  "paris": "Single office in Paris 2e. Clients are mainly large financial institutions in Paris, with occasional work in the regions or abroad.",
+  "founded": "2022",
+  "employees": "~30 (Welcome to the Jungle); the firm's site cites ~20 consultants including 4 partners",
+  "revenue": "~€4m (per Welcome to the Jungle; year not stated)",
+  "ownership": "Private, partner-owned (founded by experienced partners)",
+  "description": "Young boutique offering strategy and management consulting to financial institutions: strategic positioning, impact analysis and implementation, plus client surveys, opinion studies and market intelligence. It regularly publishes studies on topics like Gen Z banking, generative AI as a competitive advantage, sustainable savings, the EU Digital ID Wallet and FiDA open-finance regulation.",
+  "sectors": "Financial services only: retail and private banking, asset management and securities services, life insurance and savings, fintech/open banking, sustainable finance",
+  "health": "Not disclosed beyond ~€4m revenue and ~30 staff (Welcome to the Jungle, year not stated). The firm is hiring junior and senior consultants and an end-of-studies intern in Paris, which suggests it is growing.",
+  "news": [],
+  "recruiting": "Openings for junior and senior consultants (CDI) and an end-of-studies intern in Strategy & Management, posted on Welcome to the Jungle. The process is three interviews. Juniors report directly to the partners and also help write the firm's studies and with internal functions (HR, recruiting, communications).",
+  "tinoAngle": "Your strategy-consulting master's and AI-strategy interest fit Frame's research work (for example its study on generative AI as a competitive advantage), and in a ~30-person boutique you would work directly with the four partners.",
+  "careersUrl": "https://www.frame-advisory.com/recrutement",
+  "website": "https://www.frame-advisory.com",
+  "sources": [
+   "https://www.welcometothejungle.com/fr/companies/frame/jobs/consultant-junior-en-strategie-et-management_paris",
+   "https://www.frame-advisory.com/",
+   "https://www.frame-advisory.com/equipe",
+   "https://www.frame-advisory.com/recrutement",
+   "https://beta.motherbase.ai/startup/177311-frame"
+  ],
+  "updatedAt": "2026-12-28T09:00:00+01:00"
+ },
+ {
+  "id": "amazon",
+  "name": "Amazon",
+  "aliases": [
+   "Amazon.com",
+   "Amazon UK",
+   "Amazon France",
+   "AWS",
+   "Amazon Web Services"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Seattle, Washington, United States",
+  "paris": "25,000+ permanent employees and 35+ logistics sites in France (2026). In May 2026 Amazon announced €15bn+ of investment in France for 2026-2028, creating 7,000+ permanent jobs. UK corporate HQ in East London (Hackney); 75,000+ UK staff.",
+  "founded": "1994",
+  "employees": "~1,576,000 worldwide (31 Dec 2025)",
+  "revenue": "$716.9bn net sales (2025), +12%; operating income $80.0bn",
+  "ownership": "Listed on Nasdaq (AMZN)",
+  "description": "Global e-commerce, cloud (AWS), advertising, devices and media group. Business Analyst teams across retail, operations and AWS use data (SQL, Excel/VBA, BI) to drive business decisions.",
+  "sectors": "E-commerce and retail, logistics, cloud computing and AI (AWS), advertising, streaming/media, devices",
+  "health": "2025 net sales of $716.9bn (+12%), with AWS at $128.7bn (+20%). In Q3 2026 sales were $201.9bn (+12%), AWS grew 39% and the operating margin hit a record 13.9%. Capex of ~$220bn is planned for 2026, mostly for AI, and about 30,000 corporate roles were cut between Oct 2025 and Jan 2026.",
+  "news": [
+   {
+    "date": "2026-10-29",
+    "title": "Amazon Q3 2026: sales $201.9bn (+12%), AWS +39%, record 13.9% operating margin; ~$220bn capex planned for 2026",
+    "url": "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report"
+   },
+   {
+    "date": "2026-06-04",
+    "title": "Amazon announces €10bn+ European investment in logistics and robotics, supporting 25,000 additional jobs",
+    "url": "https://fr.euronews.com/2026/06/04/amazon-investit-10-milliards-deuros-en-europe-25-000-emplois-et-robots-dentrepot"
+   },
+   {
+    "date": "2026-05-05",
+    "title": "Amazon to invest €15bn+ in France over 2026-2028, creating 7,000+ permanent jobs",
+    "url": "https://www.aboutamazon.eu/news/job-creation-and-investment/amazon-announces-plans-to-invest-more-than-15-billion-in-france-creating-more-than-7-000-permanent-jobs"
+   },
+   {
+    "date": "2026-01-29",
+    "title": "Amazon confirms 16,000 corporate job cuts, completing ~30,000 reductions since October 2025",
+    "url": "https://bdnews24.com/business/5d7bfdcbcfb6"
+   }
+  ],
+  "recruiting": "The 2027 Business Analyst internship runs 3, 6 or 12 months in London (flexible start March-September 2027) or 6 months in Manchester. Applications are rolling, for penultimate- or final-year students with C1 English, advanced Excel and SQL. Strong interns can be considered for a graduate role.",
+  "tinoAngle": "Your logistics and import/export internship gives you real context for Amazon's operations data.",
+  "careersUrl": "https://www.amazon.jobs",
+  "website": "https://www.aboutamazon.com",
+  "sources": [
+   "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+   "https://aboutamazon.com/news/company-news/amazon-earnings-q4-2025-report",
+   "https://stockanalysis.com/stocks/amzn/employees/",
+   "https://www.aboutamazon.eu/news/job-creation-and-investment/amazon-announces-plans-to-invest-more-than-15-billion-in-france-creating-more-than-7-000-permanent-jobs",
+   "https://www.aboutamazon.co.uk/news/job-creation-and-investment/amazon-40-billion-uk-investment",
+   "https://fr.euronews.com/2026/06/04/amazon-investit-10-milliards-deuros-en-europe-25-000-emplois-et-robots-dentrepot",
+   "https://bdnews24.com/business/5d7bfdcbcfb6",
+   "https://stockanalysis.com/stocks/amzn/company/",
+   "https://www.brightnetwork.co.uk/graduate-jobs/amazon/business-analyst-internship-3-6-and-12-months-2027"
+  ],
+  "updatedAt": "2026-12-28T09:00:00+01:00"
+ },
+ {
+  "id": "sap",
+  "name": "SAP",
+  "aliases": [
+   "SAP SE",
+   "SAP Labs",
+   "SAP Labs East Asia",
+   "SAP Labs Singapore",
+   "SAP France"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Walldorf, Germany",
+  "paris": "SAP France is based in Levallois-Perret (Paris area). SAP Labs France has R&D sites in Mougins (main site), Levallois-Perret and Caen. In Dec 2026 SAP entered exclusive talks to buy Paris-based AI planning start-up Pigment.",
+  "founded": "1972",
+  "employees": "~111,400 headcount / 110,650 FTE worldwide (end 2025), of which ~32,000 in Asia Pacific Japan",
+  "revenue": "€36.8bn total revenue (2025), +8%; cloud revenue €21.0bn (+23%)",
+  "ownership": "Listed on Frankfurt Stock Exchange and NYSE (SAP)",
+  "description": "Europe's largest software company, providing enterprise software (ERP, finance, supply chain, HR, procurement), moving fast to cloud and 'Business AI' under its Autonomous Enterprise strategy (Joule agents, Business Data Cloud). SAP Labs East Asia in Singapore is part of the global SAP Labs R&D network.",
+  "sectors": "Enterprise software, cloud ERP, business AI and data platforms; serves all industries",
+  "health": "2025 revenue of €36.8bn (+8%) and cloud revenue of €21.0bn (+23%), with total cloud backlog up 30% to €77bn. In Q3 2026 total revenue grew 13% and passed €10bn in a quarter for the first time, cloud grew 26%, and non-IFRS operating profit rose 18%. SAP keeps buying AI companies: Dremio and Prior Labs (2026), and Pigment (talks announced Dec 2026, ~$3bn reported).",
+  "news": [
+   {
+    "date": "2026-12-22",
+    "title": "SAP enters exclusive talks to acquire Paris-based AI planning start-up Pigment (~$3bn reported)",
+    "url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/"
+   },
+   {
+    "date": "2026-10-21",
+    "title": "SAP Q3 2026: revenue +13%, above €10bn in a quarter for the first time; cloud +26%",
+    "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/"
+   },
+   {
+    "date": "2026-05-04",
+    "title": "SAP to acquire data-lakehouse company Dremio to power agentic AI on Business Data Cloud",
+    "url": "https://news.sap.com/2026/05/sap-to-acquire-dremio/"
+   },
+   {
+    "date": "2026-01-29",
+    "title": "SAP FY2025: revenue €36.8bn (+8%), cloud backlog up 30% to €77bn",
+    "url": "https://www.computerweekly.com/news/366637898/SAP-overcomes-rough-start-to-post-8-growth"
+   }
+  ],
+  "recruiting": "SAP Labs East Asia hires Strategy & Operations interns for 6-12 months (current posting: January to June 2027, onsite at Mapletree Business City), preferring candidates with full Singapore work rights. Interns join the SAP Next Gen community with mentoring. The general process is application, review, interviews/assessments, then offer.",
+  "tinoAngle": "Your six months in Singapore and your AI-strategy interest fit the Strategy & Operations internship, where you would support the SAP Labs East Asia leadership team on location strategy while SAP pushes into agentic AI.",
+  "careersUrl": "https://jobs.sap.com",
+  "website": "https://www.sap.com",
+  "sources": [
+   "https://www.nasdaq.com/press-release/sap-quarterly-statement-q4-2025-2026-01-29",
+   "https://www.computerweekly.com/news/366637898/SAP-overcomes-rough-start-to-post-8-growth",
+   "https://news.sap.com/2026/10/sap-announces-q3-2026-results/",
+   "https://www.sap.com/integrated-reports/2025/en/datahub/social-data.html",
+   "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+   "https://news.sap.com/2026/05/sap-to-acquire-dremio/",
+   "https://jobs.sap.com/en/jobs/744000162019379/strategy-operations-intern-sap-labs-east-asia-singapore-january-to-june-2027/",
+   "https://jobs.sap.com/key/internship-singapore.html",
+   "https://www.lejournaldesentreprises.com/entreprise/sap-labs-france",
+   "https://stockanalysis.com/stocks/sap/company"
+  ],
+  "updatedAt": "2026-12-28T09:00:00+01:00"
+ },
+ {
+  "id": "sodexo",
+  "name": "Sodexo",
+  "aliases": [
+   "Sodexo SA",
+   "Sodexo France",
+   "Sodexo Live!",
+   "Sodexo Group"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Issy-les-Moulineaux (Hauts-de-Seine), France",
+  "paris": "Group head office in Issy-les-Moulineaux, just outside Paris, which hosts the Group Sustainability team offering the internship. France is one of the regions with its own CEO on the Global Executive Team (2026).",
+  "founded": "1966 (Marseille, by Pierre Bellon)",
+  "employees": "~443,000 in 43 countries (31 Aug 2026)",
+  "revenue": "€24.0bn (fiscal 2026, to Aug 2026), organic growth +2.0%; underlying operating margin 3.4%",
+  "ownership": "Listed on Euronext Paris; Bellon family is the reference shareholder (Nathalie Bellon-Szabo chairs the Board since Dec 2026)",
+  "description": "World leader in food services and facilities management for companies, schools and universities, hospitals, senior living, sports and events (Sodexo Live!). Its sustainability roadmap, Better Tomorrow 2028, targets a 50% cut in food waste through its WasteWatch programme and net zero by 2040.",
+  "sectors": "Food services, facilities management, healthcare and education catering, corporate services, sports and leisure hospitality",
+  "health": "Under a reset: fiscal 2026 revenue was €24.0bn (-0.5% reported, +2.0% organic), the underlying margin fell to 3.4% from 4.7%, and net profit dropped to €304m from €695m. CEO Thierry Delaporte launched the Shift & Grow 2030 plan in Jul 2026, targeting organic growth above 5% and a margin above 5% by fiscal 2030, with ~€1bn of one-off investment.",
+  "news": [
+   {
+    "date": "2026-12-16",
+    "title": "Sodexo AGM: Nathalie Bellon-Szabo succeeds Sophie Bellon as Chairwoman; €1.74 dividend approved",
+    "url": "https://www.placera.se/pressmeddelanden/sodexo-combined-shareholders-meeting-of-december-16-2026-20261216"
+   },
+   {
+    "date": "2026-10-23",
+    "title": "Sodexo fiscal 2026 results: organic growth +2.0%, underlying margin 3.4%; fiscal 2027 outlook confirmed",
+    "url": "https://mfn.se/all/a/sodexo-s-a/sodexo-fiscal-2026-results-organic-growth-above-guidance-fiscal-2027-outlook-confirmed-74ff39a8"
+   },
+   {
+    "date": "2026-07-16",
+    "title": "Sodexo launches 'Shift & Grow 2030' growth acceleration plan",
+    "url": "https://sodexo.com/news/newsroom/2026/sodexo-launches-2030-growth-acceleration-plan"
+   },
+   {
+    "date": "2026-02-19",
+    "title": "CEO Thierry Delaporte announces a leaner Global Executive Team",
+    "url": "https://www.sodexo.com/news/newsroom/2026/New-Global-Executive-Team"
+   }
+  ],
+  "recruiting": "Group head-office functions (Sustainability, Finance, Communications) recruit master's-level interns and apprentices year-round, often 'as soon as possible', through job boards such as Wizbii and JobTeaser. The sustainability internship asks for a master's student with fluent English and knowledge of CSR frameworks (ISO, SDGs, EcoVadis).",
+  "tinoAngle": "Your AFOCO project on industrial ash recovery is direct proof of waste-valorisation skills for the Group Sustainability team, which rolls out waste-reduction and WasteWatch projects across sites, and your hospitality months in Australia mean you know Sodexo's frontline world.",
+  "careersUrl": "https://careers.smartrecruiters.com/Sodexo/",
+  "website": "https://www.sodexo.com",
+  "sources": [
+   "https://mfn.se/all/a/sodexo-s-a/sodexo-fiscal-2026-results-organic-growth-above-guidance-fiscal-2027-outlook-confirmed-74ff39a8",
+   "https://www.placera.se/pressmeddelanden/sodexo-combined-shareholders-meeting-of-december-16-2026-20261216",
+   "https://sodexo.com/news/newsroom/2026/sodexo-launches-2030-growth-acceleration-plan",
+   "https://www.sodexo.com/news/newsroom/2026/New-Global-Executive-Team",
+   "https://www.sodexo.com/news/newsroom/2025/launch-of-better-tomorrow-2028",
+   "https://en.wizbii.com/company/stage/job/internship-stage-sustainability-operation-process-improvement"
+  ],
+  "updatedAt": "2026-12-28T09:00:00+01:00"
+ },
+ {
+  "id": "rwe",
+  "name": "RWE",
+  "aliases": [
+   "RWE AG",
+   "RWE Supply & Trading",
+   "RWE Renouvelables France",
+   "RWE Generation"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Essen, Germany",
+  "paris": "RWE Renouvelables France develops onshore wind and solar projects from its office in Clichy (Hauts-de-Seine, next to Paris); it became a 'société à mission' in 2023 and hires interns in Paris for wind/solar project development.",
+  "founded": "1898",
+  "employees": "20,120 FTE (end 2025)",
+  "revenue": "€17.6bn external revenue (2025); adjusted EBITDA €5.1bn",
+  "ownership": "Listed on Frankfurt Stock Exchange (DAX)",
+  "description": "One of Europe's largest power generators and a global leader in offshore wind, also active in onshore wind, solar, batteries, flexible gas plants and energy trading (RWE Supply & Trading). It plans to grow from 48.9 GW of installed capacity (end 2025) to ~65 GW by 2031.",
+  "sectors": "Power generation, offshore/onshore wind, solar, battery storage, hydrogen-ready gas, energy trading",
+  "health": "2025 adjusted EBITDA was €5.1bn and adjusted net income €1.8bn, with €35bn of net investment planned for 2026-2031. Nine-month 2026 adjusted EBITDA rose 35% to €4.6bn, with full-year results expected at the upper end of the €5.75-6.35bn guidance range. Net debt stood at €17.0bn in Sept 2026.",
+  "news": [
+   {
+    "date": "2026-12-04",
+    "title": "RWE starts building a hydrogen-ready gas plant at Weisweiler, the first project from Germany's capacity tender",
+    "url": "https://energynews.pro/en/rwe-starts-building-hydrogen-ready-gas-fired-power-plant-at-weisweiler"
+   },
+   {
+    "date": "2026-11-11",
+    "title": "RWE and KKR reach financial close on 2.8 GW Vanguard West & East UK offshore wind (~£12bn)",
+    "url": "https://www.offshorewind.biz/2026/11/11/rwe-and-kkr-reach-financial-close-for-28-gw-uk-offshore-wind-projects"
+   },
+   {
+    "date": "2026-11-11",
+    "title": "RWE 9M 2026: adjusted EBITDA +35% to €4.6bn; strong full year expected",
+    "url": "https://www.rwe.com/en/press/rwe-ag/2026-11-11-rwe-delivers-an-excellent-earnings-performance-in-the-first-three-quarters/"
+   },
+   {
+    "date": "2026-03-12",
+    "title": "RWE FY2025: adjusted EBITDA €5.1bn; €35bn net investment plan to 2031",
+    "url": "https://www.rwe.com/en/press/rwe-ag/2026-03-12-rwe-delivers-strong-financial-performance/"
+   }
+  ],
+  "recruiting": "The Business Transformation & Strategy Graduate Programme lasts 24 months with four 6-month rotations (strategy and new business, transformation, sustainability, project management and more), starting Sept 2027. Base locations are Essen, Swindon, Chicago or Singapore. Selection is an online test, screening, a video interview and an assessment centre; the Essen window runs 12 Jan to 11 Feb 2027.",
+  "tinoAngle": "This programme matches your corporate-strategy goal and your energy and sustainability interests, and its Singapore and Essen bases fit your mobility.",
+  "careersUrl": "https://www.rwe.com/en/rwe-careers-portal/early-careers/graduate-programmes/business-transformation-and-strategy-graduate-programme/",
+  "website": "https://www.rwe.com",
+  "sources": [
+   "https://www.rwe.com/en/press/rwe-ag/2026-03-12-rwe-delivers-strong-financial-performance/",
+   "https://www.rwe.com/en/press/rwe-ag/2026-11-11-rwe-delivers-an-excellent-earnings-performance-in-the-first-three-quarters/",
+   "https://www.rwe.com/en/rwe-annual-report-2025",
+   "https://www.offshorewind.biz/2026/11/11/rwe-and-kkr-reach-financial-close-for-28-gw-uk-offshore-wind-projects",
+   "https://energynews.pro/en/rwe-starts-building-hydrogen-ready-gas-fired-power-plant-at-weisweiler",
+   "https://www.rwe.com/en/rwe-careers-portal/early-careers/graduate-programmes/business-transformation-and-strategy-graduate-programme/",
+   "https://fr.rwe.com/en/rwe-renouvelables-france"
+  ],
+  "updatedAt": "2026-12-28T09:00:00+01:00"
+ },
+ {
+  "id": "eiffage",
+  "name": "Eiffage",
+  "aliases": [
+   "Eiffage SA",
+   "Eiffage Énergie Systèmes",
+   "Eiffage Energie Systemes",
+   "Eiffage Construction",
+   "Eiffage Infrastructures"
+  ],
+  "type": "Company (in-house)",
+  "hq": "Vélizy-Villacoublay (Yvelines), France",
+  "paris": "Headquartered in Vélizy-Villacoublay in the Paris region, with France as its core market. Eiffage Énergie Systèmes, its energy-services arm, recruits interns and graduates there.",
+  "founded": "1992 (Fougerolle–SAE merger; group roots date to 1844)",
+  "employees": "~84,400 (end 2024); Eiffage Énergie Systèmes ~37,700 (end 2024)",
+  "revenue": "€25.3bn (2025), +8.0%; Energy Systems €8.1bn",
+  "ownership": "Listed on Euronext Paris; employees are the main shareholder with 21.4% of capital (~80% of staff are shareholders)",
+  "description": "France's third-largest construction and concessions group: construction and real estate, infrastructure, energy systems (electrical, industrial, HVAC engineering) and concessions (APRR/AREA motorways, 27.66% of Getlink). Eiffage Énergie Systèmes grows largely through bolt-on acquisitions across Europe.",
+  "sectors": "Construction, civil engineering, energy and electrical systems, motorway and infrastructure concessions, real estate",
+  "health": "2025 revenue was €25.3bn (+8%), operating profit €2.6bn (10.3% margin) and net profit €1.02bn, with a €29.9bn order book. Energy Systems grew 11.8% to €8.1bn, and its order book reached €9.5bn in Sept 2026 (+7%). One risk: France's 2027 draft budget would raise the motorway tax, costing about €210m of operating profit (2025 basis).",
+  "news": [
+   {
+    "date": "2026-11-12",
+    "title": "Eiffage Q3 2026: revenue €6.6bn (+3.3%), Energy Systems order book €9.5bn (+7%); warns on motorway tax in 2027 budget",
+    "url": "https://www.batiweb.com/actualites/conjoncture/eiffage-resultats-chiffre-affaires-t3-2026-49602"
+   },
+   {
+    "date": "2026-07-06",
+    "title": "Eiffage acquires 80% of Luxembourg's Baatz group (civil engineering, materials recycling)",
+    "url": "https://www.eiffage.com/en/media/news/eiffage-strengthens-its-presence-in-luxembourg-with-the-acquisition-of-the-baatz-groups-contracting-entities"
+   },
+   {
+    "date": "2026-03-31",
+    "title": "Eiffage publishes its 2025 Universal Registration Document: strategy centred on Europe",
+    "url": "https://www.eiffage.com/en/media/news/eiffage-publishes-its-2025-universal-registration-document"
+   },
+   {
+    "date": "2026-02-25",
+    "title": "Eiffage 2025 results: revenue €25.3bn (+8%), net profit €1.02bn, Energy Systems +11.8%",
+    "url": "https://webdisclosure.com/press-release/eiffage-epa-fgr-2025-annual-results-Eug8yVz2VMU"
+   }
+  ],
+  "recruiting": "Eiffage recruits through internships, work-study, VIE placements and graduate programmes, including the three-year IMPACT Graduate Program at Eiffage Énergie Systèmes (first cohort Dec 2025). It is present at campus forums (Polytechnique, CentraleSupélec, ESTP) and runs the Eco Skills Challenge for students.",
+  "tinoAngle": "Eiffage Énergie Systèmes buys several companies a year across Europe (three in early 2026 alone), so the M&A/due-diligence internship would show you corporate development first-hand.",
+  "careersUrl": "https://jobs.eiffage.com",
+  "website": "https://www.eiffage.com",
+  "sources": [
+   "https://webdisclosure.com/press-release/eiffage-epa-fgr-2025-annual-results-Eug8yVz2VMU",
+   "https://www.batiweb.com/actualites/conjoncture/eiffage-resultats-chiffre-affaires-t3-2026-49602",
+   "https://www.eiffage.com/en/media/news/eiffage-strengthens-its-presence-in-luxembourg-with-the-acquisition-of-the-baatz-groups-contracting-entities",
+   "https://www.eiffage.com/en/media/news/eiffage-publishes-its-2025-universal-registration-document",
+   "https://www.eiffage.com/files/live/sites/eiffagev2/files/M%c3%a9dias/Publication/2025-essentials-e-accessible-version",
+   "https://stockanalysis.com/quote/epa/FGR/company/",
+   "https://wikiwand.com/en/Eiffage",
+   "https://www.eiffageenergiesystemes.com/newsroom/news/eiffage-energie-systemes-welcomes-the-first-cohort-of-its-impact-graduate-program",
+   "https://jobs.eiffage.com/en/students-and-graduates/eiffage-reaches-out-to-schools-and-universities"
+  ],
+  "updatedAt": "2026-12-28T09:00:00+01:00"
+ },
+ {
+  "id": "jde-peet-s",
+  "name": "JDE Peet's",
+  "aliases": [
+   "JDE Peets",
+   "JDE Peet's France",
+   "Jacobs Douwe Egberts",
+   "JDE",
+   "Global Coffee Co."
+  ],
+  "type": "Company (in-house)",
+  "hq": "Amsterdam, Netherlands (results released from Amsterdam)",
+  "paris": "French entity Jacobs Douwe Egberts FR is based in Paris (6e). Its only French factory, in Andrézieux-Bouthéon (Loire), has ~500 staff and ~€300m invested since 2015, and makes mostly L'OR capsules.",
+  "founded": "1753 (company heritage per JDE careers site)",
+  "employees": "21,000+ (2025)",
+  "revenue": "€9.92bn (2025), +12.3% reported, +15.3% organic",
+  "ownership": "Owned by Keurig Dr Pepper since April 2026 (delisted from Euronext Amsterdam); to become part of the separately listed Global Coffee Co., planned for early 2027",
+  "description": "Pure-play coffee company with brands including L'OR, Jacobs, Peet's, Douwe Egberts, Senseo and Tassimo, sold in 100+ markets through retail and out-of-home channels. Being combined with Keurig into 'Global Coffee Co.' (~$16bn revenue, 25,000+ employees).",
+  "sectors": "FMCG: coffee and tea (capsules, roast & ground, soluble, ready-to-drink, away-from-home)",
+  "health": "2025 sales reached €9.92bn (+15.3% organic, driven by price as coffee costs hit records) and adjusted EBIT €1.30bn. Keurig Dr Pepper completed the takeover in April 2026, and Russ Torres (ex-Kimberly-Clark) is lined up as CEO of the future Global Coffee Co. ahead of the early-2027 separation.",
+  "news": [
+   {
+    "date": "2026-11-30",
+    "title": "Keurig Dr Pepper adds four independent directors ahead of split into Beverage Co. and Global Coffee Co. (early 2027)",
+    "url": "https://finviz.com/news/427929/keurig-dr-pepper-announces-four-new-independent-directors"
+   },
+   {
+    "date": "2026-10-01",
+    "title": "KDP names Russ Torres to lead the coffee unit and become CEO of Global Coffee Co.",
+    "url": "https://dailycoffeenews.com/2026/10/01/keurig-dr-pepper-taps-new-head-for-global-coffee-co-russ-torres/"
+   },
+   {
+    "date": "2026-06-23",
+    "title": "KDP leadership update: JDE Peet's CEO Rafa Oliveira to leave; separation targeted for early 2027",
+    "url": "https://www.keurigdrpepper.com/keurig-dr-pepper-announces-leadership-updates/"
+   },
+   {
+    "date": "2026-04-01",
+    "title": "Keurig Dr Pepper completes acquisition of JDE Peet's (96.22% of shares tendered)",
+    "url": "https://www.retaildetail.eu/news/food/keurig-dr-pepper-completes-acquisition-of-jde-peets-and-appoints-ceo/"
+   }
+  ],
+  "recruiting": "The Global Management Trainee Program is a 12-month programme with rotations across functions and markets, starting Sept 2027. It is open to bachelor's/master's graduates with at most 2 years of experience, fluent English and global mobility. Applications for the 2027 intake are now listed as closed on the global page, so check the France posting quickly.",
+  "tinoAngle": "Your mobility across Singapore, Madrid and Australia matches the programme's 'globally mobile' requirement, and joining as the company is spun into Global Coffee Co.",
+  "careersUrl": "https://jdepeets.com/careers/global-management-trainee-program/",
+  "website": "https://www.jdepeets.com",
+  "sources": [
+   "https://www.jdepeets.com/news-container/jde-peets-reports-full-year-results-2025-3243158/",
+   "https://www.retaildetail.eu/news/food/keurig-dr-pepper-completes-acquisition-of-jde-peets-and-appoints-ceo/",
+   "https://www.keurigdrpepper.com/keurig-dr-pepper-announces-leadership-updates/",
+   "https://dailycoffeenews.com/2026/10/01/keurig-dr-pepper-taps-new-head-for-global-coffee-co-russ-torres/",
+   "https://finviz.com/news/427929/keurig-dr-pepper-announces-four-new-independent-directors",
+   "https://www.mediapost.com/publications/article/410255/keurig-dr-pepper-shares-updates-for-plan-to-split.html",
+   "https://www.lejournaldesentreprises.com/article/jde-peets-poursuit-la-montee-en-puissance-de-son-usine-dans-la-loire-2105277",
+   "https://careers-fr.jdepeets.com/",
+   "https://jdepeets.com/careers/global-management-trainee-program/"
+  ],
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  }
 ]

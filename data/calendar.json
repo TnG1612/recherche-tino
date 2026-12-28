@@ -3,36 +3,24 @@
   "org": "EY-Parthenon",
   "programme": "2027 Graduate Programmes (UK, 12 programmes)",
   "zone": "UK / London",
-  "status": "Open",
-  "note": "Closing date to work to: 26 Dec 2026 (Targetjobs, page updated 27 Nov; it could not be loaded on 21 Dec). Gradcracker shows the deadline as 'Ongoing' and Intervyo still lists the 12 programmes as Open. EY says roles close once filled, so apply before Christmas. Start September 2027 (London, Manchester, Birmingham, Glasgow, Belfast, Bristol).",
+  "status": "Closed",
+  "note": "The Targetjobs listing gave 26 Dec as its closing date, but Intervyo still shows the programmes Open with no closing date (27 Dec) and EY says UK programmes recruit until filled: check ey.com before ruling it out.",
   "source": "Targetjobs",
   "url": "https://targetjobs.co.uk/jobs/ey-parthenon-graduate-programmes-september-2027-intake-248721",
   "id": "ey-parthenon-2027-graduate-programmes-uk-12-programmes",
-  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "updatedAt": "2026-12-28T09:00:00+01:00",
   "deadline": "2026-12-26"
- },
- {
-  "org": "OC&C",
-  "programme": "Associate Consultant 2027-28 (London)",
-  "zone": "UK / London",
-  "status": "Closed",
-  "deadline": "2026-11-01",
-  "note": "Closed on 1 Nov (Intervyo, checked 21 Dec). The OC&C London Associate Consultant Summer Internship 2027 is open until 4 Jan 2027.",
-  "source": "Intervyo UK consulting tracker",
-  "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
-  "id": "oc-c-associate-consultant-2027-28-london",
-  "updatedAt": "2026-12-21T08:50:15+01:00"
  },
  {
   "org": "Accenture Strategy",
   "programme": "2027-28 Strategy Graduate Programme (London)",
   "zone": "UK / London",
   "status": "Open",
-  "deadlineNote": "No fixed deadline; Intervyo still flags it as closed but unconfirmed (21 Dec)",
+  "deadlineNote": "No fixed deadline; Intervyo still flags it as closed but unconfirmed (27 Dec)",
   "source": "Targetjobs + Intervyo UK consulting tracker",
   "url": "https://targetjobs.co.uk/jobs/strategy-graduate-programme-2027-2028-249523",
   "id": "accenture-strategy-2027-28-strategy-graduate-programme-london",
-  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "updatedAt": "2026-12-28T09:00:00+01:00",
   "note": "WARNING (21 Dec): Intervyo still shows 'Closed, not confirmed' and says Accenture's own careers page showed nothing open at its last check. Targetjobs shows no closing notice: Accenture closes once it has enough applications. Check the status of your application on the Accenture portal. One location per year; start dates Sep 2027 to Aug 2028, first come, first served."
  },
  {
@@ -43,32 +31,20 @@
   "source": "PwC UK careers",
   "url": "https://www.pwc.co.uk/careers/early-careers/graduate/strategy.html",
   "id": "strategy-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "updatedAt": "2026-12-28T09:00:00+01:00",
   "note": "Closed on 18 Nov (Intervyo, checked 21 Dec). The Strategy& 2027 Summer Internship is still open there (closing TBC), but it targets penultimate-year students.",
   "deadline": "2026-11-18"
- },
- {
-  "org": "Kearney",
-  "programme": "2027 Graduate Programme (UK)",
-  "zone": "UK / London",
-  "status": "Closed",
-  "source": "Intervyo UK consulting tracker",
-  "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
-  "id": "kearney-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-21T08:50:15+01:00",
-  "deadline": "2026-10-27",
-  "note": "Closed on 27 Oct (Intervyo, checked 21 Dec)."
  },
  {
   "org": "Simon-Kucher",
   "programme": "2027 Graduate Programme (UK)",
   "zone": "UK / London",
   "status": "Not open yet",
-  "deadlineNote": "TBC: Intervyo still shows no opening or closing date (21 Dec)",
+  "deadlineNote": "TBC: Intervyo still shows no opening or closing date (27 Dec)",
   "source": "Intervyo UK consulting tracker",
   "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
   "id": "simon-kucher-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "updatedAt": "2026-12-28T09:00:00+01:00",
   "note": "Still no UK 2027 graduate listing on 14 Dec (Intervyo dates TBC; no Targetjobs/Bright Network graduate posting found). The only recent London listing, a Life Sciences Summer 2027 Internship, closed on 1 Dec 2026. Simon-Kucher London mostly hires off-cycle interns, so check its UK vacancies page."
  },
  {
@@ -235,7 +211,7 @@
   "source": "Intervyo UK consulting tracker",
   "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
   "id": "fti-consulting-2027-graduate-schemes-london",
-  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "updatedAt": "2026-12-28T09:00:00+01:00",
   "note": "Closed on 20 Nov (Intervyo, checked 21 Dec)."
  },
  {
@@ -246,7 +222,7 @@
   "source": "Targetjobs",
   "url": "https://targetjobs.co.uk/jobs/2027-graduate-analyst-246849",
   "id": "elixirr-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "updatedAt": "2026-12-28T09:00:00+01:00",
   "deadline": "2026-11-18",
   "note": "Closed on 18 Nov (Intervyo, checked 21 Dec)."
  },
@@ -291,11 +267,11 @@
   "programme": "Associate Consultant Intern 2027 (London)",
   "zone": "UK / London",
   "status": "Open",
-  "note": "Open from 16 Nov 2026 to 12 Jan 2027 (Bain London page, copy of 20 Dec). It is for penultimate-year students graduating in 2028, so as a 2027 graduate you are probably not eligible. Bain London's full-time Associate Consultant role is closed until autumn 2027.",
+  "note": "Bain says this window (16 Nov 2026 to 12 Jan 2027) is for students graduating in 2028; the London full-time Associate Consultant role is closed until autumn 2027.",
   "source": "Bain & Company London university hiring",
   "url": "https://www.bain.com/careers/recruiting/bfls/london-ac/",
   "id": "bain-company-associate-consultant-intern-2027-london",
-  "updatedAt": "2026-12-21T08:50:15+01:00",
+  "updatedAt": "2026-12-28T09:00:00+01:00",
   "deadline": "2027-01-12"
  },
  {
@@ -460,11 +436,11 @@
   "zone": "Paris / Île-de-France",
   "status": "Open",
   "deadline": "2027-01-03",
-  "note": "McKinsey's Paris intake calendar: the current intern window runs 13 Nov to 3 Jan. Next ones: 4 Jan to 18 Feb (per RoadToOffer), 19 Feb to 15 Apr, 16 Apr to 27 May, 28 May to 8 Jul. McKinsey asks interns to apply about six months before arrival, so this window suits a mid-2027 start.",
+  "note": "McKinsey's Paris intake PDF confirms the 13 Nov to 3 Jan window; the next one runs 4 Jan to 18 Feb. Apply about six months before your arrival date.",
   "source": "McKinsey Paris intake windows 2026-2027 (PDF)",
   "url": "https://www.mckinsey.com/~/media/mckinsey/locations/europe%20and%20middle%20east/france/careers/careers%20in%20france/intake-windows-2026-2027.pdf",
   "id": "mckinsey-company-business-analyst-intern-paris-current-intake-window",
-  "updatedAt": "2026-12-21T08:50:15+01:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "org": "McKinsey & Company",
@@ -476,7 +452,7 @@
   "source": "McKinsey Paris intake windows 2026-2027 (PDF)",
   "url": "https://www.mckinsey.com/~/media/mckinsey/locations/europe%20and%20middle%20east/france/careers/careers%20in%20france/intake-windows-2026-2027.pdf",
   "id": "mckinsey-company-junior-business-analyst-cdi-paris-current-intake-window",
-  "updatedAt": "2026-12-21T08:50:15+01:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "org": "Orange",
@@ -524,7 +500,7 @@
   "source": "Intervyo UK consulting tracker",
   "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
   "id": "advancy-2027-graduate-programme-london",
-  "updatedAt": "2026-12-21T08:50:15+01:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "org": "Frontier Economics",
@@ -536,7 +512,7 @@
   "source": "Intervyo UK consulting tracker",
   "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
   "id": "frontier-economics-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-21T08:50:15+01:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "org": "ZS Associates",
@@ -548,7 +524,7 @@
   "source": "Intervyo UK consulting tracker",
   "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
   "id": "zs-associates-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-21T08:50:15+01:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "org": "PA Consulting",
@@ -560,7 +536,7 @@
   "source": "Intervyo UK consulting tracker",
   "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
   "id": "pa-consulting-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-21T08:50:15+01:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  },
  {
   "org": "Newton",
@@ -572,6 +548,30 @@
   "source": "Intervyo UK consulting tracker",
   "url": "https://www.intervyo.co.uk/tracker/consulting-graduate-scheme",
   "id": "newton-2027-graduate-programme-uk",
-  "updatedAt": "2026-12-21T08:50:15+01:00"
+  "updatedAt": "2026-12-28T09:00:00+01:00"
+ },
+ {
+  "id": "rwe-business-transformation-strategy-graduate-programme-2027-essen",
+  "org": "RWE",
+  "programme": "Business Transformation & Strategy Graduate Programme 2027 (Essen)",
+  "zone": "Europe",
+  "status": "Not open yet",
+  "deadline": "2027-02-11",
+  "note": "Essen applications open 12 Jan 2027; assessment centre 6 Apr 2027; starts September 2027 (24 months, four 6-month rotations). Only one RWE graduate programme per cycle.",
+  "source": "RWE careers",
+  "url": "https://www.rwe.com/en/rwe-careers-portal/early-careers/graduate-programmes/business-transformation-and-strategy-graduate-programme/",
+  "updatedAt": "2026-12-28T09:00:00+01:00"
+ },
+ {
+  "id": "novo-nordisk-graduate-programme-2027-incl-global-business-and-people-strategy-track-copenhagen",
+  "org": "Novo Nordisk",
+  "programme": "Graduate Programme 2027 (incl. Global Business and People Strategy track, Copenhagen)",
+  "zone": "Europe",
+  "status": "Open",
+  "deadline": "2027-01-05",
+  "note": "Starts 1 Sep 2027; needs a 2026/27 master's, at most 12 months of full-time experience and 4+ months abroad. Global tracks are open to all nationalities with visa sponsorship; one programme per applicant.",
+  "source": "Novo Nordisk careers",
+  "url": "https://www.novonordisk.com/careers/early-career-programmes/graduate.html",
+  "updatedAt": "2026-12-28T09:00:00+01:00"
  }
 ]
